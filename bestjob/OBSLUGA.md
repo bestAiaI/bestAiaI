@@ -1,12 +1,12 @@
-# Polecenia operatora
+# Polecenia operatora — wdrożenie dwumodułowe
 
-Każdy blok jest osobnym poleceniem do wklejenia w prywatnym projekcie po pierwszym uruchomieniu.
+## Migracja bez przerywania działania
 
-## Harmonogram
-
-```text
-Włącz uzgodniony harmonogram BestJob. Użyj potwierdzonych slotów, strefy lokalnej, wersji i adresów z prywatnej Konfiguracji. Najpierw znajdź istniejące zadanie i zaktualizuj je zamiast tworzyć duplikat. Przygotuj treść zadania zawierającą pełne reguły z REGULY.md lub trwałe dostępne dla wykonania źródło ich pełnej treści, lokalizację prywatnego skoroszytu, mapowanie slotów na ID osób oraz polecenie: „Wykonaj sekcję Każdy przebieg dla jednej osoby i zastosuj jej format raportu”. Zachowaj dostęp do Gmail, Arkuszy, wyszukiwania i PDF. Autoryzuję codzienne raporty tylko z zatwierdzonego konta do potwierdzonych uczestników w ich slotach. Sprawdź zapisane zadanie, następny termin, strefę i brak nakładających się zadań. Jeśli wykonanie w tle nie ma wymaganych narzędzi, wskaż dokładne ograniczenie i pozostaw możliwy przebieg ręczny. Nie zgłaszaj aktywacji na podstawie samego przygotowania promptu.
-```
+1. Odczytaj istniejące zadanie, pełny prompt, harmonogram, strefę, sloty, konta, wersje i prywatne skoroszyty. Zapisz kopię ustawień prywatnie. Jeżeli nie można odczytać lub edytować aktywnej automatyzacji, nie wyłączaj jej ani nie twórz drugiego aktywnego nadawcy. GitHub nie zmienia harmonogramów ChatGPT.
+2. Dodaj BestJobQueue i mapowanie kolumn bez usuwania istniejących danych. Zachowaj ID, historię wysyłek, quizów, aplikacji, EXP, karty oraz zgody. Nie resetuj 1.0 ani 2.0. Odtwórz stan z istniejących danych, nie naliczaj punktów ponownie.
+3. Przetestuj oba moduły w trybie próbnym na istniejących danych, bez wysyłki, naliczeń i zmian statusu ofert. Sprawdź scenariusze: 1.0 i 2.0, pełna kolejka, jedna oferta, zero, awaria producenta, wiadomość już wysłana, awaria logu po wysłaniu, spóźniona odpowiedź, powtórzony quiz, niedostępny Gmail/arkusz, przejście przez północ, niezależność osób. Nie uznawaj testu za wykonany bez odczytu wyników.
+4. Dopiero po testach utwórz zadanie BestJob bez wysyłki, 2 h przed każdym dotychczasowym slotem Sendera, z właściwą datą raportu. Przekształć istniejące zadanie w BestJobSender, zachowując jego dotychczasowe sloty i dodając godzinowe ponowienia do końca dnia, z mapowaniem osób i kontrolą duplikatów na etapie wysyłki. Nie uruchamiaj równoległego starego i nowego nadawcy. Jeżeli platforma nie pozwala na bezpieczne ponowienia lub harmonogram, pozostaw stary nadawca aktywny i zgłoś blokadę. Reguły REGULY.md, BESTJOB.md, BESTJOB_SENDER.md, FORMATY.md muszą być dostępne w każdym przebiegu odpowiedniego modułu.
+5. Zweryfikuj rzeczywiste zapisane zadania, harmonogramy, konta, dostęp do narzędzi i pierwszy pełny cykl. W razie niepowodzenia przywróć dokładną poprzednią konfigurację pojedynczego nadawcy, uzgodnij Gmail i log przed ponowieniem. LEGACY.md jest kopią poprzedniej wersji reguł z repozytorium, nie zastępuje kopii prywatnego aktywnego promptu. Nie deklaruj migracji za zakończoną przed weryfikacją.
 
 ## Zaległy raport
 
@@ -17,7 +17,7 @@ Sprawdź brakujące wysyłki za wskazany przeze mnie dzień i dla wskazanej osob
 ## Dodanie osoby
 
 ```text
-Dodaj uczestnika przez procedurę START.md, zachowując dotychczasową konfigurację i historię pozostałych. Ustal zgodę, właściwy adres, własne źródła danych i wolny slot. Wygeneruj profil z jego materiałów. Po zatwierdzeniu dołącz slot do jedynego harmonogramu. Na moją wyraźną prośbę przygotuj indywidualne zaproszenie do 2.0 według REGULY.md.
+Dodaj uczestnika przez procedurę START.md, zachowując dotychczasową konfigurację i historię pozostałych. Ustal zgodę, właściwy adres, własne źródła danych i wolny slot. Wygeneruj profil z jego materiałów. Po zatwierdzeniu dołącz slot do obu harmonogramów (producent 2 h przed Senderem). Na moją wyraźną prośbę przygotuj indywidualne zaproszenie do 2.0 według FORMATY.md.
 ```
 
 ## Miesięczna ocena skuteczności
