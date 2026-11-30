@@ -45,4 +45,8 @@ Aby rozpocząć, otwórz [instrukcję bestFood](bestfood/README.md), dołącz [r
 
 Feedback i sugestie dotyczące całego bestAiaI kieruj na adres [bartosz.pawliczak.ai@gmail.com](mailto:bartosz.pawliczak.ai@gmail.com).
 
-Zachowuj odnośnik do [oryginalnego repozytorium bestAiaI](https://github.com/bestAiaI/bestAiaI) także w zmodyfikowanych wersjach. Formalna licencja jest jeszcze do wyboru.
+Zachowuj odnośnik do [oryginalnego repozytorium bestAiaI](https://github.com/bestAiaI/bestAiaI) także w zmodyfikowanych wersjach. Obowiązuje CC BY 4.0 dla instrukcji, promptów i dokumentacji.
+
+## Autorstwo i licencja
+
+Twórca: Bartosz Pawliczak. Oryginał: https://github.com/bestAiaI/bestAiaI. Instrukcje, prompty i dokumentacja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl), ze wskazaniem autorstwa, źródła i zmian zgodnie z [LICENSE](LICENSE).
