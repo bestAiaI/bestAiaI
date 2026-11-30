@@ -1,12 +1,14 @@
 # BestKnowledge 1.0
 
-Status: specyfikacja projektu (30.11.2026), nie działające wdrożenie.
+Status: wersja 1.0 — pierwsza wersja specyfikacji projektu, bez szerszych testów i bez potwierdzonego wdrożenia (30.11.2026).
+
+Wersja 2.0 będzie kolejną iteracją po weryfikacji działania i wdrożeniu usprawnień wynikających z testów.
 
 ## Cel
 Adaptacyjna nauka jednej dowolnej dziedziny naraz, poprzez codzienne wiadomości e-mail i wspólną postać RPG. Każda dziedzina jest osobną umiejętnością od 0 do 100 EXP. Kolejne cykle powyżej 100 EXP pozostają poza zakresem wersji 1.0.
 
 ## Mapowanie wiedzy
-KnowledgeMapper analizuje wiarygodne kursy, szkolenia, dokumentację i bazy wiedzy. Definiuje zakres teoretyczny dziedziny, źródła, kolejność i zależności zagadnień oraz dynamiczną liczbę mini-poziomów. 100 EXP oznacza opanowanie zdefiniowanego zakresu, nie absolutnie całej istniejącej wiedzy. Kurs zawsze zaczyna się od zera. Przy N równoważnych poziomach każdy ma wagę 100/N EXP (np. 1000 poziomów = 0,1 EXP za poziom). Użytkownik otrzymuje mapę i może zgłosić uwagi; brak uwag nie blokuje startu. Przykład C#: składnia i podstawy, następnie dalsze zagadnienia, w tym OOP; dokładne progi wynikają z mapowania.
+KnowledgeMapper analizuje wiarygodne kursy, szkolenia, dokumentację i bazy wiedzy. Definiuje zakres teoretyczny dziedziny, źródła, kolejność i zależności zagadnień oraz dynamiczną liczbę mini-poziomów. 100 EXP oznacza opanowanie zdefiniowanego zakresu, nie absolutnie całej istniejącej wiedzy. Kurs zawsze zaczyna się od zera. Przy N równoważnych poziomach każdy ma wagę 100/N EXP (np. 1000 poziomów = 0,1 EXP za poziom). Użytkownik otrzymuje mapę i może zgłosić uwagi; brak uwag nie blokuje startu. Dokładne progi wynikają z mapowania wybranej dziedziny.
 
 ## Cykl nauki
 1. Wyślij quiz z pięcioma pytaniami A/B/C/D i pytaniem, czy użytkownik chce kontynuować oraz czy coś jest niejasne.
@@ -43,7 +45,7 @@ Rozdziel logikę nauczania od wysyłki. Moduły są odpowiedzialnościami logicz
 | Statystyki | Postęp, tempo, obszary trudności, liczba powtórek, prognozowana data ukończenia |
 
 ## Integralność i prognozy
-Proponowane reguły techniczne: stabilne identyfikatory poziomów, wiadomości i zaliczeń; idempotentne przetwarzanie odpowiedzi oraz wysyłki; zachowanie sumy wag przy podziale; zapis stanu przed wysyłką i potwierdzenie po wysyłce. Prognozę obliczaj z rzeczywistego tempa zdobywania EXP i aktywności, oznaczając brak wystarczających danych. Rozróżniaj dni nauki od kalendarzowych. Nie publikuj danych użytkowników, ich odpowiedzi, adresów e-mail ani prywatnych identyfikatorów w repozytorium.
+Proponowane reguły techniczne: stabilne identyfikatory poziomów, wiadomości i zaliczeń; idempotentne przetwarzanie odpowiedzi oraz wysyłki; zachowanie sumy wag przy podziale; zapis stanu przed wysyłką i potwierdzenie po wysyłce. Prognozę obliczaj z rzeczywistego tempa zdobywania EXP i aktywności, oznaczając brak wystarczających danych. Rozróżniaj dni nauki od kalendarzowych. Nie publikuj danych użytkowników, ich odpowiedzi, adresów e-mail, prywatnych identyfikatorów, indywidualnie wybranych dziedzin, informacji o uczestnictwie w testach ani indywidualnych postępów w repozytorium lub na stronie publicznej.
 
 ## Dalsze prace
 Szczegółowe prompty modułów, schemat i implementacja skoroszytu, automatyzacja wysyłki, testy poprawności naliczania EXP i obsługi ponowień. Szczegóły techniczne, godzina wysyłki oraz wizualizacja RPG pozostają do ustalenia.
