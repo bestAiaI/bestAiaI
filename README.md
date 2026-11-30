@@ -50,3 +50,5 @@ Zachowuj odnośnik do [oryginalnego repozytorium bestAiaI](https://github.com/be
 ## Autorstwo i licencja
 
 Twórca: Bartosz Pawliczak. Oryginał: https://github.com/bestAiaI/bestAiaI. Instrukcje, prompty i dokumentacja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl), ze wskazaniem autorstwa, źródła i zmian zgodnie z [LICENSE](LICENSE).
+
+Kod strony: [MIT](LICENSE-CODE). Logo i oryginalna grafika smoka pozostają wyłączone z licencji otwartych. Autorem i założycielem bestAiaI jest Bartosz Pawliczak; ewentualny wkład społeczności będzie rozpatrywany indywidualnie, z poszanowaniem praw rzeczywistych współtwórców.
