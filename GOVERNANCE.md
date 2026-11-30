@@ -1,0 +1,9 @@
+# Zarządzanie bestAiaI
+
+Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. Agenci mogą aktualizować własną dokumentację. TechLead jest niezależny. GitHub jest głównym publicznym źródłem dokumentacji; język polski; nazwy: bestAiaI, bestJob, bestKnowledge, bestFood.
+
+Wersje agentów są niezależne. Przed pilotażem sprawdzamy luki logiczne, przypadki brzegowe, prywatność, bezpieczeństwo i kompletność instrukcji. Pilotaż nie jest obowiązkowy. Changelog i komunikat społecznościowy są preferowane przy wydaniach.
+
+Priorytetem jest rozwój istniejących agentów. Roadmapa jest publiczna; statystyki i sugestie pozostają wewnętrzne, a o publikacji decyduje właściciel. Cotygodniowy przegląd obejmuje jakość, efekty i kierunki rozwoju. Nie publikujemy danych prywatnych ani sekretów.
+
+Projekt jest obecnie bezpłatny; ewentualna komercjalizacja ma preferować opłaty za rezultaty. Zamierzeniem jest umożliwienie kopiowania i modyfikacji z odnośnikiem do oryginału https://github.com/bestAiaI/bestAiaI również po istotnych zmianach. Formalna licencja wymaga odrębnego wyboru.
