@@ -1,6 +1,6 @@
 # BestJob — wspólne reguły 1.0 i 2.0
 
-Moduły: [BestJob](BESTJOB.md) (producent) i [BestJobSender](BESTJOB_SENDER.md) (konsument). Każdy wykonuje wyłącznie swój moduł oraz stosuje odpowiednie sekcje wspólne. Obie wersje korzystają z tej samej kolejki. Do czasu kontrolowanego przełączenia istniejące zadanie używa przypiętej [instrukcji zgodności](LEGACY.md), nie uruchamia nowych modułów samoczynnie. Szczegóły migracji: [OBSLUGA.md](OBSLUGA.md).
+Moduły: [BestJob](BESTJOB.md) (producent)  , [BestJobSender](BESTJOB_SENDER.md) (konsument) i [BestJobMonitor](BESTJOB_MONITOR.md) (niezależna kontrola). Każdy wykonuje wyłącznie swój moduł oraz stosuje odpowiednie sekcje wspólne. Obie wersje korzystają z tej samej kolejki. [Diagnostyka](DIAGNOSTYKA.md) definiuje etapy Sendera, telemetrię i raportowanie błędów. Monitor nie wysyła wiadomości. Do czasu kontrolowanego przełączenia istniejące zadanie używa przypiętej [instrukcji zgodności](LEGACY.md), nie uruchamia nowych modułów samoczynnie. Szczegóły migracji: [OBSLUGA.md](OBSLUGA.md).
 
 ## Dane
 
@@ -8,11 +8,12 @@ Jednostką pracy jest jeden uczestnik. Stosuj stabilne ID, przypisany adres, wer
 
 | Zakładka | Kolumny lub zakres informacji |
 |---|---|
-| Konfiguracja | konto nadawcze, strefa IANA, folder, źródło reguł, zatwierdzone sloty, tryb próbny/aktywny |
+| Konfiguracja | konto nadawcze, strefa IANA, folder, źródło reguł, zatwierdzone sloty producenta/Sendera/Monitora, tryb próbny/aktywny, stan migracji STAGED/ACTIVE |
 | Osoby | ID, odbiorca, wersja, zgoda, slot, kryteria twarde, preferencje, wyjątki, źródła CV, poprzednia wysyłka, osobisty skoroszyt |
 | Profil i projekty | ID osoby, kategoria, fakt, poziom potwierdzenia, źródło, data, problem, wkład, technologia, rezultat |
 | ListaFirm | osoba, firma, strona kariery, status Monitoruj/Propozycja/Wstrzymane, atrakcyjność i powód, ostatnia kontrola |
 | Oferty | klucz oferty, firma, rola, tryb, miejsce, płaca i jednostka, wymagania, URL, weryfikacja i data |
+| BestJobSenderLog / BestJob — raport działania | prywatne schematy telemetrii według DIAGNOSTYKA.md |
 | Wysyłki | osoba, lokalna data, Gmail ID, temat, wariant, klucz oferty, status CV, plik, prompt CV, wybrany wariant |
 | Feedback | osoba, ID wiadomości, data, oferta lub temat, fakt lub pytanie, odpowiedź, aktualizacja profilu |
 | Aplikacje | osoba, oferta, data wysłania aplikacji, kierunek, typ firmy, etap, data reakcji, wynik, źródło |
