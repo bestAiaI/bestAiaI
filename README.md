@@ -1,10 +1,10 @@
+## [🌐 Otwórz stronę bestAiaI](https://bestaiai.github.io/bestAiaI/)
+
 <p align="center">
   <img src="bestAiaI-banner.jpg" alt="bestAiaI — OKiełZNAJ AI" width="100%">
 </p>
 
 # bestAiaI
-
-**[Strona internetowa bestAiaI](https://bestaiai.github.io/bestAiaI/)**
 
 **Twój ekosystem rozwoju z AI.** Rozwijaj siebie klasycznie lub urozmaicaj swoją drogę mechaniką RPG. Oryginalny smok jest symbolem twórczej przygody, nie warunkiem korzystania.
 
