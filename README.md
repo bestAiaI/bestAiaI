@@ -14,6 +14,13 @@
 | bestKnowledge | Wiedza i ciekawość świata | 1.0 – dokumentacja wdrożeniowa w przygotowaniu |
 | bestFood | Ciało i nawyki żywieniowe | 1.0 |
 
+## Co oznaczają numery wersji?
+
+- **1.x – etap testów indywidualnych.** Rozwiązanie jest testowane przez autora, bez informacji zwrotnej od innych użytkowników.
+- **2.x – etap pilotażu z użytkownikami.** Rozwiązanie zostało przetestowane przez autora oraz innych użytkowników. W pilotażu uczestniczy co najmniej kilka osób, a dalszy rozwój opiera się na ich doświadczeniach i informacjach zwrotnych.
+
+Numer główny określa etap dojrzałości projektu, a nie gwarancję pełnej stabilności. Kolejne wydania w danej serii mogą pozostawać w opracowaniu (np. bestJob 2.1).
+
 ## Mail + Arkusz + Chat
 Mail wspiera regularność i indywidualną komunikację; arkusz przechowuje prywatne dane i postępy; chat służy rozmowie, analizie i personalizacji. Dostępność kanałów zależy od agenta i konfiguracji.
 
@@ -38,7 +45,7 @@ Obecnie pracuję nad wersją 2.1, której celem jest zwiększenie wydajności i 
 
 Reguły są instrukcjami wykonywanymi przez ChatGPT. GitHub służy do ich dystrybucji. Własną instalację możesz prowadzić bez łączenia GitHuba. Prywatne profile, CV, wyniki quizów, adresy i historia aplikacji powstają na koncie operatora.
 
-Przed migracją istniejącej instalacji wykonaj procedurę z OBSLUGA.md; nie uruchamiaj dwóch nadawców równolegle. W pierwotnej konfiguracji jeden harmonogram obsługiwał cztery osoby, a wersję 2.0 uruchomiono pilotażowo dla jednej. To przykład organizacji pracy. Dostępność wysyłki w tle i liczba obsługiwanych osób zależą od narzędzi, limitów konta, zakresu skanu i liczby generowanych CV. Przed dodaniem kolejnych osób sprawdź pełny przebieg dla siebie.
+Przed migracją istniejącej instalacji wykonaj procedurę z OBSLUGA.md; nie uruchamiaj dwóch nadawców równolegle. W pierwotnej konfiguracji jeden harmonogram obsługiwał cztery osoby. Wersję 2.0 początkowo testował autor, a następnie pilotaż rozszerzono na kilku użytkowników. Dalszy rozwój uwzględnia ich informacje zwrotne. Dostępność wysyłki w tle i liczba obsługiwanych osób zależą od narzędzi, limitów konta, zakresu skanu i liczby generowanych CV. Przed dodaniem kolejnych osób sprawdź pełny przebieg dla siebie.
 
 
 ## bestFood
