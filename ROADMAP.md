@@ -1,7 +1,8 @@
 # Roadmapa bestAiaI
 
 ## Najbliższe cele
-- bestJob: planowana premiera 2.0 1.12.2026, weryfikacja jakości i stabilności.
+- bestJob 2.0: pilotaż i weryfikacja jakości oraz stabilności.
+- bestJob 2.1 (w opracowaniu): poprawa wydajności obsługi wielu uczestników przez jedno konto operatora, ograniczenie zbędnych operacji i zużycia zasobów oraz testy stabilności z zachowaniem personalizacji i separacji danych. Termin wydania zależy od wyników testów.
 - bestKnowledge 1.0: dopracowanie instrukcji i kontrola luk przed pilotażem.
 - bestFood 1.0: rozwój dziennika i personalizacji.
 - Spójna dokumentacja, klasyczny tryb korzystania, społeczność wymiany wiedzy AI.
