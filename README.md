@@ -4,11 +4,13 @@
 
 # bestAiaI
 
+**[Strona internetowa bestAiaI](https://bestaiai.github.io/bestAiaI/)**
+
 **Twój ekosystem rozwoju z AI.** Rozwijaj siebie klasycznie lub urozmaicaj swoją drogę mechaniką RPG. Oryginalny smok jest symbolem twórczej przygody, nie warunkiem korzystania.
 
 | Agent | Obszar | Wersja |
 |---|---|---|
-| bestJob | Kariera i kompetencje zawodowe | 2.0 – premiera planowana 1.12.2026 |
+| bestJob | Kariera i kompetencje zawodowe | 2.0 – pilotaż; 2.1 w opracowaniu |
 | bestKnowledge | Wiedza i ciekawość świata | 1.0 – dokumentacja wdrożeniowa w przygotowaniu |
 | bestFood | Ciało i nawyki żywieniowe | 1.0 |
 
@@ -21,6 +23,10 @@ Tryb klasyczny jest pełnowartościowy. RPG jest opcjonalne: osobne postacie age
 
 
 **bestJob** pomaga przejść od ogłoszenia do decyzji o aplikowaniu. Codziennie sprawdza oferty pod kątem Twoich warunków, przygotowuje CV i wykorzystuje odpowiedzi na poprzednie rekomendacje. W wersji 2.0 możesz też wybierać umiejętności do nauki i odpowiadać na pytania rekrutacyjne.
+
+### bestJob 2.1 – w trakcie prac
+
+Obecnie pracuję nad wersją 2.1, której celem jest zwiększenie wydajności i stabilności obsługi wielu uczestników przez jedno konto operatora. Priorytetem jest ograniczenie zbędnych operacji i zużycia zasobów przy zachowaniu indywidualnego dopasowania, jakości oraz separacji danych uczestników. Efekty zmian będą weryfikowane w pilotażu; wersja 2.1 nie jest jeszcze wydana.
 
 ## Uruchom własny bestJob
 
