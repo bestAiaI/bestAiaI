@@ -13,15 +13,15 @@
         "kind": "measurement",
         "unit": "higher",
         "scores": {
-          "Claude Fable 5.1": 7.0,
-          "Claude Fable 5.2": 19.0,
+          "Claude Fable 5.1": 7,
+          "Claude Fable 5.2": 19,
           "Claude Opus 5.5": 18.5,
           "Claude Sonnet 5.5": 6.5,
           "GPT-6 Astra": 5.5,
-          "GPT-6.1 Sol": 3.0,
+          "GPT-6.1 Sol": 3,
           "Gemini 4 Argon": 2.5,
           "Inkling 2 Small": 0.5,
-          "Kimi K3": 2.0,
+          "Kimi K3": 2,
           "MiniMax-M4": 1.5,
           "Muse Wonder Full": 0.5
         }
@@ -39,14 +39,14 @@
         "scores": {
           "Claude Fable 5.1": 93.6,
           "Claude Fable 5.2": 99.4,
-          "Claude Opus 5.5": 95.0,
+          "Claude Opus 5.5": 95,
           "Claude Sonnet 5.5": 91.9,
           "GPT-6 Astra": 94.2,
           "GPT-6.1 Sol": 91.7,
           "GPT-6.2 Astra": 97.3,
           "Gemini 4 Argon": 89.2,
           "Gemini 4 Carbon": 94.9,
-          "Gemini 4 Neon": 98.0,
+          "Gemini 4 Neon": 98,
           "Inkling 2 Small": 40.2,
           "Kimi K3": 45.7
         }
@@ -169,7 +169,7 @@
           "GPT-6 Astra": 42.4,
           "GPT-6.2 Astra": 45.4,
           "Gemini 4 Carbon": 40.6,
-          "Gemini 4 Hydrogen": 39.0,
+          "Gemini 4 Hydrogen": 39,
           "Gemini 4 Neon": 44.4,
           "MiniMax-M4": 32.9,
           "Muse Wonder Full": 37.8
@@ -237,7 +237,7 @@
         "kind": "measurement",
         "unit": "higher",
         "scores": {
-          "Claude Fable 5.2": 70.0,
+          "Claude Fable 5.2": 70,
           "Claude Opus 5.5": 58.3,
           "Claude Sonnet 5.5": 49.7,
           "GPT-6 Astra": 50.3,
@@ -298,11 +298,72 @@
           "Gemini 4 Neon": 1258
         }
       }
-    ],
-    "value": []
+    ]
   },
-  "missing": {
-    "value": "Brak porównywalnych opinii o kosztach udanego zadania dla dziesięciu modeli. Sam cennik API nie wystarcza."
+  "caveats": "GPT-6.3 Astra nie ma wymaganych ocen użytkowników w analizowanej próbie. W WebDev ma tylko ocenę automatyczną. Brak miejsca nie oznacza słabego wyniku. Pomiary i opinie pochodzą z różnych środowisk. Przy 3/4 jeden pomiar może decydować o całej części technicznej, jak u GPT-6.2 Astra i Neona w tworzeniu aplikacji. Przy uwzględnieniu wyłącznie pełnych danych DuelLab zmienia się kolejność za liderem. W każdym możliwym przeliczeniu bez jednego źródła w stałej grupie prowadzi Fable 5.2. Bez głosów Arena w inżynierii i automatyzacjach brakuje składowej użytkowników. Testy programistyczne nie mierzą bezpośrednio projektowania architektury.",
+  "advice": "ChatGPT to przykład konfiguracji. Wybierając platformę, sprawdź dostęp do wybranego modelu, poczty, arkuszy i harmonogramów. Przetestuj, czy ponowienie zadania nie powoduje podwójnej wysyłki.",
+  "pricing": {
+    "checked": "2026-12-12",
+    "sources": {
+      "Claude": "https://platform.claude.com/docs/en/models/overview",
+      "Gemini": "https://ai.google.dev/gemini-api/docs/pricing",
+      "ChatGPT": "https://developers.openai.com/api/docs/pricing"
+    },
+    "rates": {
+      "Claude Fable 5.2": [
+        "Claude",
+        8,
+        40
+      ],
+      "Claude Fable 5.1": [
+        "Claude",
+        10,
+        50
+      ],
+      "Claude Opus 5.5": [
+        "Claude",
+        4,
+        20
+      ],
+      "Claude Sonnet 5.5": [
+        "Claude",
+        2,
+        10
+      ],
+      "Gemini 4 Neon": [
+        "Gemini",
+        3,
+        15
+      ],
+      "Gemini 4 Hydrogen": [
+        "Gemini",
+        1.5,
+        7.5
+      ],
+      "Gemini 4 Carbon": [
+        "Gemini",
+        4,
+        20
+      ],
+      "Gemini 4 Argon": [
+        "Gemini",
+        4,
+        20
+      ],
+      "GPT-6.2 Astra": [
+        "ChatGPT",
+        8,
+        40
+      ],
+      "GPT-6 Astra": [
+        "ChatGPT",
+        10,
+        50
+      ]
+    },
+    "note": "Google zapowiada przekierowanie zapytań z modelu Argon do Carbon od 15 grudnia 2026 r."
   },
-  "caveats": "GPT-6.3 Astra nie ma wymaganych ocen użytkowników w analizowanej próbie. W WebDev ma tylko ocenę automatyczną. Brak miejsca nie oznacza słabego wyniku. Pomiary i opinie pochodzą z różnych środowisk. Przy 3/4 jeden pomiar może decydować o całej części technicznej, jak u GPT-6.2 Astra i Neona w tworzeniu aplikacji. Przy uwzględnieniu wyłącznie pełnych danych DuelLab zmienia się kolejność za liderem. W każdym możliwym przeliczeniu bez jednego źródła w stałej grupie prowadzi Fable 5.2. Bez głosów Arena w inżynierii i automatyzacjach brakuje składowej użytkowników. Testy programistyczne nie mierzą bezpośrednio projektowania architektury."
+  "platforms": {
+    "GPT-6.1 Sol": "ChatGPT"
+  }
 }

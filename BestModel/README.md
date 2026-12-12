@@ -1,4 +1,4 @@
-# BestModels
+# BestModel
 
 [Zobacz rankingi bestAiaI](https://bestaiai.github.io/bestAiaI/#rank) · [Dane z 12 grudnia 2026](2026-12-12.json) · [Obliczenia](calculate.py)
 
@@ -9,14 +9,29 @@
 | Tworzenie aplikacji | Claude Fable 5.2 | Claude Opus 5.5 | GPT-6.2 Astra |
 | Inżynieria oprogramowania | Claude Fable 5.2 | Claude Opus 5.5 | Gemini 4 Neon |
 | Automatyzacja zadań bestAiaI | Claude Fable 5.2 | Gemini 4 Neon | Gemini 4 Carbon |
+| Oszczędność · jakość / cena | Gemini 4 Hydrogen | Gemini 4 Neon | Claude Sonnet 5.5 |
 
-W kategorii **Jakość do ceny** brakuje porównywalnych opinii o kosztach udanego zadania dla dziesięciu modeli. Cena wpływa wyłącznie na tę kategorię.
+## Z czego warto korzystać?
+
+| Platforma | Aplikacje | Inżynieria | Automatyzacja | Oszczędność | Suma |
+|---|---:|---:|---:|---:|---:|
+| Claude | 283,0 | 249,1 | 237,4 | 180,0 | **949,5** |
+| Gemini | 171,9 | 143,4 | 220,2 | 273,0 | **808,5** |
+| ChatGPT | 181,3 | 106,3 | 87,4 | 34,3 | **409,3** |
+
+Warunkiem rekomendacji jest obecność co najmniej jednego modelu w TOP 10 automatyzacji. Sumujemy opublikowane punkty wszystkich modeli platformy z czterech TOP 10 wraz z remisami. Więcej modeli w czołówce zwiększa sumę. Automatyzacja wpływa też na oszczędność. Sprawdź dostęp do wybranego modelu i integracji na swoim koncie.
+
+## Jak mierzymy oszczędność
+
+Dla każdego modelu z TOP 10 automatyzacji dzielimy jego wynik przez koszt 40 000 tokenów wejścia i 10 000 wyjścia. Koszt w USD to 0,04 × cena wejścia za milion + 0,01 × cena wyjścia za milion. Najlepszy iloraz otrzymuje 100 pkt, pozostałe proporcjonalnie mniej. Przykładowo Gemini 4 Hydrogen uzyskał 43,8 pkt przy koszcie 0,135 USD, czyli 324,44 pkt/USD.
+
+Używamy standardowych cen tekstowego API z 12.12.2026 bez rabatów, cache i dodatkowych opłat za narzędzia. Wskaźnik nie mierzy kosztu abonamentu ani rzeczywistej liczby prób potrzebnych do ukończenia zadania. Opinie użytkowników są częścią oceny jakości. Stawki pochodzą z cenników [Anthropic](https://platform.claude.com/docs/en/models/overview), [Google](https://ai.google.dev/gemini-api/docs/pricing) i [OpenAI](https://developers.openai.com/api/docs/pricing).
 
 ## Jak odtworzyć wynik
 
-W katalogu głównym repozytorium uruchom `python3 BestModels/calculate.py BestModels/2026-12-12.json`. Wystarcza standardowa biblioteka Pythona 3. Skrypt odtwarza TOP 10 z zapisanej próby bez połączenia z siecią. Kolejne wydania mogą zmieniać zakres modeli i testów.
+W katalogu głównym repozytorium uruchom `python3 BestModel/calculate.py BestModel/2026-12-12.json`. Wystarcza standardowa biblioteka Pythona 3. Skrypt odtwarza TOP 10 z zapisanej próby bez połączenia z siecią. Kolejne wydania mogą zmieniać zakres modeli i testów.
 
-## Metoda
+## Metodyka trzech rankingów jakości
 
 1. Dla każdej kategorii wymagamy co najmniej czterech niezależnych źródeł i dziesięciu zakwalifikowanych modeli. Powtórzenie badania przez agregator liczymy tylko raz.
 2. Model musi wystąpić w co najmniej 75% źródeł, w tym przynajmniej raz w pomiarach i raz w ocenach użytkowników. Zapis 3/4 oznacza trzy dostępne wyniki z czterech. Brak wyniku pomijamy. Nie dodajemy punktów za markę.

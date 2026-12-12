@@ -14,9 +14,11 @@
 | bestKnowledge | Wiedza i ciekawość świata | 1.0 – dokumentacja wdrożeniowa w przygotowaniu |
 | bestFood | Ciało i nawyki żywieniowe | 1.0 |
 
-## BestModels
+## BestModel
 
-[Rankingi modeli AI](https://bestaiai.github.io/bestAiaI/#rank) · [Metodologia, dane i obliczenia](BestModels/README.md)
+[Z czego warto korzystać?](https://bestaiai.github.io/bestAiaI/#narzedzia) · [Oszczędność](https://bestaiai.github.io/bestAiaI/#rank-value) · [Metodyka](https://bestaiai.github.io/bestAiaI/#metodyka)
+
+[Rankingi modeli AI](https://bestaiai.github.io/bestAiaI/#rank) · [Metodologia, dane i obliczenia](BestModel/README.md)
 
 ## Co oznaczają numery wersji?
 
@@ -28,7 +30,7 @@ Numer główny określa etap dojrzałości projektu, a nie gwarancję pełnej st
 ## Mail + Arkusz + Chat
 Mail wspiera regularność i indywidualną komunikację; arkusz przechowuje prywatne dane i postępy; chat służy rozmowie, analizie i personalizacji. Dostępność kanałów zależy od agenta i konfiguracji.
 
-Tryb klasyczny jest pełnowartościowy. RPG jest opcjonalne: osobne postacie agentów, możliwa przyszła integracja, rozwój względem własnych celów. bestJob nagradza także starania, bestKnowledge zdobywaną wiedzę, a grywalizacja bestFood pozostaje pomysłem na rozszerzenie.
+RPG jest opcjonalne w BestJob, w BestKnowledge jest w planach. BestFood działa bez RPG.
 
 [Manifest](MANIFESTO.md) · [Zasady zarządzania](GOVERNANCE.md) · [Roadmapa](ROADMAP.md) · [Społeczność na Facebooku](https://www.facebook.com/share/g/1EMBjhTcqC/)
 
@@ -47,7 +49,7 @@ Obecnie pracuję nad wersją 2.1, której celem jest zwiększenie wydajności i 
 4. Do prywatnego projektu dodaj swoje CV lub wskaż dokumenty, do których masz dostęp. Wklej [prompt pierwszego uruchomienia](BestJob/START.md) jako wiadomość. Zbuduje profil z Twoich materiałów, przygotuje arkusze i pokaże próbny raport. Jeśli korzystasz już z bestJob, wskaż istniejący arkusz, żeby zachować historię.
 5. Po próbie skorzystaj z [poleceń do harmonogramu i obsługi](BestJob/OBSLUGA.md). Samo dodanie plików do projektu nie uruchamia wysyłki. W pierwszym rzeczywistym przebiegu sprawdź wiadomość w Wysłanych, jej załącznik (jeżeli wymagany), odpowiadający jej wpis w arkuszu oraz log diagnostyczny. 
 
-Reguły są instrukcjami wykonywanymi przez ChatGPT. GitHub służy do ich dystrybucji. Własną instalację możesz prowadzić bez łączenia GitHuba. Prywatne profile, CV, wyniki quizów, adresy i historia aplikacji powstają na koncie operatora.
+ChatGPT jest przykładem konfiguracji. Wybór platformy opisuje [BestModel](BestModel/README.md). GitHub służy do ich dystrybucji. Własną instalację możesz prowadzić bez łączenia GitHuba. Prywatne profile, CV, wyniki quizów, adresy i historia aplikacji powstają na koncie operatora.
 
 Przed migracją istniejącej instalacji wykonaj procedurę z OBSLUGA.md; nie uruchamiaj dwóch nadawców równolegle. W pierwotnej konfiguracji jeden harmonogram obsługiwał cztery osoby. Wersję 2.0 początkowo testował autor, a następnie pilotaż rozszerzono na kilku użytkowników. Dalszy rozwój uwzględnia ich informacje zwrotne. Dostępność wysyłki w tle i liczba obsługiwanych osób zależą od narzędzi, limitów konta, zakresu skanu i liczby generowanych CV. Przed dodaniem kolejnych osób sprawdź pełny przebieg dla siebie.
 
