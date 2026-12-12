@@ -14,6 +14,10 @@
 | bestKnowledge | Wiedza i ciekawość świata | 1.0 – dokumentacja wdrożeniowa w przygotowaniu |
 | bestFood | Ciało i nawyki żywieniowe | 1.0 |
 
+## BestModels
+
+[Rankingi modeli AI](https://bestaiai.github.io/bestAiaI/#rank) · [Metodologia, dane i obliczenia](BestModels/README.md)
+
 ## Co oznaczają numery wersji?
 
 - **1.x – etap testów indywidualnych.** Rozwiązanie jest testowane przez autora, bez informacji zwrotnej od innych użytkowników.
@@ -39,9 +43,9 @@ Obecnie pracuję nad wersją 2.1, której celem jest zwiększenie wydajności i 
 
 1. Załóż **nowe konto Gmail przeznaczone wyłącznie dla bestJob**. To skrzynka operatora do wysyłania raportów i odbierania odpowiedzi. Uczestnicy używają swoich dotychczasowych adresów. Na nowym koncie utwórz prywatny folder Google Drive na arkusze i dokumenty.
 2. Utwórz prywatny projekt bestJob w ChatGPT. Połącz Gmail oraz Google Drive z dostępem do Arkuszy Google. Wybierz konto operatora. Do pełnego trybu potrzebujesz też wyszukiwania w internecie, generowania PDF i obsługi harmonogramów z dostępem do tych samych narzędzi.
-3. Pobierz [reguły wspólne](bestjob/REGULY.md), [bestJob](bestjob/BESTJOB.md), [BestJobSender](bestjob/BESTJOB_SENDER.md), [BestJobMonitor](bestjob/BESTJOB_MONITOR.md), [diagnostykę](bestjob/DIAGNOSTYKA.md) i [formaty 1.0/2.0](bestjob/FORMATY.md); dodaj do źródeł projektu. bestJob zbiera odpowiedzi i oferty do prywatnej kolejki, BestJobSender weryfikuje je, przygotowuje mini-quizy i wysyła raport. BestJobMonitor niezależnie sprawdza należne wysyłki i raportuje braki operatorowi, bez wysyłania maili. Każdy moduł stosuje własne reguły i wspólny kontrakt.
-4. Do prywatnego projektu dodaj swoje CV lub wskaż dokumenty, do których masz dostęp. Wklej [prompt pierwszego uruchomienia](bestjob/START.md) jako wiadomość. Zbuduje profil z Twoich materiałów, przygotuje arkusze i pokaże próbny raport. Jeśli korzystasz już z bestJob, wskaż istniejący arkusz, żeby zachować historię.
-5. Po próbie skorzystaj z [poleceń do harmonogramu i obsługi](bestjob/OBSLUGA.md). Samo dodanie plików do projektu nie uruchamia wysyłki. W pierwszym rzeczywistym przebiegu sprawdź wiadomość w Wysłanych, jej załącznik (jeżeli wymagany), odpowiadający jej wpis w arkuszu oraz log diagnostyczny. 
+3. Pobierz [reguły wspólne](BestJob/REGULY.md), [bestJob](BestJob/BESTJOB.md), [BestJobSender](BestJob/BESTJOB_SENDER.md), [BestJobMonitor](BestJob/BESTJOB_MONITOR.md), [diagnostykę](BestJob/DIAGNOSTYKA.md) i [formaty 1.0/2.0](BestJob/FORMATY.md); dodaj do źródeł projektu. bestJob zbiera odpowiedzi i oferty do prywatnej kolejki, BestJobSender weryfikuje je, przygotowuje mini-quizy i wysyła raport. BestJobMonitor niezależnie sprawdza należne wysyłki i raportuje braki operatorowi, bez wysyłania maili. Każdy moduł stosuje własne reguły i wspólny kontrakt.
+4. Do prywatnego projektu dodaj swoje CV lub wskaż dokumenty, do których masz dostęp. Wklej [prompt pierwszego uruchomienia](BestJob/START.md) jako wiadomość. Zbuduje profil z Twoich materiałów, przygotuje arkusze i pokaże próbny raport. Jeśli korzystasz już z bestJob, wskaż istniejący arkusz, żeby zachować historię.
+5. Po próbie skorzystaj z [poleceń do harmonogramu i obsługi](BestJob/OBSLUGA.md). Samo dodanie plików do projektu nie uruchamia wysyłki. W pierwszym rzeczywistym przebiegu sprawdź wiadomość w Wysłanych, jej załącznik (jeżeli wymagany), odpowiadający jej wpis w arkuszu oraz log diagnostyczny. 
 
 Reguły są instrukcjami wykonywanymi przez ChatGPT. GitHub służy do ich dystrybucji. Własną instalację możesz prowadzić bez łączenia GitHuba. Prywatne profile, CV, wyniki quizów, adresy i historia aplikacji powstają na koncie operatora.
 
@@ -52,7 +56,7 @@ Przed migracją istniejącej instalacji wykonaj procedurę z OBSLUGA.md; nie uru
 
 **bestFood** to asystent AI do prowadzenia dziennika żywieniowego: rozpoznaje posiłki ze zdjęć, szacuje gramaturę i kcal, obsługuje prywatnie konfigurowane skróty posiłków i może zapisywać dane do prywatnego arkusza po podłączeniu odpowiedniego narzędzia.
 
-Aby rozpocząć, otwórz [instrukcję bestFood](bestfood/README.md), dołącz [reguły](bestfood/REGULY.md) do własnego projektu ChatGPT i wykorzystaj [prompt startowy](bestfood/START.md). [Konfiguracja arkusza](bestfood/SETUP.md) jest opcjonalna. Repozytorium nie zawiera historii posiłków ani danych zdrowotnych.
+Aby rozpocząć, otwórz [instrukcję bestFood](BestFood/README.md), dołącz [reguły](BestFood/REGULY.md) do własnego projektu ChatGPT i wykorzystaj [prompt startowy](BestFood/START.md). [Konfiguracja arkusza](BestFood/SETUP.md) jest opcjonalna. Repozytorium nie zawiera historii posiłków ani danych zdrowotnych.
 
 ## Feedback i sugestie
 

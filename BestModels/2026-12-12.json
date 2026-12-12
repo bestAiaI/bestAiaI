@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-12",
+  "categories": {
+    "creation": [
+      {
+        "org": "Vals AI",
+        "metric": "ProgramBench",
+        "url": "https://vals-ai.com/benchmarks/programbench",
+        "protocol": "Odsetek programów odtworzonych od zera, które przechodzą wszystkie testy.",
+        "note": "Odczyt tabeli oznaczonej 9 grudnia. Test dotyczy programów wiersza poleceń.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.1": 7.0,
+          "Claude Fable 5.2": 19.0,
+          "Claude Opus 5.5": 18.5,
+          "Claude Sonnet 5.5": 6.5,
+          "GPT-6 Astra": 5.5,
+          "GPT-6.1 Sol": 3.0,
+          "Gemini 4 Argon": 2.5,
+          "Inkling 2 Small": 0.5,
+          "Kimi K3": 2.0,
+          "MiniMax-M4": 1.5,
+          "Muse Wonder Full": 0.5
+        }
+      },
+      {
+        "org": "DuelLab",
+        "metric": "GameBench 2 · Intensive",
+        "url": "https://benchmarks.duellab.org/track-intensive",
+        "protocol": "Modele piszą programy do gry. Wynik 0–100 względem stałej grupy przeciwników w ośmiu grach.",
+        "note": "Bierzemy sklasyfikowane wyniki Intensive, w tym częściowe dla Carbon, Argon, Inkling 2 Small i Kimi K3. To test logiki programu, nie całej aplikacji.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-07",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.1": 93.6,
+          "Claude Fable 5.2": 99.4,
+          "Claude Opus 5.5": 95.0,
+          "Claude Sonnet 5.5": 91.9,
+          "GPT-6 Astra": 94.2,
+          "GPT-6.1 Sol": 91.7,
+          "GPT-6.2 Astra": 97.3,
+          "Gemini 4 Argon": 89.2,
+          "Gemini 4 Carbon": 94.9,
+          "Gemini 4 Neon": 98.0,
+          "Inkling 2 Small": 40.2,
+          "Kimi K3": 45.7
+        }
+      },
+      {
+        "org": "Arena",
+        "metric": "WebDev Arena",
+        "url": "https://arena.ai/leaderboard/code/webdev",
+        "protocol": "Preferencje użytkowników dotyczące aplikacji internetowych, 1 108 548 głosów w zestawieniu.",
+        "note": "Pierwsze 14 miejsc z głosowania. Wartość to 16 minus miejsce. Pomijamy automatyczną ocenę GPT-6.3 Astra.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-10",
+        "kind": "opinion",
+        "unit": "preference",
+        "author": "Arena",
+        "scenario": "Preferencje użytkowników dotyczące aplikacji internetowych, 1 108 548 głosów w zestawieniu.",
+        "scores": {
+          "Claude Fable 5.1": 6,
+          "Claude Fable 5.2": 14,
+          "Claude Opus 5.5": 15,
+          "Claude Sonnet 5.5": 12,
+          "GPT-6 Astra": 11,
+          "GPT-6.1 Sol": 7,
+          "GPT-6.2 Astra": 13,
+          "Gemini 4 Carbon": 9,
+          "Gemini 4 Neon": 10,
+          "MiniMax-M4": 4,
+          "Muse Wonder Full": 2
+        }
+      },
+      {
+        "org": "Intelligence",
+        "metric": "DesignArena · Website Frontend Agentic",
+        "url": "https://intelligence.ai/leaderboard/code/webapps",
+        "protocol": "Porównania działających interfejsów React przez użytkowników. Punkty Elo, np. 1 504 pojedynki dla Opusa 5.5.",
+        "note": "Odczyt 18 widocznych pozycji wykresu. Głosy dotyczą efektu wizualnego i działania interfejsu.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "opinion",
+        "unit": "preference",
+        "author": "Intelligence",
+        "scenario": "Porównania działających interfejsów React przez użytkowników. Punkty Elo, np. 1 504 pojedynki dla Opusa 5.5.",
+        "scores": {
+          "Claude Fable 5.1": 1277,
+          "Claude Fable 5.2": 1341,
+          "Claude Opus 5.5": 1307,
+          "Claude Sonnet 5.5": 1282,
+          "GPT-6 Astra": 1344,
+          "GPT-6.2 Astra": 1327,
+          "Gemini 4 Argon": 1290,
+          "Gemini 4 Carbon": 1320,
+          "Gemini 4 Neon": 1295,
+          "Inkling 2 Small": 1275,
+          "Kimi K3": 1253,
+          "MiniMax-M4": 1306,
+          "Muse Wonder Full": 1306
+        }
+      }
+    ],
+    "engineering": [
+      {
+        "org": "Scale AI",
+        "metric": "SWE Atlas",
+        "url": "https://labs.scale.com/leaderboard/swe-atlas?tab=overall",
+        "protocol": "Wynik ogólny 0–100 za rozumienie repozytorium, testy i refaktoryzację.",
+        "note": "Odczyt tabeli Overall. Claude Code, Codex i Antigravity CLI mają różne możliwości.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.1": 76.45,
+          "Claude Fable 5.2": 80.55,
+          "Claude Opus 5.5": 77.45,
+          "Claude Sonnet 5.5": 68.28,
+          "GPT-6 Astra": 69.42,
+          "GPT-6.2 Astra": 60.46,
+          "Gemini 4 Carbon": 71.45,
+          "Gemini 4 Hydrogen": 71.98,
+          "Gemini 4 Neon": 72.01
+        }
+      },
+      {
+        "org": "Vals AI",
+        "metric": "Terminal-Bench 4.1",
+        "url": "https://vals-ai.com/benchmarks/terminal-bench-4-1",
+        "protocol": "Odsetek zaliczonych zadań w terminalu z tym samym narzędziem Mini-SWE-agent.",
+        "note": "Odczyt wyników Vals AI z tabeli oznaczonej 10 grudnia. Test obejmuje również operacje systemowe.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.2": 66.16,
+          "Claude Opus 5.5": 62.12,
+          "Claude Sonnet 5.5": 63.64,
+          "GPT-6.2 Astra": 65.66,
+          "Gemini 4 Carbon": 64.14,
+          "Gemini 4 Hydrogen": 53.53,
+          "Gemini 4 Neon": 63.64,
+          "MiniMax-M4": 44.95,
+          "Muse Wonder Full": 56.57
+        }
+      },
+      {
+        "org": "Artificial Analysis",
+        "metric": "FrontierCode-AA 2.0",
+        "url": "https://artificialanalysis.ai/evaluations/frontiercode-2-0",
+        "protocol": "Wynik procentowy za zmiany w 132 zadaniach w repozytoriach, trzy próby na zadanie.",
+        "note": "Odczyt pierwszych 60 konfiguracji przez BenchLeader. Bierzemy najwyższy dostępny poziom rozumowania danej wersji. Test prowadzi Artificial Analysis, część kryteriów ocenia GPT-6 Luna.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.1": 31.4,
+          "Claude Fable 5.2": 48.8,
+          "Claude Opus 5.5": 46.9,
+          "Claude Sonnet 5.5": 41.9,
+          "GPT-6 Astra": 42.4,
+          "GPT-6.2 Astra": 45.4,
+          "Gemini 4 Carbon": 40.6,
+          "Gemini 4 Hydrogen": 39.0,
+          "Gemini 4 Neon": 44.4,
+          "MiniMax-M4": 32.9,
+          "Muse Wonder Full": 37.8
+        }
+      },
+      {
+        "org": "Arena",
+        "metric": "Coding · Task Completion",
+        "url": "https://arena.ai/leaderboard/agent/code",
+        "protocol": "Użytkownicy potwierdzają, czy agent zakończył zadanie. Indeks odpowiedzi tak/nie. Cała kategoria obejmuje 1 084 186 sesji, liczba odpowiedzi w tej próbie jest nieznana.",
+        "note": "Pierwszych 15 konfiguracji w sekcji Signal Performance. Dla tej samej wersji bierzemy najwyższy poziom rozumowania. To ocena użytkowników, bez automatycznych sygnałów.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-09",
+        "kind": "opinion",
+        "unit": "preference",
+        "author": "Arena",
+        "scenario": "Użytkownicy potwierdzają, czy agent zakończył zadanie. Indeks odpowiedzi tak/nie. Cała kategoria obejmuje 1 084 186 sesji, liczba odpowiedzi w tej próbie jest nieznana.",
+        "scores": {
+          "Claude Fable 5.1": 1250,
+          "Claude Fable 5.2": 1321,
+          "Claude Opus 5.5": 1356,
+          "Claude Sonnet 5.5": 1240,
+          "GPT-6 Astra": 1320,
+          "GPT-6.2 Astra": 1254,
+          "Gemini 4 Carbon": 1296,
+          "Gemini 4 Hydrogen": 1238,
+          "Gemini 4 Neon": 1295,
+          "MiniMax-M4": 1226,
+          "Muse Wonder Full": 1241
+        }
+      }
+    ],
+    "agents": [
+      {
+        "org": "Zapier",
+        "metric": "AutomationBench 1.5.3",
+        "url": "https://zapier.com/benchmarks",
+        "protocol": "Odsetek zadań wykonanych poprawnie we wszystkich pięciu próbach na 100 scenariuszach biznesowych.",
+        "note": "Widok Best effort, pass⁵. Porównujemy oferowane konfiguracje dla pracy biurowej.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.1": 11,
+          "Claude Fable 5.2": 45,
+          "Claude Opus 5.5": 27,
+          "Claude Sonnet 5.5": 35,
+          "GPT-6 Astra": 19,
+          "GPT-6.1 Sol": 16,
+          "Gemini 4 Argon": 28,
+          "Gemini 4 Carbon": 45,
+          "Gemini 4 Hydrogen": 44,
+          "Gemini 4 Neon": 71
+        }
+      },
+      {
+        "org": "Argo-Bench",
+        "metric": "Enterprise data science",
+        "url": "https://argo-bench.com/",
+        "protocol": "Średnia ocena z 210 zadań analitycznych w skali 0–100.",
+        "note": "Widok By model. Neon i Carbon w High, GPT-6.3 Astra i Fable 5.2 w Extra high.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.2": 70.0,
+          "Claude Opus 5.5": 58.3,
+          "Claude Sonnet 5.5": 49.7,
+          "GPT-6 Astra": 50.3,
+          "GPT-6.1 Sol": 47.4,
+          "GPT-6.2 Astra": 62.6,
+          "Gemini 4 Argon": 53.7,
+          "Gemini 4 Carbon": 62.2,
+          "Gemini 4 Neon": 64.4
+        }
+      },
+      {
+        "org": "Vals AI",
+        "metric": "Excel Modeling Benchmark 1.1",
+        "url": "https://www.vals-ai.com/benchmarks/emb-v1-1",
+        "protocol": "Poprawność pracy z arkuszami finansowymi w procentach.",
+        "note": "Odczyt tabeli Accuracy. Wydawca oznaczył zestaw datą 9 grudnia. To osobny test arkuszy, nie pomiar obsługi Gmaila.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-12",
+        "kind": "measurement",
+        "unit": "higher",
+        "scores": {
+          "Claude Fable 5.1": 76.73,
+          "Claude Fable 5.2": 77.38,
+          "Claude Opus 5.5": 75.84,
+          "Claude Sonnet 5.5": 75.9,
+          "GPT-6 Astra": 72.68,
+          "GPT-6.1 Sol": 71.09,
+          "GPT-6.2 Astra": 76.03,
+          "Gemini 4 Argon": 74.83,
+          "Gemini 4 Carbon": 76.47,
+          "Gemini 4 Hydrogen": 75.8,
+          "Gemini 4 Neon": 76.46
+        }
+      },
+      {
+        "org": "Arena",
+        "metric": "Work · Task Completion",
+        "url": "https://arena.ai/leaderboard/agent/work",
+        "protocol": "Użytkownicy potwierdzają, czy agent zakończył zadanie. Indeks odpowiedzi tak/nie. Cała kategoria obejmuje 1 843 041 sesji, liczba odpowiedzi w tej próbie jest nieznana.",
+        "note": "Pierwszych 15 konfiguracji w sekcji Signal Performance. Dla tej samej wersji bierzemy najwyższy poziom rozumowania. To ocena użytkowników, bez automatycznych sygnałów.",
+        "checked": "2026-12-12",
+        "asof": "2026-12-09",
+        "kind": "opinion",
+        "unit": "preference",
+        "author": "Arena",
+        "scenario": "Użytkownicy potwierdzają, czy agent zakończył zadanie. Indeks odpowiedzi tak/nie. Cała kategoria obejmuje 1 843 041 sesji, liczba odpowiedzi w tej próbie jest nieznana.",
+        "scores": {
+          "Claude Fable 5.1": 1228,
+          "Claude Fable 5.2": 1290,
+          "Claude Opus 5.5": 1272,
+          "Claude Sonnet 5.5": 1270,
+          "GPT-6 Astra": 1273,
+          "GPT-6.1 Sol": 1208,
+          "GPT-6.2 Astra": 1204,
+          "Gemini 4 Argon": 1206,
+          "Gemini 4 Carbon": 1260,
+          "Gemini 4 Hydrogen": 1216,
+          "Gemini 4 Neon": 1258
+        }
+      }
+    ],
+    "value": []
+  },
+  "missing": {
+    "value": "Brak porównywalnych opinii o kosztach udanego zadania dla dziesięciu modeli. Sam cennik API nie wystarcza."
+  },
+  "caveats": "GPT-6.3 Astra nie ma wymaganych ocen użytkowników w analizowanej próbie. W WebDev ma tylko ocenę automatyczną. Brak miejsca nie oznacza słabego wyniku. Pomiary i opinie pochodzą z różnych środowisk. Przy 3/4 jeden pomiar może decydować o całej części technicznej, jak u GPT-6.2 Astra i Neona w tworzeniu aplikacji. Przy uwzględnieniu wyłącznie pełnych danych DuelLab zmienia się kolejność za liderem. W każdym możliwym przeliczeniu bez jednego źródła w stałej grupie prowadzi Fable 5.2. Bez głosów Arena w inżynierii i automatyzacjach brakuje składowej użytkowników. Testy programistyczne nie mierzą bezpośrednio projektowania architektury."
+}
