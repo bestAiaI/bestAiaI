@@ -1,6 +1,6 @@
 # Zarządzanie bestAiaI
 
-Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. Agenci mogą aktualizować własną dokumentację. TechLead jest niezależny. GitHub jest głównym publicznym źródłem dokumentacji; język polski; nazwy: bestAiaI, bestJob, bestKnowledge, bestFood.
+Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. Agenci mogą aktualizować własną dokumentację. TechLead jest niezależny. Głównym publicznym źródłem dokumentacji jest GitHub. Dokumentację prowadzimy po polsku. W ramach bestAiaI rozwijamy projekty BestJob, BestKnowledge, BestFood i BestModel.
 
 Wersje agentów są niezależne. Przed pilotażem sprawdzamy luki logiczne, przypadki brzegowe, prywatność, bezpieczeństwo i kompletność instrukcji. Wersje 1.x są testowane przez autora, bez informacji zwrotnej od innych użytkowników. Przejście do serii 2.x oznacza przeprowadzenie testów również z innymi użytkownikami, udział co najmniej kilku osób w pilotażu i rozwój oparty na ich informacjach zwrotnych. Pilotaż nie jest obowiązkowy dla serii 1.x. Numer główny opisuje etap dojrzałości agenta, nie gwarantuje stabilności każdego kolejnego wydania; wersje w opracowaniu oznaczamy jawnie. Changelog i komunikat społecznościowy są preferowane przy wydaniach.
 
