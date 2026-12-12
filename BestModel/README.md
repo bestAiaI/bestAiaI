@@ -15,11 +15,11 @@
 
 | Platforma | Aplikacje | Inżynieria | Automatyzacja | Oszczędność | Suma |
 |---|---:|---:|---:|---:|---:|
-| Claude | 283,0 | 249,1 | 237,4 | 180,0 | **949,5** |
-| Gemini | 171,9 | 143,4 | 220,2 | 273,0 | **808,5** |
-| ChatGPT | 181,3 | 106,3 | 87,4 | 34,3 | **409,3** |
+| Claude | 97,7 | 97,5 | 95,8 | 80,5 | **371,5** |
+| Gemini | 79,6 | 62,2 | 76,9 | 100,0 | **318,7** |
+| ChatGPT | 81,8 | 54,4 | 50,6 | 21,7 | **208,5** |
 
-Warunkiem rekomendacji jest obecność co najmniej jednego modelu w TOP 10 automatyzacji. Sumujemy opublikowane punkty wszystkich modeli platformy z czterech TOP 10 wraz z remisami. Więcej modeli w czołówce zwiększa sumę. Automatyzacja wpływa też na oszczędność. Sprawdź dostęp do wybranego modelu i integracji na swoim koncie.
+Warunkiem rekomendacji jest obecność co najmniej jednego modelu w TOP 10 automatyzacji. W każdym z czterech TOP 10 liczymy tylko najlepszy wynik platformy. Remis liczymy raz, a brak modelu w danej dziesiątce daje 0 pkt. Maksymalny wynik to 400 pkt. Automatyzacja wpływa też na oszczędność. Sprawdź dostęp do wybranego modelu i integracji na swoim koncie.
 
 ## Jak mierzymy oszczędność
 

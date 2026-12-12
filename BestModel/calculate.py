@@ -53,7 +53,7 @@ def derive(quality,data):
     groups.append(dict(value))
     tools={}
     for name in set(mapping[m] for m in groups[2]):
-        parts=[round(sum(v for m,v in group.items() if mapping.get(m)==name),1) for group in groups]
+        parts=[max((v for m,v in group.items() if mapping.get(m)==name),default=0) for group in groups]
         tools[name]=(round(sum(parts),1),parts)
     return value,sorted(tools.items(),key=lambda x:(-x[1][0],x[0])),costs,ratios
 
