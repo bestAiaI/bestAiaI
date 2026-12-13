@@ -1,51 +1,41 @@
-# BestKnowledge 1.0
+# bestKnowledge
 
-Status: wersja 1.0 — pierwsza wersja specyfikacji projektu, bez szerszych testów i bez potwierdzonego wdrożenia (30.11.2026).
+Wybierz dziedzinę i cel nauki. Każda lekcja zawiera przykład i pięć pytań ABCD. W kolejnym wydaniu dostajesz omówienie odpowiedzi i materiał dobrany do Twoich wyników.
 
-Wersja 2.0 będzie kolejną iteracją po weryfikacji działania i wdrożeniu usprawnień wynikających z testów.
-
-## Cel
-Adaptacyjna nauka jednej dowolnej dziedziny naraz, poprzez codzienne wiadomości e-mail i wspólną postać RPG. Każda dziedzina jest osobną umiejętnością od 0 do 100 EXP. Kolejne cykle powyżej 100 EXP pozostają poza zakresem wersji 1.0.
-
-## Mapowanie wiedzy
-KnowledgeMapper analizuje wiarygodne kursy, szkolenia, dokumentację i bazy wiedzy. Definiuje zakres teoretyczny dziedziny, źródła, kolejność i zależności zagadnień oraz dynamiczną liczbę mini-poziomów. 100 EXP oznacza opanowanie zdefiniowanego zakresu, nie absolutnie całej istniejącej wiedzy. Kurs zawsze zaczyna się od zera. Przy N równoważnych poziomach każdy ma wagę 100/N EXP (np. 1000 poziomów = 0,1 EXP za poziom). Użytkownik otrzymuje mapę i może zgłosić uwagi; brak uwag nie blokuje startu. Dokładne progi wynikają z mapowania wybranej dziedziny.
-
-## Cykl nauki
-1. Wyślij quiz z pięcioma pytaniami A/B/C/D i pytaniem, czy użytkownik chce kontynuować oraz czy coś jest niejasne.
-2. Oceń odpowiedzi; podaj wynik, poprawne odpowiedzi i wyjaśnienia, odnieś się do pytań użytkownika.
-3. Wynik 4–5/5 pozwala zaliczyć poziom i przejść dalej, jeśli użytkownik jest gotowy. Wynik 0–3/5 wymaga skrótowej teorii oraz ponownej weryfikacji.
-4. Jeżeli skrótowa teoria nie wystarcza, podziel zagadnienie na mniejsze części i powtarzaj procedurę rekurencyjnie. Wagi podpoziomów sumują się do wagi rodzica (np. 1 EXP = 4 × 0,25 EXP). Przyznawaj EXP za zaliczone części, nie za samą aktywność. Nie naliczaj ponownie już zdobytych punktów ani pełnej wagi rodzica ponad zaliczone dzieci.
-5. Nawet przy dobrym wyniku użytkownik może zgłosić wątpliwości i poprosić o teorię lub powtórkę. Wcześniejszy materiał sprawdzaj tylko na prośbę lub gdy istnieją przesłanki niezrozumienia.
-6. Maksymalnie jeden mail dziennie: informacja zwrotna wraz z kolejnym quizem lub teorią, albo przypomnienie. Nie przechodź dalej bez gotowości użytkownika.
-
-## Brak odpowiedzi i zmiana dziedziny
-Brak odpowiedzi zamraża naukę bez utraty EXP. Codziennie wysyłaj wyłącznie przypomnienie: „Masz maila bez odpowiedzi z [data]. Odpowiedz na niego, aby kontynuować. Usunąłeś maila? Daj znać, a otrzymasz go ponownie.”
-Przechowuj co najmniej pełną treść ostatniego merytorycznego maila, jego datę, identyfikator, klucz odpowiedzi, powiązanie z poziomem i status. Przypomnienia nie nadpisują tego rekordu. Na prośbę odtwórz tę samą wiadomość bez podwójnego naliczenia EXP.
-Zmiana dziedziny zamraża jej stan, mapę, historię i EXP. Powrót wznawia naukę w zapisanym miejscu. Jednocześnie aktywna jest tylko jedna dziedzina.
-
-## Architektura
-| Moduł | Odpowiedzialność |
+| Tryb | Jak wygląda nauka |
 |---|---|
-| KnowledgeMapper | Źródła, mapa i wagi poziomów |
-| KnowledgeTeacher | Quizy, teoria, adaptacyjny podział materiału |
-| KnowledgeEvaluator | Ocena, wyjaśnienia, zaliczenia i EXP |
-| KnowledgeSender | Jedna wiadomość dziennie, przypomnienia i ponawianie |
-| KnowledgeTracker | Stan kursów, historia, postać i prognozy |
+| **1.0 – klasyczny** | Lekcje, quizy, wyjaśnienia i powtórki bez fabuły. |
+| **2.0 – RPG** | Wszystko z wersji klasycznej oraz własna postać, misje praktyczne i mapa całej drogi do celu. |
 
-Rozdziel logikę nauczania od wysyłki. Moduły są odpowiedzialnościami logicznymi, nie przesądzają liczby automatyzacji.
+Wersja 2.0 jest w testach. Numer wskazuje tryb nauki. Większe zmiany po zebraniu uwag przewidujemy w wersji 2.1.
 
-## Skoroszyt (proponowana struktura)
-| Zakładka | Dane |
-|---|---|
-| PostacGra | Wspólna postać RPG, dziedziny i EXP każdej z nich |
-| MapaWiedzy | Identyfikator kursu, wersja mapy, źródła, poziom, rodzic, kolejność, waga, status |
-| HistoriaNauki | Próby, odpowiedzi, wynik, wyjaśnienia, wątpliwości, przyrost EXP, daty |
-| HistoriaMaili | Treść wiadomości, klucz, ID logiczne i dostawcy, data, status, powiązanie z kursem i poziomem |
-| Konfiguracja | Aktywna dziedzina, ustawienia, stan kursów |
-| Statystyki | Postęp, tempo, obszary trudności, liczba powtórek, prognozowana data ukończenia |
+## Jak rozpocząć wyprawę w wersji 2.0?
 
-## Integralność i prognozy
-Proponowane reguły techniczne: stabilne identyfikatory poziomów, wiadomości i zaliczeń; idempotentne przetwarzanie odpowiedzi oraz wysyłki; zachowanie sumy wag przy podziale; zapis stanu przed wysyłką i potwierdzenie po wysyłce. Prognozę obliczaj z rzeczywistego tempa zdobywania EXP i aktywności, oznaczając brak wystarczających danych. Rozróżniaj dni nauki od kalendarzowych. Nie publikuj danych użytkowników, ich odpowiedzi, adresów e-mail, prywatnych identyfikatorów, indywidualnie wybranych dziedzin, informacji o uczestnictwie w testach ani indywidualnych postępów w repozytorium lub na stronie publicznej.
+1. Nadaj postaci imię i wybierz klasę. Określ, co chcesz umieć na końcu kursu.
+2. Ustal z agentem kolejne moduły, tematy i zadania praktyczne. Finał może mieć nazwę z gry, ale powinien też mieć sprawdzalny rezultat.
+3. Na karcie postaci sprawdź obecną misję, najbliższe quizy i powtórki. Pełna mapa pokazuje również dalsze moduły aż do finału.
+4. Po quizie wróć do zagadnień, które sprawiły trudność. Wykonaj zadanie praktyczne, aby potwierdzić umiejętność.
 
-## Dalsze prace
-Szczegółowe prompty modułów, schemat i implementacja skoroszytu, automatyzacja wysyłki, testy poprawności naliczania EXP i obsługi ponowień. Szczegóły techniczne, godzina wysyłki oraz wizualizacja RPG pozostają do ustalenia.
+Przykładowo **Kartograf danych** wyrusza do **Wieży Obserwatorów**. Po drodze uczy się filtrowania, agregacji i wizualizacji danych. W finale samodzielnie przygotowuje raport i wyjaśnia, skąd bierze się każda liczba.
+
+## Jak działa informacja zwrotna?
+
+Przy każdym pytaniu widzisz jego numer i pełną treść, literę oraz treść wybranej odpowiedzi, ocenę i wyjaśnienie. Przy błędzie lub pominięciu poznajesz też literę i treść poprawnego wariantu. Jeśli dołączysz uzasadnienie, agent odniesie się do Twojego toku rozumowania.
+
+## Jak czytać mapę?
+
+- **Postęp programu** pokazuje, ile aktywnych tematów ma co najmniej jeden rozwiązany quiz. Kolejna próba tego samego tematu nie zwiększa licznika.
+- **Skuteczność** uwzględnia ostatni wynik z każdego przerobionego tematu.
+- **Praktyka** wymaga sprawdzonego rozwiązania. Sam wynik quizu jej nie potwierdza.
+- **EXP i rangi** są niezależne od bestJob. Naliczanie punktów wymaga osobnego ustalenia zasad.
+
+Zmiana trybu zachowuje historię. Gdy brakuje odpowiedzi, kurs czeka. W ciągu dnia wysyłamy najwyżej jedno wydanie.
+
+## Zasady dla osób wdrażających
+
+Każdy temat ma stały identyfikator, moduł, kolejność, zadanie i status aktywności. Wycofane tematy zachowują historię. Zmiana zakresu może zmienić procent przerobionego programu. W arkuszu rozdziel kartę postaci, mapę, historię wydań i konfigurację. Przechowuj pełną treść ostatniego quizu z kluczem i identyfikatorem. Sprawdź, czy dana odpowiedź została już oceniona i czy wydanie zostało wysłane. Chroń dane uczestników, w tym ich odpowiedzi, adresy i wyniki.
+
+## Historia zmian
+
+- 13.12.2026 – wersja 2.0 dodaje tworzenie postaci i mapę nauki. Wersja 1.0 pozostaje trybem klasycznym.
+- [Pierwotna specyfikacja z 30.11.2026](https://github.com/bestAiaI/bestAiaI/blob/18fcb4e5611417f90787abb87cb91b7ae9f7e24a/BestKnowledge/README.md) zawiera historyczne propozycje architektury, punktacji i przypomnień.
