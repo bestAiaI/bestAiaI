@@ -11,6 +11,10 @@
 
 ## Zaległy raport
 
+W bestJob 2.1 możesz zainstalować [bestPonów 1.0](skills/bestponow1v0/SKILL.md) w ChatGPT. Pobierz plik SKILL.md, dołącz go do rozmowy i poproś o instalację. W projekcie z konfiguracją bestJob wpisz `/bestponow1v0 bestJob status`, żeby sprawdzić zaległości bez zmian. Polecenie `/bestponow1v0 bestJob` wznawia brakujące etapy i prosi o zgodę przed wysyłką. Działa też dla jednej osoby. Przy niepewnym wyniku poprzedniej próby wstrzymuje wysyłkę.
+
+Samo `/bestponow1v0` sprawdza również bestKnowledge, jeśli masz skonfigurowany kurs. Bez instalacji możesz użyć poniższego polecenia.
+
 ```text
 Sprawdź brakujące wysyłki za wskazany przeze mnie dzień i dla wskazanej osoby. Porównaj Wysłane z dziennikiem. Jeśli mail istnieje, napraw tylko wpis. Jeśli wysyłka rzeczywiście nie nastąpiła, wykonaj jeden raport za wskazany dzień z aktualną weryfikacją ofert i zapisz rzeczywisty czas wysyłki. Jeżeli trwa drugi przebieg, najpierw ustal jego wynik.
 ```
