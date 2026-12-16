@@ -1,8 +1,8 @@
 # Zarządzanie bestAiaI
 
-Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. Agenci mogą aktualizować własną dokumentację. TechLead jest niezależny. Głównym publicznym źródłem dokumentacji jest GitHub. Dokumentację prowadzimy po polsku. W ramach bestAiaI rozwijamy projekty BestJob, BestKnowledge, BestFood i BestModel.
+Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. Agenci mogą aktualizować własną dokumentację. TechLead jest niezależny. Głównym publicznym źródłem dokumentacji jest GitHub. Dokumentację prowadzimy po polsku. W ramach bestAiaI rozwijamy projekty bestJob, bestKnowledge, bestFood i bestModel.
 
-Wersje agentów są niezależne. Przed pilotażem sprawdzamy luki logiczne, przypadki brzegowe, prywatność, bezpieczeństwo i kompletność instrukcji. W bestKnowledge numer wskazuje tryb nauki. Wersja 1.0 to tryb klasyczny, a wersja 2.0 to RPG z tworzeniem postaci i mapą całego procesu nauki. Status testów podajemy osobno.
+Wersje agentów są niezależne. Przed pilotażem sprawdzamy luki logiczne, przypadki brzegowe, prywatność, bezpieczeństwo i kompletność instrukcji. W bestKnowledge 1.0 wprowadza tryb klasyczny, a 2.0 dodaje RPG. Wersja 2.1 rozwija oba tryby o profil umiejętności. Połączenie z bestJob jest dobrowolne i dotyczy jednej osoby. Status testów podajemy osobno.
 
 Dla pozostałych agentów obowiązują następujące zasady. Wersje 1.x są testowane przez autora, bez informacji zwrotnej od innych użytkowników. Przejście do serii 2.x oznacza przeprowadzenie testów również z innymi użytkownikami, udział co najmniej kilku osób w pilotażu i rozwój oparty na ich informacjach zwrotnych. Pilotaż nie jest obowiązkowy dla serii 1.x. Numer główny opisuje etap dojrzałości agenta, nie gwarantuje stabilności każdego kolejnego wydania; wersje w opracowaniu oznaczamy jawnie. Changelog i komunikat społecznościowy są preferowane przy wydaniach.
 

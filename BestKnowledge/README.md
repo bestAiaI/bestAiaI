@@ -1,4 +1,26 @@
-# bestKnowledge
+# bestKnowledge 2.1
+
+## Co nowego w 2.1?
+
+**Jeden prywatny profil umiejętności na wszystkie kursy.** Możesz prowadzić go w samym bestKnowledge. Jeśli korzystasz też z bestJob, połącz oba projekty z tym samym arkuszem. Każdy uczestnik ma własny profil.
+
+Po pięciu pytaniach quizu możesz dostać **jedno opcjonalne pytanie spoza kursu**. Pojęcia dotyczą głównie IT, a także innych dziedzin, np. komunikacji. Kategorie mogą pochodzić z Twoich umiejętności w bestJob. Samoocenę wpisujesz samodzielnie.
+
+> Na ile samodzielnie potrafisz użyć funkcji okienkowych w SQL do obliczenia sumy narastającej?
+
+| Ocena | Co oznacza |
+|---|---|
+| 1 | Jeszcze nie znam tego zagadnienia. |
+| 2 | Znam teorię. |
+| 3 | Potrafię to zrobić z pomocą. |
+| 4 | Potrafię to zrobić samodzielnie. |
+| 5 | Potrafię też nauczyć tego inną osobę. |
+
+Dopisz do odpowiedzi **„Samoocena 3/5”** albo wybierz ocenę w arkuszu. Możesz pominąć pytanie bez wpływu na quiz, postęp, EXP i kolejną lekcję.
+
+W profilu widzisz konkretną czynność, datę oceny i opcjonalny przykład. bestJob może wykorzystać deklarację do przygotowania rozmowy, np. zaproponować ćwiczenie z funkcji okienkowych przed rekrutacją. Samoocena nie potwierdza doświadczenia zawodowego i nie wyklucza ofert.
+
+## Wybierz tryb nauki
 
 Wybierz dziedzinę i cel nauki. Każda lekcja zawiera przykład i pięć pytań ABCD. W kolejnym wydaniu dostajesz omówienie odpowiedzi i materiał dobrany do Twoich wyników.
 
@@ -7,9 +29,9 @@ Wybierz dziedzinę i cel nauki. Każda lekcja zawiera przykład i pięć pytań 
 | **1.0 – klasyczny** | Lekcje, quizy, wyjaśnienia i powtórki bez fabuły. |
 | **2.0 – RPG** | Wszystko z wersji klasycznej oraz własna postać, misje praktyczne i mapa całej drogi do celu. |
 
-Wersja 2.0 jest w testach. Numer wskazuje tryb nauki. Większe zmiany po zebraniu uwag przewidujemy w wersji 2.1.
+Oba tryby są dostępne w aktualnej wersji 2.1. Na podstawie uwag będziemy dopasowywać pytania i sposób korzystania z profilu.
 
-## Jak rozpocząć wyprawę w wersji 2.0?
+## Jak rozpocząć wyprawę w trybie RPG?
 
 1. Nadaj postaci imię i wybierz klasę. Określ, co chcesz umieć na końcu kursu.
 2. Ustal z agentem kolejne moduły, tematy i zadania praktyczne. Finał może mieć nazwę z gry, ale powinien też mieć sprawdzalny rezultat.
@@ -29,13 +51,19 @@ Przy każdym pytaniu widzisz jego numer i pełną treść, literę oraz treść 
 - **Praktyka** wymaga sprawdzonego rozwiązania. Sam wynik quizu jej nie potwierdza.
 - **EXP i rangi** są niezależne od bestJob. Naliczanie punktów wymaga osobnego ustalenia zasad.
 
-Zmiana trybu zachowuje historię. Gdy brakuje odpowiedzi, kurs czeka. W ciągu dnia wysyłamy najwyżej jedno wydanie.
+Zmiana trybu zachowuje historię. Gdy brakuje odpowiedzi, kurs czeka. W trybie ręcznym po pełnej odpowiedzi możesz przejść do następnej lekcji jeszcze tego samego dnia.
 
 ## Zasady dla osób wdrażających
 
 Każdy temat ma stały identyfikator, moduł, kolejność, zadanie i status aktywności. Wycofane tematy zachowują historię. Zmiana zakresu może zmienić procent przerobionego programu. W arkuszu rozdziel kartę postaci, mapę, historię wydań i konfigurację. Przechowuj pełną treść ostatniego quizu z kluczem i identyfikatorem. Sprawdź, czy dana odpowiedź została już oceniona i czy wydanie zostało wysłane. Chroń dane uczestników, w tym ich odpowiedzi, adresy i wyniki.
 
+### Połączenie profilu z bestJob
+
+W prywatnym arkuszu „BK — Samoocena” przechowuj kategorię, czynność, ocenę, datę, przykład, opcjonalny identyfikator umiejętności i klucz wydania. Po zgodzie uczestnika powiąż jego identyfikator z jednym skoroszytem bestKnowledge w „BJ — profile wiedzy”. Potwierdź zgodność obu stron w „BK — zasady”. Przy braku zgodności pomiń połączenie. Nie publikuj arkuszy ani danych uczestników.
+
 ## Historia zmian
+
+- 16.12.2026 – wersja 2.1 dodaje samoocenę spoza kursu i wspólny profil z bestJob.
 
 - 13.12.2026 – wersja 2.0 dodaje tworzenie postaci i mapę nauki. Wersja 1.0 pozostaje trybem klasycznym.
 - [Pierwotna specyfikacja z 30.11.2026](https://github.com/bestAiaI/bestAiaI/blob/18fcb4e5611417f90787abb87cb91b7ae9f7e24a/BestKnowledge/README.md) zawiera historyczne propozycje architektury, punktacji i przypomnień.

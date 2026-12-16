@@ -11,7 +11,7 @@
 | Agent | Obszar | Wersja |
 |---|---|---|
 | bestJob | Kariera i kompetencje zawodowe | 2.0 – pilotaż; 2.1 w opracowaniu |
-| [bestKnowledge](BestKnowledge/README.md) | Nauka i rozwój umiejętności | 1.0 – tryb klasyczny · 2.0 – RPG z postacią i mapą nauki |
+| [bestKnowledge](BestKnowledge/README.md) | Nauka i rozwój umiejętności | **2.1 – profil umiejętności wspólny z bestJob** |
 | bestFood | Ciało i nawyki żywieniowe | 1.0 |
 
 ## bestModel
@@ -22,7 +22,7 @@
 
 ## Co oznaczają numery wersji?
 
-W **bestKnowledge** numer oznacza tryb nauki. Wersja 1.0 pozostaje dostępna jako tryb klasyczny, a 2.0 dodaje postać i mapę całego kursu. Status testów opisujemy osobno.
+**bestKnowledge 2.1** pozwala prowadzić jeden prywatny profil umiejętności niezależnie od kursu. Wybierasz tryb klasyczny (1.0) albo RPG z postacią i mapą nauki (2.0). Po quizie możesz ocenić jedną umiejętność spoza kursu w skali 1–5. Po połączeniu z bestJob te same oceny pomogą Ci przygotować się do rozmowy o pracę.
 
 Dla pozostałych agentów obowiązują poniższe oznaczenia.
 
@@ -34,7 +34,7 @@ Numer główny określa etap dojrzałości projektu, a nie gwarancję pełnej st
 ## Mail + Arkusz + Chat
 Mail wspiera regularność i indywidualną komunikację; arkusz przechowuje prywatne dane i postępy; chat służy rozmowie, analizie i personalizacji. Dostępność kanałów zależy od agenta i konfiguracji.
 
-Tryb RPG możesz wybrać w bestJob i bestKnowledge. W bestKnowledge 2.0 tworzysz postać, wybierasz cel i śledzisz na mapie tematy, powtórki oraz zadania praktyczne. bestFood działa bez RPG.
+Tryb RPG możesz wybrać w bestJob i bestKnowledge. W trybie RPG bestKnowledge tworzysz postać, wybierasz cel i śledzisz na mapie tematy, powtórki oraz zadania praktyczne. bestFood działa bez RPG.
 
 [Manifest](MANIFESTO.md) · [Zasady zarządzania](GOVERNANCE.md) · [Roadmapa](ROADMAP.md) · [Społeczność na Facebooku](https://www.facebook.com/share/g/1EMBjhTcqC/)
 
