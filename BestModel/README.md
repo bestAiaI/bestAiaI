@@ -2,6 +2,14 @@
 
 [Zobacz rankingi bestAiaI](https://bestaiai.github.io/bestAiaI/#rank) · [Dane z 12 grudnia 2026](2026-12-12.json) · [Obliczenia](calculate.py)
 
+## Dodatkowe źródło od 24 grudnia 2026
+
+[Epoch Capabilities Index (ECI)](https://epoch.ai/eci?tab=leaderboard) służy do porównania ogólnych możliwości modeli z wynikami w konkretnych zastosowaniach bestModel.
+
+Przy każdej aktualizacji sprawdź liderów ECI i nowe modele. Porównaj dokładne wersje z liderami trzech kategorii jakości. Zapisz datę odczytu, wyniki, remisy i odnośniki do kart modeli. Gdy brakuje pomiaru, oznacz brak danych. Nowe modele sprawdź w źródłach właściwych dla danej kategorii. ECI łączy wiele testów, więc nie doliczaj go ponownie do punktów, liczby wydawców, pokrycia ani prognoz.
+
+Stan na 24.12.2026 — [GPT-Ada](https://epoch.ai/models/gpt-ada) 177 ECI, [Claude Opus 5.6 i GPT-6.3 Astra](https://epoch.ai/models/claude-opus-5-6) po 175 ECI, Claude Fable 5.2 172 ECI.
+
 ## Wydanie z 12 grudnia 2026
 
 | Zastosowanie | 1. miejsce | 2. miejsce | 3. miejsce |
