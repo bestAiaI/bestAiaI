@@ -2,6 +2,36 @@
 
 [Zobacz rankingi bestAiaI](https://bestaiai.github.io/bestAiaI/#rank) · [Dane z 12 grudnia 2026](2026-12-12.json) · [Obliczenia](calculate.py)
 
+## Z jakich rankingów korzystamy i kto je przygotowuje?
+
+W każdej z trzech kategorii jakości 75% punktów pochodzi z testów, a 25% z głosów lub zachowań użytkowników. Najpierw sprawdzamy, jaki procent rywali model pokonał w danym zestawieniu. Remis liczymy jako pół wygranej. Następnie uśredniamy wyniki osobno dla testów i opinii, po czym stosujemy wagi 75% i 25%.
+
+### Tworzenie aplikacji
+
+**Testy.** Vals AI w [ProgramBench](https://vals-ai.com/benchmarks/programbench) sprawdza, czy odtworzony program przechodzi testy. DuelLab w [GameBench 2](https://benchmarks.duellab.org/track-intensive) ocenia tworzenie gier w wariancie Intensive.
+
+**Opinie.** W [WebDev](https://arena.ai/leaderboard/code/webdev) użytkownicy Arena głosują na aplikacje. Intelligence w [Website Frontend Agentic](https://intelligence.ai/leaderboard/code/webapps) porządkuje interfejsy React według ocen użytkowników w systemie Elo.
+
+### Inżynieria oprogramowania
+
+**Testy.** Scale AI publikuje ogólny wynik zadań inżynierskich w [SWE Atlas](https://labs.scale.com/leaderboard/swe-atlas?tab=overall). Vals AI w [Terminal-Bench 4.1](https://vals-ai.com/benchmarks/terminal-bench-4-1) podaje odsetek zaliczonych zadań w terminalu. [Artificial Analysis](https://artificialanalysis.ai/evaluations/frontiercode-2-0) w FrontierCode-AA 2.0 sprawdza zmiany w istniejących repozytoriach. Wyniki konfiguracji odczytujemy z [BenchLeader](https://www.benchleader.com/benchmarks/aa_frontiercode_20).
+
+**Opinie.** Z [Arena · Coding](https://arena.ai/leaderboard/agent/task-feedback?category=code) bierzemy wskaźnik ukończenia zadań programistycznych w sesjach użytkowników. To pośrednia miara doświadczeń użytkowników.
+
+### Automatyzacja zadań
+
+**Testy.** Zapier w [AutomationBench 1.5](https://zapier.com/benchmarks) liczy, jaki odsetek zadań agent wykonał poprawnie we wszystkich pięciu próbach. Zespół [Argo-Bench](https://argo-bench.com/) ocenia analizę danych firmowych. Vals AI w [Excel Modeling 1.1](https://www.vals-ai.com/benchmarks/emb-v1-1) mierzy poprawność modeli w arkuszach Excel.
+
+**Opinie.** Arena analizuje sesje użytkowników. [Work Index](https://arena.ai/leaderboard/agent/work) uwzględnia pracę z narzędziami i kierowanie agentem, a [Task Outcome Index](https://arena.ai/leaderboard/agent/task-feedback) ukończenie zadań i reakcje użytkowników. Oba indeksy pochodzą od jednego wydawcy.
+
+### Oszczędność i wybór narzędzia
+
+**Obliczenia bestAiaI.** Wynik automatyzacji dzielimy przez koszt 40 tys. tokenów wejścia i 10 tys. wyjścia według cenników API firm [Anthropic](https://platform.claude.com/docs/en/models/overview), [OpenAI](https://developers.openai.com/api/docs/pricing) i [Google](https://cloud.google.com/model-garden/pricing). Lider otrzymuje 100 pkt. W rankingu narzędzi sumujemy najlepszy wynik każdej platformy z każdego z czterech TOP 10.
+
+### Porównania poza punktacją
+
+[Epoch AI · ECI](https://epoch.ai/eci?tab=leaderboard) łączy wyniki wielu testów ogólnych możliwości. [OpenRouter](https://openrouter.ai/rankings?view=model) pokazuje zużycie tokenów w ciągu 30 dni. Na [Reddicie](https://bestaiai.github.io/bestAiaI/#rank-popularity) zespół bestAiaI zbiera opisy konkretnych prób użytkowników z ostatnich 120 dni. Te trzy źródła nie zmieniają punktów ani medali.
+
 ## Dodatkowe źródło od 24 grudnia 2026
 
 [Epoch Capabilities Index (ECI)](https://epoch.ai/eci?tab=leaderboard) służy do porównania ogólnych możliwości modeli z wynikami w konkretnych zastosowaniach bestModel.
