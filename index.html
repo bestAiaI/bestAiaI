@@ -30,6 +30,10 @@
 /* Jasny, klasyczny interfejs; oryginalny smok pozostaje jedynym znakiem fantasy marki. */
 :root{color-scheme:light;--bg:#f8f5ec;--panel:#fffdf7;--ink:#172b3b;--muted:#465769;--cyan:#075d78;--pink:#843e9a;--line:#d5c6a9}body{background:linear-gradient(180deg,#f1e8d6,#faf8f2 55%,#f1e8d6)}header{background:#152638;color:#fff}header .gradient{background:linear-gradient(100deg,#43e5ff,#f570e6);background-clip:text;color:transparent}.banner{border-color:#a98b54;box-shadow:0 12px 30px #172b3b26}.eyebrow,.tag{color:#075d78}.primary{background:#163d50;color:white;box-shadow:none}.btn{border-color:#897042}.btn:hover{background:#e8dfcb;color:#172b3b}.node,.card,.card:nth-child(2),.card:nth-child(3){background:#fffdf7;border:1px solid #d5c6a9;box-shadow:0 4px 14px #172b3b08}.projects .card:nth-child(1){border-top:4px solid #843e9a}.projects .card:nth-child(2){border-top:4px solid #075d78}.projects .card:nth-child(3){border-top:4px solid #39784e}.modes{display:grid;grid-template-columns:1fr 1fr;gap:18px}.modes article{padding:24px;border-radius:14px;background:#fffdf7;border:1px solid #d5c6a9}.modes .rpg{background:#172b3b;color:#fff;border-color:#b89555}.modes .rpg p{color:#e2e8ee}.modes .rpg .tag{color:#f3ce88}.flow .node{min-height:130px}h1,h2{font-family:Georgia,serif}.stack{color:#163d50}footer{border-color:#c9b894}@media(max-width:800px){.modes{grid-template-columns:1fr}}
 
+#pomoc .actions{margin-bottom:10px}
+#pomoc summary{cursor:pointer;color:var(--cyan);font-size:.95rem;font-weight:600;padding:8px 0}
+#pomoc details[open]{padding-bottom:12px}
+#pomoc details p{max-width:72ch;margin:4px 0 12px}
 #porady{min-width:0}
 #porady .tip{grid-template-columns:1fr 1fr}
 #porady .tip-example{background:#e8f1ef;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
@@ -71,21 +75,18 @@
 <div class="hero"><img class="banner" src="bestAiaI-banner.jpg" alt="Oryginalny cybernetyczny smok bestAiaI ziejący ogniem — Okiełznaj AI"><div><div class="eyebrow">Okiełznaj AI</div><h1>Twój ekosystem rozwoju z AI</h1><div class="stack">Mail + Arkusz + Chat</div><p>Rozwijaj karierę, wiedzę i zdrowe nawyki. Korzystaj z praktycznych narzędzi, twórz własne rozwiązania i wymieniaj się wiedzą o AI. W bestJob i bestKnowledge możesz też stworzyć postać i rozwijać ją w trybie RPG.</p><div class="actions"><a class="btn primary" href="#projekty">Poznaj projekty →</a><a class="btn" href="#spolecznosc">Dołącz do społeczności</a></div></div></div>
 <section id="pomoc" aria-labelledby="pomoc-tytul">
   <h2 id="pomoc-tytul">Chcesz spróbować, ale nie wiesz, jak zacząć?</h2>
-  <div class="modes">
-    <article>
-      <span class="tag">Ograniczona liczba miejsc</span>
-      <h3>Wypróbuj jeden moduł przez miesiąc za darmo</h3>
-      <p>Napisz, który moduł wybierasz — bestJob, bestKnowledge czy bestFood. Przez miesiąc będę wysyłać Ci spersonalizowane maile. Nie potrzebujesz własnego abonamentu AI ani znajomości GitHuba. Konfiguracją zajmę się ja.</p>
-      <a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com?subject=bestAiaI%20%E2%80%93%20bezp%C5%82atny%20miesi%C4%85c">Zgłoś się na bezpłatny miesiąc</a>
-    </article>
-    <article>
-      <span class="tag">ChatGPT lub Claude</span>
-      <h3>Pomogę Ci w konfiguracji</h3>
-      <p>Masz płatny plan ChatGPT lub Claude i problem z uruchomieniem bestAiaI? Napisz, z którego narzędzia korzystasz, jaki moduł chcesz uruchomić i na którym kroku pojawił się problem.</p>
-      <a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com?subject=bestAiaI%20%E2%80%93%20pomoc%20w%20konfiguracji">Poproś o pomoc</a>
-    </article>
-  </div>
-  <p>Możesz też napisać bezpośrednio na <a style="overflow-wrap:anywhere" href="mailto:bartosz.pawliczak.ai@gmail.com">bartosz.pawliczak.ai@gmail.com</a>.</p>
+  <div class="actions"><a class="btn primary" href="#projekty">Wybierz projekt i zobacz instrukcję uruchomienia →</a></div>
+  <details>
+    <summary>Miesiąc za darmo · ograniczona liczba miejsc</summary>
+    <p>Wybierz bestJob, bestKnowledge lub bestFood. Przez miesiąc będę wysyłać Ci spersonalizowane maile. Konfiguracją zajmę się ja. Nie potrzebujesz własnego abonamentu AI ani znajomości GitHuba.</p>
+    <a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com?subject=bestAiaI%20%E2%80%93%20bezp%C5%82atny%20miesi%C4%85c">Zgłoś się na bezpłatny miesiąc</a>
+  </details>
+  <details>
+    <summary>Potrzebujesz pomocy w konfiguracji?</summary>
+    <p>Masz płatny plan ChatGPT lub Claude? Napisz, z którego narzędzia korzystasz, jaki moduł chcesz uruchomić i na którym kroku pojawił się problem.</p>
+    <a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com?subject=bestAiaI%20%E2%80%93%20pomoc%20w%20konfiguracji">Poproś o pomoc</a>
+    <p>Możesz też napisać na <a style="overflow-wrap:anywhere" href="mailto:bartosz.pawliczak.ai@gmail.com">bartosz.pawliczak.ai@gmail.com</a>.</p>
+  </details>
 </section>
 <!-- BestModel 1 --><style>
 #rank .bmr{margin:5px 0 0;overflow:hidden;border-radius:20px;box-shadow:0 12px 26px #16263720;background:#fffdf7}
