@@ -29,6 +29,17 @@
 
 /* Jasny, klasyczny interfejs; oryginalny smok pozostaje jedynym znakiem fantasy marki. */
 :root{color-scheme:light;--bg:#f8f5ec;--panel:#fffdf7;--ink:#172b3b;--muted:#465769;--cyan:#075d78;--pink:#843e9a;--line:#d5c6a9}body{background:linear-gradient(180deg,#f1e8d6,#faf8f2 55%,#f1e8d6)}header{background:#152638;color:#fff}header .gradient{background:linear-gradient(100deg,#43e5ff,#f570e6);background-clip:text;color:transparent}.banner{border-color:#a98b54;box-shadow:0 12px 30px #172b3b26}.eyebrow,.tag{color:#075d78}.primary{background:#163d50;color:white;box-shadow:none}.btn{border-color:#897042}.btn:hover{background:#e8dfcb;color:#172b3b}.node,.card,.card:nth-child(2),.card:nth-child(3){background:#fffdf7;border:1px solid #d5c6a9;box-shadow:0 4px 14px #172b3b08}.projects .card:nth-child(1){border-top:4px solid #843e9a}.projects .card:nth-child(2){border-top:4px solid #075d78}.projects .card:nth-child(3){border-top:4px solid #39784e}.modes{display:grid;grid-template-columns:1fr 1fr;gap:18px}.modes article{padding:24px;border-radius:14px;background:#fffdf7;border:1px solid #d5c6a9}.modes .rpg{background:#172b3b;color:#fff;border-color:#b89555}.modes .rpg p{color:#e2e8ee}.modes .rpg .tag{color:#f3ce88}.flow .node{min-height:130px}h1,h2{font-family:Georgia,serif}.stack{color:#163d50}footer{border-color:#c9b894}@media(max-width:800px){.modes{grid-template-columns:1fr}}
+
+#porady{min-width:0}
+#porady h2{margin-bottom:6px}
+#porady .note{margin:0 0 12px;flex:none}
+#porady ol{width:100%;margin:0;padding:0 14px 0 0;max-height:22rem;overflow-y:auto;scrollbar-color:#075d78 #efe9db;list-style:none;border-block:1px solid var(--line)}
+#porady ol:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+#porady li{padding:16px 0}
+#porady li+li{border-top:1px solid var(--line)}
+#porady h3 span{color:var(--cyan);font-size:.85em;margin-right:8px}
+#porady li p{margin:0 0 9px}
+#porady li a{color:var(--cyan);font-size:.9rem;font-weight:650;text-decoration:underline;text-underline-offset:3px}
 </style><style>
 
 #inspiracje{min-width:0}
@@ -387,4 +398,26 @@
 }
 </script>
 </section>
-<div class="community"><section id="spolecznosc" class="card"><span class="tag">Współtwórz bestAiaI</span><h2>Dołącz do społeczności</h2><p>Wymieniaj się wiedzą o AI, promptami, doświadczeniami i rozwiązaniami — również bez RPG. Jeśli lubisz fantastykę, możesz dzielić się grafikami własnych postaci i postępami. Budujemy społeczność twórców, bez rankingu użytkowników.</p><div class="actions"><a class="btn primary" href="https://www.facebook.com/share/g/1EMBjhTcqC/" target="_blank" rel="noopener noreferrer">Dołącz do grupy na Facebooku ↗</a><a class="btn" href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a><a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com">Kontakt</a></div><p class="note">Dołącz do naszej grupy na Facebooku, wymieniaj się doświadczeniami i odkrywaj praktyczne zastosowania AI.</p></section><section id="porady" class="card"><span class="tag">AI Tips</span><h2>Praktyczne wskazówki</h2><h3>Oddziel reguły od danych</h3><p>Instrukcje działania agenta trzymaj na wybranej platformie AI, a historię i wyniki w arkuszu. Ułatwia to aktualizację reguł bez utraty dotychczasowych zapisów.</p><a class="btn" href="https://github.com/bestAiaI/bestAiaI">Zobacz przykłady w repozytorium →</a></section></div></main><footer><span>bestAiaI — Okiełznaj AI.</span><a href="https://github.com/bestAiaI/bestAiaI">Projekt na GitHubie ↗</a><span>Twórca: Bartosz Pawliczak · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE">Licencja dokumentacji: CC BY 4.0</a> · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE-CODE">Kod: MIT</a></span></footer></body></html>
+<div class="community"><section id="spolecznosc" class="card"><span class="tag">Współtwórz bestAiaI</span><h2>Dołącz do społeczności</h2><p>Wymieniaj się wiedzą o AI, promptami, doświadczeniami i rozwiązaniami — również bez RPG. Jeśli lubisz fantastykę, możesz dzielić się grafikami własnych postaci i postępami. Budujemy społeczność twórców, bez rankingu użytkowników.</p><div class="actions"><a class="btn primary" href="https://www.facebook.com/share/g/1EMBjhTcqC/" target="_blank" rel="noopener noreferrer">Dołącz do grupy na Facebooku ↗</a><a class="btn" href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a><a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com">Kontakt</a></div><p class="note">Dołącz do naszej grupy na Facebooku, wymieniaj się doświadczeniami i odkrywaj praktyczne zastosowania AI.</p></section><section id="porady" class="card" aria-labelledby="porady-title">
+<span class="tag">Porady Kropka</span>
+<h2 id="porady-title">Praktyczne wskazówki</h2>
+<p class="note">4 porady ze źródłami · Przewiń listę w dół ↓</p>
+<ol tabindex="0" aria-label="Praktyczne wskazówki dotyczące pracy z AI">
+<li><h3><span aria-hidden="true">01</span>Wymagaj dowodów od AI</h3>
+<p>Po spotkaniu poproś AI, by odróżniło decyzje od propozycji.</p>
+<p>„Wypisz ustalenia z transkrypcji. Do każdej decyzji dodaj krótki cytat, osobę odpowiedzialną i termin. Jeśli czegoś brakuje, wpisz «nie ustalono». Propozycje wypisz osobno”.</p>
+<a href="https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations">Anthropic · Jak ograniczyć błędy w odpowiedziach AI ↗</a></li>
+<li><h3><span aria-hidden="true">02</span>Podziel złożone zadanie na etapy</h3>
+<p>Przy wysyłce newslettera bestJob warto osobno sprawdzać zebranie ofert, przygotowanie wiadomości i wysyłkę.</p>
+<p>„Po każdym etapie zapisz wynik. Jeśli zabraknie maila, wskaż ostatni ukończony krok. Wysyłkę potwierdź dopiero po znalezieniu wiadomości w folderze Wysłane”.</p>
+<a href="https://www.anthropic.com/research/building-effective-agents">Anthropic · Jak łączyć zadania i sprawdzać wyniki ↗</a></li>
+<li><h3><span aria-hidden="true">03</span>Określ, po czym poznasz sukces</h3>
+<p>Do prośby o naprawę raportu dodaj przykłady, na których można sprawdzić poprawkę.</p>
+<p>„Raport ma pokazywać każdą fakturę dokładnie raz. Sprawdź fakturę opłaconą, częściowo opłaconą i bez wpłaty. Dla każdej porównaj wynik przed poprawką i po niej z oczekiwanym”.</p>
+<a href="https://code.claude.com/docs/en/best-practices">Claude Code · Jak sprawdzać wyniki pracy AI ↗</a></li>
+<li><h3><span aria-hidden="true">04</span>Oddziel reguły od danych</h3>
+<p>Instrukcje działania agenta trzymaj na wybranej platformie AI, a historię i wyniki w arkuszu. Ułatwia to aktualizację reguł bez utraty dotychczasowych zapisów.</p>
+<p>Na przykład w bestKnowledge zasadę „zadaj jedno pytanie po każdej lekcji” wpisz do instrukcji. Daty, odpowiedzi i wyniki quizów zapisuj w arkuszu.</p>
+<a href="https://help.openai.com/en/articles/8554397-creating-and-editing-gpts">OpenAI · Instrukcje i materiały źródłowe ↗</a><br>
+<a href="https://github.com/bestAiaI/bestAiaI">Przykłady w repozytorium bestAiaI ↗</a></li>
+</ol></section></div></main><footer><span>bestAiaI — Okiełznaj AI.</span><a href="https://github.com/bestAiaI/bestAiaI">Projekt na GitHubie ↗</a><span>Twórca: Bartosz Pawliczak · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE">Licencja dokumentacji: CC BY 4.0</a> · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE-CODE">Kod: MIT</a></span></footer></body></html>
