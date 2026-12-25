@@ -71,7 +71,37 @@
 #plakat form{display:flex;justify-content:space-between;align-items:center;padding:0 12px;height:50px}
 #plakat button{font:inherit;color:var(--cyan);background:none;border:0;cursor:pointer;padding:8px}
 </style><link rel="stylesheet" href="tydzien-ai/weekly.css">
-</head><body><header><nav aria-label="Menu główne"><a class="brand" href="#start">best<span class="gradient">AiaI</span></a><div class="navlinks"><a href="#rank">bestModel</a><a href="#projekty">Projekty – jak zacząć</a><a href="#jak">Jak działa bestAiaI?</a><a href="#tydzien-ai">Tydzień AI</a><a href="#inspiracje">Inspiracje</a><a href="#spolecznosc">Społeczność</a><a href="#tryby">Tryby</a><a href="#porady">Poradniki</a><a href="ROADMAP.md">Roadmapa</a><a href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a></div></nav></header><main id="start">
+<style>#bezpieczenstwo,#ankieta{--a:#65eadb;--d:#bfcfe1;--b:#314155;overflow-wrap:anywhere;scroll-margin-top:16px}
+.bsbox{padding:clamp(15px,3vw,30px);background:linear-gradient(125deg,#10293a,#0d182a 58%);border:1px solid var(--b);border-radius:20px}
+.bsbox .tag{color:var(--a);font-weight:750;letter-spacing:.08em;font-size:.81rem}
+.bsbox h2{margin:8px 0 12px}
+.bsbox p{margin:6px 0 12px;max-width:78ch;color:var(--d)}
+.bsbox a{color:var(--a);text-decoration:underline;text-underline-offset:3px}
+.bsbox .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:12px;margin:18px 0}
+.bsbox .stats div{padding:14px 18px;background:#071525;border-radius:12px;color:var(--d);font-size:.92rem}
+.bsbox .stats b{display:block;color:var(--a);font-size:1.75rem}
+.bsbox details{border-top:1px solid var(--b);padding:0 2px}
+.bsbox details details{margin-left:clamp(3px,1vw,16px)}
+.bsbox summary{cursor:pointer;padding:15px 0;font-weight:650;font-size:1.06rem}
+.bsbox summary::marker{color:var(--a)}
+.bsbox summary:hover,.bsbox details[open]>summary{color:var(--a)}
+.bsbox details details summary{font-size:1rem}
+.bsbox small{display:block;color:var(--d);font-size:.88rem;font-weight:400}
+.bsbox fieldset{margin:0 0 16px;padding:0;border:0;min-inline-size:0}
+.bsbox legend{padding:0;font-weight:650;margin-bottom:8px}
+.bsbox label{display:flex;align-items:center;gap:7px;border:1px solid var(--b);background:#091729;border-radius:10px;padding:10px;cursor:pointer;min-height:44px}
+.bsbox label:has(input:checked){border-color:var(--a);background:#14383f}
+.bsbox input{accent-color:var(--a);width:17px;height:17px;flex-shrink:0;margin:0}
+.bsbox :focus-visible{outline:2px solid var(--a);outline-offset:3px}
+.bsbox .opts{display:flex;gap:7px;flex-wrap:wrap}
+.bsbox button,.bsbox .cta{display:inline-block;cursor:pointer;font:inherit;font-weight:700;color:#07202a;background:var(--a);padding:11px 16px;border:1px solid var(--a);border-radius:10px;margin:5px 8px 8px 0;text-decoration:none}
+.bsbox .alt{background:transparent;color:var(--a)}
+.bsbox .result{border-left:3px solid var(--a);padding:10px 16px;margin:12px 0;background:#081527}
+.bsbox .result strong{color:#ffda8f}
+.bsbox .pollgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(285px,100%),1fr));gap:10px}
+.bsbox [hidden]{display:none}
+.bsbox li{margin:7px 0}
+.bsbox ul{padding-left:20px}</style></head><body><header><nav aria-label="Menu główne"><a class="brand" href="#start">best<span class="gradient">AiaI</span></a><div class="navlinks"><a href="#rank">bestModel</a><a href="#projekty">Projekty – jak zacząć</a><a href="#jak">Jak działa bestAiaI?</a><a href="#tydzien-ai">Tydzień AI</a><a href="#bezpieczenstwo">Bezpieczeństwo AI</a><a href="#inspiracje">Inspiracje</a><a href="#spolecznosc">Społeczność</a><a href="#tryby">Tryby</a><a href="#porady">Poradniki</a><a href="ROADMAP.md">Roadmapa</a><a href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a></div></nav></header><main id="start">
 <div class="hero"><img class="banner" src="bestAiaI-banner.jpg" alt="Oryginalny cybernetyczny smok bestAiaI ziejący ogniem — Okiełznaj AI"><div><div class="eyebrow">Okiełznaj AI</div><h1>Twój ekosystem rozwoju z AI</h1><div class="stack">Mail + Arkusz + Chat</div><p>Rozwijaj karierę, wiedzę i zdrowe nawyki. Korzystaj z praktycznych narzędzi, twórz własne rozwiązania i wymieniaj się wiedzą o AI. W bestJob i bestKnowledge możesz też stworzyć postać i rozwijać ją w trybie RPG.</p><div class="actions"><a class="btn primary" href="#projekty">Poznaj projekty →</a><a class="btn" href="#spolecznosc">Dołącz do społeczności</a></div></div></div>
 <section id="pomoc" aria-labelledby="pomoc-tytul">
   <h2 id="pomoc-tytul">Chcesz spróbować, ale nie wiesz, jak zacząć?</h2>
@@ -379,6 +409,64 @@
     </article>
   <div class="kropek-more"><a class="kropek-button" href="tydzien-ai/" aria-label="Więcej: archiwum wydań Tygodnia AI z Kropkiem">Więcej <span aria-hidden="true">→</span></a></div>
 </section>
+<section class="bsbox" id="bezpieczenstwo" aria-labelledby="bs-title">
+<div class="tag">bestSecurity · 1.0</div>
+<h2 id="bs-title">Bezpieczeństwo AI</h2>
+<p>Jak rozpoznać oszustwo, zanim zatwierdzisz przelew? Co sprawdzić, zanim dasz asystentowi dostęp do poczty? Zacznij od samooceny albo przejrzyj przykłady.</p>
+<div class="stats"><div><b>13% → 21%</b>Odsetek badanych organizacji zgłaszających incydent z udziałem modelu lub aplikacji AI w raportach IBM z 2025 i 2026 roku.</div><div><b>+8 p.p.</b>Zmiana między edycjami badania. IBM badał organizacje, które doświadczyły naruszenia danych.</div><div><b>92%</b>Wśród badanych z naruszeniem związanym z AI w raporcie z 2026 roku taki odsetek miał niewystarczającą kontrolę dostępu do AI.</div></div>
+<p><a href="https://www.ibm.com/think/insights/every-ai-agent-followed-rules-data-still-leaked">IBM · Cost of a Data Breach 2026</a> · Dane z badania międzynarodowego. Poniższe przykłady nie są próbą reprezentatywną.</p>
+<details id="test-ai"><summary>Czy jesteś bezpieczny? · Sprawdź swoje nawyki</summary>
+<p>Oceń, jak zwykle korzystasz z AI w ostatnich 30 dniach. Jeśli dana sytuacja się nie zdarzyła, oceń ustawienia lub ustaloną procedurę. Jeśli ich nie znasz, zaznacz „Nie wiem”.</p>
+<details><summary>Jak liczymy wynik?</summary>
+<p>To autorska samoocena dziesięciu praktyk. Wynik pokazuje, jaką część zaleceń według własnych odpowiedzi stosujesz. Nie określa prawdopodobieństwa ataku ani skuteczności ochrony. Test nie przeszedł walidacji statystycznej.</p>
+<p>„Tak” oznacza stałe stosowanie praktyki (1), „Częściowo” oznacza niektóre konta lub sytuacje (0,5). „Nie” i „Nie wiem” dają 0. Opcja „Nie dotyczy” wyłącza pytanie z obliczeń. Wszystkie pozostałe pytania mają równą wagę. Sumę dzielimy przez liczbę uwzględnionych pytań, mnożymy przez 100 i zaokrąglamy do pełnego procentu.</p>
+<p>Priorytet nadajemy brakom dotyczącym logowania, sekretów, przelewów i uprawnień do wrażliwych działań. Nawet przy wysokim wyniku sprawdź te zalecenia. Porównuj wyniki tylko przy tym samym zakresie pytań.</p>
+<p>Podstawą doboru tematów są <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST</a>, <a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/">OWASP</a>, <a href="https://www.cisa.gov/secure-our-world">CISA</a> i <a href="https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes">FTC</a>. Zasady punktacji opracował bestAiaI.</p></details>
+<p>Odpowiedzi i wynik pozostają w tej karcie. Nie trafiają do ankiety o modułach.</p>
+<noscript>Włącz JavaScript, aby obliczyć wynik.</noscript>
+<div id="bs-check" hidden></div></details>
+<script>
+(()=>{
+const questions=[["Konto","Czy logowanie do konta AI chroni klucz dostępu lub drugi składnik (MFA)?","Włącz klucz dostępu lub MFA na koncie, którym logujesz się do AI.",1],["Konto","Czy każde konto używane do logowania do AI ma unikalne hasło albo działa bez hasła?","Zastąp powtarzane hasła unikalnymi z menedżera haseł lub użyj klucza dostępu."],["Dane","Czy przed przesłaniem tekstu lub pliku usuwasz zbędne dane osobowe i poufne informacje?","Przygotuj kopię bez danych identyfikujących. Sprawdź też ukryte arkusze i komentarze."],["Dane","Czy trzymasz hasła, klucze API i kody logowania poza rozmowami z AI?","Usuń sekrety z materiałów. Jeżeli klucz trafił do czatu, unieważnij go i wygeneruj nowy.",1],["Dane","Czy do pracy z danymi firmy używasz tylko narzędzi dopuszczonych dla danego rodzaju informacji?","Sprawdź u administratora, jakie dane wolno przesyłać do konkretnej usługi.",0,"Jeśli nie przetwarzasz danych firmy, wybierz „Nie dotyczy”."],["Oszustwa","Czy pilną prośbę o przelew lub zmianę konta potwierdzasz niezależnie, nawet gdy rozpoznajesz głos rozmówcy?","Oddzwoń na wcześniej zapisany numer. W firmie wymagaj drugiej akceptacji zmiany rachunku.",1],["Oszustwa","Czy przed logowaniem z wiadomości lub odpowiedzi AI samodzielnie sprawdzasz adres serwisu?","Otwieraj serwis z zaufanej zakładki lub oficjalnej aplikacji."],["Agenci","Czy ograniczasz dostęp asystenta do potrzebnych plików i skrzynek pocztowych?","Przejrzyj połączenia, odłącz zbędne usługi i wybierz odczyt, jeśli edycja jest zbędna.",0,"Pomiń, jeśli asystent nie ma połączeń z innymi usługami."],["Agenci","Czy agent wymaga Twojej zgody przed wysłaniem poufnych danych lub trwałym usunięciem plików?","Ustaw wymóg akceptacji w narzędziu lub odbierz agentowi uprawnienia do takich działań.",1,"Pomiń, jeśli agent nie może wykonywać takich działań."],["Reakcja","Czy wiesz, gdzie zgłosić podejrzaną wiadomość lub ujawnienie danych?","Zapisz kontakt do zespołu bezpieczeństwa. Podejrzane strony zgłaszaj do CERT Polska, a SMS-y z podejrzanym linkiem przekazuj na 8080."]];
+const box=document.getElementById('bs-check');
+function score(values){
+ const active=values.filter(x=>x!=='skip');
+ return Math.round(100*active.reduce((a,x)=>a+(x==='yes'?1:x==='part'?0.5:0),0)/active.length);
+}
+const answers=[['yes','Tak'],['part','Częściowo'],['no','Nie'],['unknown','Nie wiem'],['skip','Nie dotyczy']];
+box.innerHTML=questions.map(([group,title,,,hint],i)=>'<fieldset><legend><small>'+group+' · '+(i+1)+'/10</small>'+title+(hint?'<small>'+hint+'</small>':'')+'</legend><div class="opts">'+answers.slice(0,hint?5:4).map(([v,t])=>'<label><input autocomplete="off" type="radio" name="bsq'+i+'" value="'+v+'">'+t+'</label>').join('')+'</div></fieldset>').join('')+'<button type="button">Pokaż wynik</button><button type="button" class="alt">Wyczyść</button><div role="status" tabindex="-1" class="result" hidden></div>';
+box.hidden=false;
+const out=box.querySelector('.result'),groups=[...box.querySelectorAll('fieldset')],buttons=box.querySelectorAll('button');
+box.onchange=()=>{out.hidden=true;out.textContent=''};
+buttons[1].onclick=()=>{box.querySelectorAll('input').forEach(x=>x.checked=false);box.onchange();box.querySelector('input').focus()};
+buttons[0].onclick=()=>{
+ const v=groups.map(g=>g.querySelector('input:checked')?.value);
+ const missing=v.indexOf(undefined);
+ out.hidden=false;
+ if(missing>=0){out.textContent='Uzupełnij pytanie '+(missing+1)+'.';groups[missing].querySelector('input').focus();return}
+ const tips=questions.map((q,i)=>({tip:q[2],important:q[3],v:v[i]})).filter(x=>!['yes','skip'].includes(x.v)).sort((a,b)=>(b.important||0)-(a.important||0));
+ out.innerHTML='<b style="font-size:2rem">'+score(v)+'%</b>'+(tips.length?'<details><summary>Zalecenia'+(tips.some(x=>x.important)?' · są pilne sprawy do sprawdzenia':'')+'</summary><ul>'+tips.map(x=>'<li>'+(x.important?'<strong>Priorytet. </strong>':'')+(x.v==='unknown'?'Sprawdź, czy stosujesz tę praktykę. ':'')+x.tip+'</li>').join('')+'</ul></details>':'');
+ out.focus()
+};
+})();
+</script>
+<details><summary>Rodzaje zagrożeń i sposoby ochrony</summary><details><summary>Deepfake i klonowanie głosu</summary><p>Oszuści imitują głos lub obraz przełożonego. Presja czasu sprzyja pominięciu kontroli przelewu.</p><p><b>Jak się chronić?</b> Oddzwoń na znany numer. Dla dużych płatności wyznacz dwie osoby zatwierdzające i zastępców.</p></details>
+<details><summary>Phishing wspomagany przez AI</summary><p>Wiadomość może naśladować styl współpracownika i prowadzić do fałszywego logowania. Poprawny język nie potwierdza tożsamości nadawcy.</p><p><b>Jak się chronić?</b> Otwórz usługę z własnej zakładki. Włącz klucz dostępu lub uwierzytelnianie wieloskładnikowe.</p></details>
+<details><summary>Ukryte polecenia w dokumentach (prompt injection)</summary><p>Asystent czytający stronę, plik lub e-mail może potraktować obcy tekst jak polecenie użytkownika. Ryzyko rośnie, gdy ma dostęp do poczty i danych firmy.</p><p><b>Jak się chronić?</b> Oddziel analizę dokumentu od wykonania działań. Wymuś w aplikacji kontrolę odbiorcy i zgodę przed wysyłką.</p></details>
+<details><summary>Ujawnienie danych przez czat</summary><p>Dane osobowe, poufne pliki lub hasła trafiają do usługi, gdy ktoś wkleja pełny raport albo udostępnia rozmowę z załącznikami.</p><p><b>Jak się chronić?</b> Użyj przykładowych danych, sprawdź załączniki oraz osoby z dostępem do rozmowy. Ujawnione klucze unieważnij.</p></details>
+<details><summary>Nadmierne uprawnienia agenta</summary><p>Błędna interpretacja zadania może skończyć się zmianą wielu plików, jeśli asystent ma zapis na całym dysku.</p><p><b>Jak się chronić?</b> Udostępnij tylko wybrany folder. Zacznij od odczytu, włącz historię wersji i zatwierdzaj usuwanie.</p></details>
+<details><summary>Zatrucie danych</summary><p>Fałszywe materiały dodane do zbioru wiedzy mogą wpływać na kolejne odpowiedzi. Problem dotyczy m.in. baz aktualizowanych automatycznie.</p><p><b>Jak się chronić?</b> Rejestruj źródła i wersje dokumentów. Weryfikuj nowe materiały i porównuj odpowiedzi z zatwierdzonymi przykładami.</p></details>
+<details><summary>Niebezpieczne rozszerzenia</summary><p>Dodatek do przeglądarki może widzieć treść rozmów i otwieranych stron, jeśli przyznasz mu szeroki dostęp.</p><p><b>Jak się chronić?</b> Sprawdź wydawcę i wymagane uprawnienia. Ogranicz dostęp do konkretnych stron i usuń nieużywane dodatki.</p></details>
+<details><summary>AI poza kontrolą firmy (shadow AI)</summary><p>Pracownik wysyła dokumenty na prywatne konto AI. Firma może wtedy stracić możliwość sprawdzenia, gdzie pozostały kopie i kto je widzi.</p><p><b>Jak się chronić?</b> Ustal, jakich narzędzi wolno używać do poszczególnych danych. Zapewnij prostą ścieżkę zgłaszania pomyłek.</p></details>
+<p><a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/">OWASP · bezpieczeństwo modeli AI</a> · <a href="https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes">FTC · klonowanie głosu</a></p></details>
+<details><summary>Polska · firmy i wykorzystane wizerunki</summary><p>Grupujemy przypadki według związku z Polską. W dwóch kampaniach oszuści wykorzystali wizerunki prezesów. Celem byli odbiorcy reklam.</p><details><summary>Summa Linguae Technologies<small>Opis z 2025 r. · polska firma, oddział w USA · Podszycie się pod prezesa</small></summary><p>Po wiadomościach i krótkiej wideorozmowie z przerobionym nagraniem prezesa pracownica zleciła dwa przelewy na łącznie 500 tys. USD. Według relacji prezesa połowę pieniędzy odzyskano. Dokładna data zdarzenia pozostaje nieustalona.</p><p><b>Dane.</b> Źródło nie potwierdza wycieku danych.</p><p><a href="https://www.forbes.pl/technologie/polskie-firmy-daja-sie-okradac-a-gdy-przychodza-szantazysci-grzecznie-placa/5ce1d9f">Forbes Polska</a></p></details>
+<details><summary>Fałszywe wystąpienie prezesa NBP<small>22.08.2024 · data wpisu · Deepfake inwestycyjny</small></summary><p>Przerobione wystąpienie Adama Glapińskiego zachęcało do rejestracji w rzekomym programie inwestycyjnym. Celem byli odbiorcy reklamy.</p><p><b>Dane.</b> Formularz miał wyłudzać dane. Brak potwierdzenia, ile osób je podało lub czy doszło do strat.</p><p><a href="https://demagog.org.pl/fake_news/wizerunek-adama-glapinskiego-wykorzystany-w-oszustwie-na-inwestycje/">Demagog</a></p></details>
+<details><summary>Wizerunek prezesa InPostu<small>07.07.2024 · data wpisu · Deepfake inwestycyjny</small></summary><p>Oszuści przerobili wywiad z Rafałem Brzoską, by skierować odbiorców do formularza. Wykorzystanie wizerunku prezesa nie świadczy o włamaniu do InPostu.</p><p><b>Dane.</b> Formularz żądał imienia, nazwiska, adresu e-mail i numeru telefonu. Nie wiadomo, ile osób przekazało dane.</p><p><a href="https://demagog.org.pl/fake_news/deepfake-z-rafalem-brzoska-wykorzystany-w-oszustwie-inwestycyjnym/">Demagog</a></p></details></details>
+<details><summary>Świat · firmy i ujawnione dane</summary><p>Rozróżniamy oszustwa z użyciem AI, ataki na dostawców usług i błędy oprogramowania.</p><details><summary>Mixpanel i użytkownicy OpenAI<small>09.11.2025 · wykrycie · Atak na dostawcę analityki</small></summary><p>Osoba nieuprawniona pobrała zbiór danych z systemów Mixpanel. Sprawa dotyczyła części użytkowników usług OpenAI.</p><p><b>Dane.</b> Zbiór mógł zawierać nazwy kont, adresy e-mail, przybliżoną lokalizację i identyfikatory. Według OpenAI nie obejmował treści rozmów, haseł ani kluczy API.</p><p><a href="https://openai.com/pl-PL/index/mixpanel-incident/">OpenAI</a></p></details>
+<details><summary>Arup · Hongkong<small>Styczeń 2024 · zgłoszenie · Wideokonferencja z użyciem deepfake’u</small></summary><p>Pracownik uznał cyfrowe imitacje osób z firmy za uczestników spotkania. Przekazał oszustom około 200 mln dolarów hongkońskich (HKD).</p><p><b>Dane.</b> Potwierdzono przelewy. Źródła nie potwierdzają wycieku danych.</p><p><a href="https://www.scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe">South China Morning Post</a> · <a href="https://www.info.gov.hk/gia/general/202406/26/P2024062600192p.htm">Rząd Hongkongu</a></p></details>
+<details><summary>OpenAI · ChatGPT<small>20.03.2023 · incydent · Błąd oprogramowania</small></summary><p>Błąd biblioteki spowodował, że część użytkowników mogła zobaczyć tytuły cudzych rozmów. OpenAI opisało awarię, bez wskazania ataku.</p><p><b>Dane.</b> Zagrożone były również dane 1,2% abonentów Plus aktywnych w ciągu określonych dziewięciu godzin, m.in. e-mail, adres rozliczeniowy i cztery ostatnie cyfry karty. Pełne numery kart pozostały niewidoczne.</p><p><a href="https://openai.com/index/march-20-chatgpt-outage/">OpenAI</a></p></details></details>
+<p style="margin-top:15px">Podejrzaną stronę zgłoś do <a href="https://incydent.cert.pl/">CERT Polska</a>. SMS z podejrzanym linkiem przekaż na <a href="https://cert.pl/kontakt/">8080</a>.</p>
+</section>
 <section id="inspiracje" aria-labelledby="galeria-tytul">
 <div class="gallery-head"><h2 id="galeria-tytul">Galeria inspiracji</h2>
 <div class="gallery-nav" hidden style="display:none">
@@ -489,4 +577,52 @@
 <article class="inspiration tip"><div><span class="tag">Porady Kropka · 04</span><h3>Oddziel reguły od danych</h3><p>Instrukcje działania agenta trzymaj na wybranej platformie AI, a historię i wyniki w arkuszu. Ułatwia to aktualizację reguł bez utraty dotychczasowych zapisów.</p><a href="https://help.openai.com/en/articles/8554397-creating-and-editing-gpts">OpenAI · Instrukcje i materiały źródłowe ↗</a><br>
 <a href="https://github.com/bestAiaI/bestAiaI">Przykłady w repozytorium bestAiaI ↗</a></div><div class="tip-example"><span class="tag">Przykład</span><p>Na przykład w bestKnowledge zasadę „zadaj jedno pytanie po każdej lekcji” wpisz do instrukcji. Daty, odpowiedzi i wyniki quizów zapisuj w arkuszu.</p></div></article>
 </div></section>
-<div class="community"><section id="spolecznosc" class="card"><span class="tag">Współtwórz bestAiaI</span><h2>Dołącz do społeczności</h2><p>Wymieniaj się wiedzą o AI, promptami, doświadczeniami i rozwiązaniami — również bez RPG. Jeśli lubisz fantastykę, możesz dzielić się grafikami własnych postaci i postępami. Budujemy społeczność twórców, bez rankingu użytkowników.</p><div class="actions"><a class="btn primary" href="https://www.facebook.com/share/g/1EMBjhTcqC/" target="_blank" rel="noopener noreferrer">Dołącz do grupy na Facebooku ↗</a><a class="btn" href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a><a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com">Kontakt</a></div><p class="note">Dołącz do naszej grupy na Facebooku, wymieniaj się doświadczeniami i odkrywaj praktyczne zastosowania AI.</p></section></div></main><footer><span>bestAiaI — Okiełznaj AI.</span><a href="https://github.com/bestAiaI/bestAiaI">Projekt na GitHubie ↗</a><span>Twórca: Bartosz Pawliczak · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE">Licencja dokumentacji: CC BY 4.0</a> · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE-CODE">Kod: MIT</a></span></footer></body></html>
+<div class="community"><section id="spolecznosc" class="card"><span class="tag">Współtwórz bestAiaI</span><h2>Dołącz do społeczności</h2><p>Wymieniaj się wiedzą o AI, promptami, doświadczeniami i rozwiązaniami — również bez RPG. Jeśli lubisz fantastykę, możesz dzielić się grafikami własnych postaci i postępami. Budujemy społeczność twórców, bez rankingu użytkowników.</p><div class="actions"><a class="btn primary" href="https://www.facebook.com/share/g/1EMBjhTcqC/" target="_blank" rel="noopener noreferrer">Dołącz do grupy na Facebooku ↗</a><a class="btn" href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a><a class="btn" href="mailto:bartosz.pawliczak.ai@gmail.com">Kontakt</a></div><p class="note">Dołącz do naszej grupy na Facebooku, wymieniaj się doświadczeniami i odkrywaj praktyczne zastosowania AI.</p></section></div><section class="bsbox" id="ankieta" aria-labelledby="poll-title">
+<div class="tag">Twój głos · bestAiaI</div>
+<h2 id="poll-title">Który moduł najbardziej Cię zaciekawił i chcesz, żebyśmy go rozwijali?</h2>
+<p>Wybierz jeden moduł. Głosujesz bez logowania. Po oddaniu głosu zobaczysz procentowy udział każdej odpowiedzi.</p>
+<noscript>Włącz JavaScript, aby zagłosować.</noscript>
+<div id="bs-ballot" hidden>
+<fieldset><legend>Twój wybór</legend><div class="pollgrid"><label><input type="radio" name="bs-vote" value="job"><span><b>bestJob</b><small>Oferty pracy i rozwój kariery</small></span></label><label><input type="radio" name="bs-vote" value="food"><span><b>bestFood</b><small>Dziennik żywieniowy</small></span></label><label><input type="radio" name="bs-vote" value="knowledge"><span><b>bestKnowledge</b><small>Nauka i powtórki</small></span></label><label><input type="radio" name="bs-vote" value="model"><span><b>bestModel</b><small>Rankingi i porównania AI</small></span></label><label><input type="radio" name="bs-vote" value="security"><span><b>bestSecurity</b><small>Zagrożenia i ochrona danych</small></span></label><label><input type="radio" name="bs-vote" value="kropek"><span><b>Tydzień AI z Kropkiem</b><small>Cotygodniowy przegląd AI</small></span></label></div></fieldset>
+<button type="button">Oddaj głos</button>
+<small>W bazie zapisujemy wybór i losowy identyfikator. Przeglądarka zachowuje identyfikator, żeby kolejny głos z tego profilu zastąpił poprzedni. Usunięcie danych przeglądarki zerwie to powiązanie. Wyniki zaokrąglamy do pełnych procentów.</small>
+<div role="status" tabindex="-1" hidden class="result"></div></div></section>
+<script>
+(()=>{
+const box=document.getElementById('bs-ballot'), btn=box.querySelector('button'), field=box.querySelector('fieldset'), out=box.querySelector('.result');
+const inputs=[...field.querySelectorAll('input')];
+box.hidden=false;
+const key='bestAiaI.poll.v1';
+box.onchange=()=>{out.hidden=true};
+btn.onclick=async()=>{
+ const selected=inputs.find(x=>x.checked);
+ out.hidden=false;
+ if(!selected){out.textContent='Wybierz jeden moduł.';inputs[0].focus();return}
+ let id;
+ try{
+ id=localStorage.getItem(key);
+ if(!id||!/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(id)){id=crypto.randomUUID();localStorage.setItem(key,id)}
+ }catch{out.textContent='Do głosowania potrzebny jest lokalny zapis identyfikatora. Sprawdź ustawienia przeglądarki.';return}
+ btn.disabled=field.disabled=true;
+ out.textContent='Zapisujemy głos…';
+ const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),15000);
+ try{
+ const res=await fetch('https://bestaiai-glosy.equalkumquat64.chatgpt.site/vote',{method:'POST',credentials:'omit',referrerPolicy:'no-referrer',signal:controller.signal,headers:{'Content-Type':'application/json'},body:JSON.stringify({id,choice:selected.value})});
+ if(!res.ok)throw Error();
+ const data=await res.json();
+ const vals=inputs.map(i=>data[i.value]);
+ if(!vals.every(v=>Number.isInteger(v)&&v>=0&&v<=100)||vals.reduce((s,n)=>s+n,0)!==100)throw Error();
+ out.textContent='Głos zapisany.';
+ inputs.forEach((input,i)=>{
+ const row=document.createElement('div'),bar=document.createElement('div');
+ row.style.marginTop='12px';row.textContent=input.parentElement.querySelector('b').textContent+' · '+vals[i]+'%';
+ bar.style.cssText='height:7px;border-radius:4px;background:var(--a);width:'+vals[i]+'%';
+ row.append(bar);out.append(row)
+ });
+ btn.textContent='Zmień głos';
+ }catch{out.textContent='Nie udało się potwierdzić zapisu. Spróbuj ponownie w tej samej przeglądarce.'}
+ finally{clearTimeout(timer);btn.disabled=field.disabled=false;out.focus()}
+};
+})();
+</script>
+</main><footer><span>bestAiaI — Okiełznaj AI.</span><a href="https://github.com/bestAiaI/bestAiaI">Projekt na GitHubie ↗</a><span>Twórca: Bartosz Pawliczak · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE">Licencja dokumentacji: CC BY 4.0</a> · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE-CODE">Kod: MIT</a></span></footer></body></html>
