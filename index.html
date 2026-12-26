@@ -130,16 +130,22 @@
 <section id="nowosci" aria-labelledby="nowosci-tytul">
   <h2 id="nowosci-tytul">Co nowego w bestAiaI?</h2>
   <ul>
+    <li><a href="#pakiety"><time datetime="2026-12-26">26.12.</time><span>bestModel · Porównaj ceny i pakiety TOP 3 w Polsce</span></a></li>
     <li><a href="#monitor-ai"><time datetime="2026-12-26">26.12.</time><span>bestSecurity · Nowe raporty o Anacronie, NHG Health i KFC w Japonii</span></a></li>
     <li><a href="#ankieta"><time datetime="2026-12-25">25.12.</time><span>Ankieta · Który moduł bestAiaI warto rozwijać?</span></a></li>
     <li><a href="#test-ai"><time datetime="2026-12-25">25.12.</time><span>bestSecurity · Sprawdź, czy bezpiecznie korzystasz z AI</span></a></li>
     <li><a href="#rank-exclusive"><time datetime="2026-12-25">25.12.</time><span>bestModel · Cztery modele AI z ograniczonym dostępem</span></a></li>
-    <li><a href="#tydzien-ai"><time datetime="2026-12-25">25.12.</time><span>Tydzień AI z Kropkiem · Polskie skróty artykułów</span></a></li>
   </ul>
 </section>
 <script>
-document.querySelector('#nowosci a[href="#test-ai"]').addEventListener('click',function(){
-  document.getElementById('test-ai').open=true;
+document.querySelector('#nowosci').addEventListener('click',function(event){
+  const link=event.target.closest('a[href^="#"]');
+  if(!link) return;
+  const target=document.getElementById(link.hash.slice(1));
+  if(!target) return;
+  for(let el=target;el;el=el.parentElement){
+    if(el.tagName==='DETAILS') el.open=true;
+  }
 });
 </script>
 <!-- BestModel 1 --><style>
