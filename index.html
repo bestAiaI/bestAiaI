@@ -45,10 +45,10 @@
 #nowosci h2{font-size:clamp(1.35rem,3vw,1.8rem);margin:0 0 12px}
 #nowosci ul{list-style:none;padding:0;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px}
 #nowosci li+li{border-top:1px solid var(--line)}
-#nowosci a{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:clamp(10px,2vw,24px);padding:13px clamp(12px,2vw,24px);line-height:1.45;color:var(--ink);font-weight:600}
+#nowosci li a{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:clamp(10px,2vw,24px);padding:13px clamp(12px,2vw,24px);line-height:1.45;color:var(--ink);font-weight:600}
 #nowosci time{color:var(--cyan);font-variant-numeric:tabular-nums;font-size:.92em}
-#nowosci a::after{content:"→";color:var(--cyan)}
-#nowosci a:is(:hover,:focus-visible) span{color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
+#nowosci li a::after{content:"→";color:var(--cyan)}
+#nowosci li a:is(:hover,:focus-visible) span{color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
 </style><style>
 
 #inspiracje{min-width:0}
@@ -129,6 +129,7 @@
 </section>
 <section id="nowosci" aria-labelledby="nowosci-tytul">
   <h2 id="nowosci-tytul">Co nowego na stronie?</h2>
+  <a href="bestAiaI-panorama.webp" aria-label="Powiększ panoramę bestAiaI" style="display:block;margin-bottom:14px;cursor:zoom-in"><img src="bestAiaI-panorama.webp" width="2172" height="724" style="display:block;width:100%;height:auto;border-radius:16px" alt="Bartosz i Kropek w świecie RPG, złota droga do akademii, smocze medale, tarcza i wojownik przed ognistym portalem"></a>
   <ul>
     <li><a href="#pakiety"><time datetime="2026-12-26">26.12.</time><span>bestModel · Porównaj ceny i pakiety TOP 3 w Polsce</span></a></li>
     <li><a href="#monitor-ai"><time datetime="2026-12-26">26.12.</time><span>bestSecurity · Nowe raporty o Anacronie, NHG Health i KFC w Japonii</span></a></li>
