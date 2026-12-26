@@ -6,44 +6,43 @@
 
 # bestAiaI
 
-**Twój ekosystem rozwoju z AI.** Rozwijaj siebie klasycznie lub urozmaicaj swoją drogę mechaniką RPG. Oryginalny smok jest symbolem twórczej przygody, nie warunkiem korzystania.
+**Okiełznaj AI. Rozwijaj się po swojemu.**
 
-| Agent | Obszar | Wersja |
+bestAiaI to zestaw projektów do uruchomienia w Twoim narzędziu AI. Dopasowujesz prompty i skille do swojego celu. Na czacie ustalasz plan, w Arkuszach Google możesz śledzić postępy, a mailem dostawać lekcje lub oferty pracy. Nie musisz instalować osobnej aplikacji ani programować.
+
+[Zobacz przykładowe maile i rozmowę z Kropkiem](https://bestaiai.github.io/bestAiaI/#projekty) · [Jak działa bestAiaI?](https://bestaiai.github.io/bestAiaI/#jak) · [Co nowego na stronie?](https://bestaiai.github.io/bestAiaI/#nowosci)
+
+## Projekty do uruchomienia u siebie
+
+| Projekt i instrukcja | Co możesz zrobić | Co podłączyć |
 |---|---|---|
-| bestJob | Kariera i kompetencje zawodowe | 2.0 – pilotaż; 2.1 w opracowaniu |
-| [bestKnowledge](BestKnowledge/README.md) | Nauka i rozwój umiejętności | **2.1 – profil umiejętności wspólny z bestJob** |
-| bestFood | Ciało i nawyki żywieniowe | 1.0 |
+| [bestJob](#uruchom-własny-bestjob) | Rozwijaj kompetencje zawodowe, ćwicz pytania rekrutacyjne, porównuj oferty i dopasuj CV. | Osobne konto Gmail operatora, Dysk i Arkusze Google. Do regularnej wysyłki ustaw harmonogram. |
+| [bestKnowledge](BestKnowledge/README.md#wybierz-tryb-nauki) | Wybierz temat, przerabiaj lekcje i sprawdzaj wiedzę w quizach. | Prywatny arkusz do zapisu wyników. Gmail, jeśli chcesz otrzymywać lekcje pocztą. |
+| [bestFood](BestFood/README.md#uruchomienie) | Opisz posiłek lub wyślij zdjęcie, popraw porcje i sprawdź szacunkową kaloryczność. | Wystarczy czat. Arkusz do prowadzenia historii jest opcjonalny. |
 
-## bestModel
+Reguły projektów są bezpłatne. Dostęp do integracji i harmonogramów zależy od narzędzia AI i planu. Samo dodanie plików nie uruchamia wysyłki.
 
-[Z czego warto korzystać?](https://bestaiai.github.io/bestAiaI/#narzedzia) · [Oszczędność](https://bestaiai.github.io/bestAiaI/#rank-value) · [Metodyka](https://bestaiai.github.io/bestAiaI/#metodyka)
+## Korzystaj od razu na stronie
 
-[Rankingi modeli AI](https://bestaiai.github.io/bestAiaI/#rank) · [Metodologia, dane i obliczenia](BestModel/README.md)
+Analizy i materiały, które przygotowaliśmy z Kropkiem, możesz przeglądać bez zakładania konta, podłączania poczty czy konfigurowania arkusza.
 
-## Co oznaczają numery wersji?
+- [bestModel](https://bestaiai.github.io/bestAiaI/#rank) — porównaj modele AI oraz [ceny i pakiety TOP 3 w Polsce](https://bestaiai.github.io/bestAiaI/#pakiety). Zobacz [metodykę i obliczenia](BestModel/README.md).
+- [Tydzień AI z Kropkiem](https://bestaiai.github.io/bestAiaI/#tydzien-ai) — przeczytaj przegląd wydarzeń i zajrzyj do źródeł.
+- [bestSecurity](https://bestaiai.github.io/bestAiaI/#bezpieczenstwo) — sprawdź swoje nawyki i przeanalizuj przykłady zagrożeń.
 
-**bestKnowledge 2.1** pozwala prowadzić jeden prywatny profil umiejętności niezależnie od kursu. Wybierasz tryb klasyczny (1.0) albo RPG z postacią i mapą nauki (2.0). Po quizie możesz ocenić jedną umiejętność spoza kursu w skali 1–5. Po połączeniu z bestJob te same oceny pomogą Ci przygotować się do rozmowy o pracę.
+[Galeria inspiracji](https://bestaiai.github.io/bestAiaI/#inspiracje) · [Praktyczne wskazówki](https://bestaiai.github.io/bestAiaI/#porady) · [Społeczność](https://bestaiai.github.io/bestAiaI/#spolecznosc) · **[Ankieta — który moduł rozwijać?](https://bestaiai.github.io/bestAiaI/#ankieta)**
 
-Dla pozostałych agentów obowiązują poniższe oznaczenia.
+## Jak działa bestAiaI?
 
-- **1.x – etap testów indywidualnych.** Rozwiązanie jest testowane przez autora, bez informacji zwrotnej od innych użytkowników.
-- **2.x – etap pilotażu z użytkownikami.** Rozwiązanie zostało przetestowane przez autora oraz innych użytkowników. W pilotażu uczestniczy co najmniej kilka osób, a dalszy rozwój opiera się na ich doświadczeniach i informacjach zwrotnych.
+W bestJob i bestKnowledge możesz pracować w trybie klasycznym albo włączyć RPG z postacią i punktami doświadczenia. W bestKnowledge masz też mapę nauki. bestFood działa bez RPG.
 
-Numer główny określa etap dojrzałości projektu, a nie gwarancję pełnej stabilności. Kolejne wydania w danej serii mogą pozostawać w opracowaniu (np. bestJob 2.1).
+[Manifest](MANIFESTO.md) · [Zasady zarządzania](GOVERNANCE.md) · [Roadmapa](ROADMAP.md) · [Grupa na Facebooku](https://www.facebook.com/share/g/1EMBjhTcqC/)
 
-## Mail + Arkusz + Chat
-Mail wspiera regularność i indywidualną komunikację; arkusz przechowuje prywatne dane i postępy; chat służy rozmowie, analizie i personalizacji. Dostępność kanałów zależy od agenta i konfiguracji.
+## Wersje projektów
 
-Tryb RPG możesz wybrać w bestJob i bestKnowledge. W trybie RPG bestKnowledge tworzysz postać, wybierasz cel i śledzisz na mapie tematy, powtórki oraz zadania praktyczne. bestFood działa bez RPG.
-
-[Manifest](MANIFESTO.md) · [Zasady zarządzania](GOVERNANCE.md) · [Roadmapa](ROADMAP.md) · [Społeczność na Facebooku](https://www.facebook.com/share/g/1EMBjhTcqC/)
-
-
-**bestJob** pomaga przejść od ogłoszenia do decyzji o aplikowaniu. Codziennie sprawdza oferty pod kątem Twoich warunków, przygotowuje CV i wykorzystuje odpowiedzi na poprzednie rekomendacje. W wersji 2.0 możesz też wybierać umiejętności do nauki i odpowiadać na pytania rekrutacyjne.
-
-### bestJob 2.1 – w trakcie prac
-
-Obecnie pracuję nad wersją 2.1, której celem jest zwiększenie wydajności i stabilności obsługi wielu uczestników przez jedno konto operatora. Priorytetem jest ograniczenie zbędnych operacji i zużycia zasobów przy zachowaniu indywidualnego dopasowania, jakości oraz separacji danych uczestników. Efekty zmian będą weryfikowane w pilotażu; wersja 2.1 nie jest jeszcze wydana.
+- **bestJob 2.0** jest w pilotażu. W ramach prac nad **2.1** udostępniliśmy [bestPonów 1.0](BestJob/skills/bestponow1v0/SKILL.md) do sprawdzania zaległych wysyłek. Nadal testujemy stabilność i wydajność obsługi wielu uczestników na jednym koncie operatora oraz rozdzielenie ich danych.
+- **bestKnowledge 2.1** pozwala prowadzić prywatny profil umiejętności wspólny dla różnych kursów i opcjonalnie dla bestJob. Po quizie możesz ocenić jedną umiejętność spoza kursu w skali 1–5.
+- **bestFood 1.0** jest na etapie testów indywidualnych. Obsługuje własne skróty posiłków i korekty wpisów.
 
 ## Uruchom własny bestJob
 
@@ -64,14 +63,14 @@ Przed migracją istniejącej instalacji wykonaj procedurę z OBSLUGA.md; nie uru
 
 Aby rozpocząć, otwórz [instrukcję bestFood](BestFood/README.md), dołącz [reguły](BestFood/REGULY.md) do własnego projektu ChatGPT i wykorzystaj [prompt startowy](BestFood/START.md). [Konfiguracja arkusza](BestFood/SETUP.md) jest opcjonalna. Repozytorium nie zawiera historii posiłków ani danych zdrowotnych.
 
-## Feedback i sugestie
+## Opinie i sugestie
 
-Feedback i sugestie dotyczące całego bestAiaI kieruj na adres [bartosz.pawliczak.ai@gmail.com](mailto:bartosz.pawliczak.ai@gmail.com).
+Pomysł na zmianę możesz wysłać na adres [bartosz.pawliczak.ai@gmail.com](mailto:bartosz.pawliczak.ai@gmail.com).
 
 Zachowuj odnośnik do [oryginalnego repozytorium bestAiaI](https://github.com/bestAiaI/bestAiaI) także w zmodyfikowanych wersjach. Obowiązuje CC BY 4.0 dla instrukcji, promptów i dokumentacji.
 
 ## Autorstwo i licencja
 
-Twórca: Bartosz Pawliczak. Oryginał: https://github.com/bestAiaI/bestAiaI. Instrukcje, prompty i dokumentacja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl), ze wskazaniem autorstwa, źródła i zmian zgodnie z [LICENSE](LICENSE).
+bestAiaI tworzy Bartosz Pawliczak z pomocą asystenta AI, Kropka. Oryginał: https://github.com/bestAiaI/bestAiaI. Instrukcje, prompty i dokumentacja: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.pl), ze wskazaniem autorstwa, źródła i zmian zgodnie z [LICENSE](LICENSE).
 
 Kod strony: [MIT](LICENSE-CODE). Logo i oryginalna grafika smoka pozostają wyłączone z licencji otwartych. Autorem i założycielem bestAiaI jest Bartosz Pawliczak; ewentualny wkład społeczności będzie rozpatrywany indywidualnie, z poszanowaniem praw rzeczywistych współtwórców.
