@@ -1,6 +1,10 @@
-# BestModel
+# bestModel
 
-[Zobacz rankingi bestAiaI](https://bestaiai.github.io/bestAiaI/#rank) · [Dane z 12 grudnia 2026](2026-12-12.json) · [Obliczenia](calculate.py)
+[Aktualne rankingi](https://bestaiai.github.io/bestAiaI/#rank) · [Ceny i pakiety TOP 3 dla osób indywidualnych w Polsce](https://bestaiai.github.io/bestAiaI/#pakiety) · [Metodyka na stronie](https://bestaiai.github.io/bestAiaI/#metodyka)
+
+O medalach narzędzi decydują cztery zestawienia — tworzenie aplikacji, inżynieria oprogramowania, automatyzacja i oszczędność. Piąte zestawienie, [Opinie i popularność](https://bestaiai.github.io/bestAiaI/#rank-popularity), pokazuje użycie modeli w OpenRouter i doświadczenia opisane na Reddicie. Nie wpływa na medale. Koszt API w rankingu oszczędności i cena miesięcznego abonamentu to osobne miary.
+
+Archiwum obliczeń — [Dane z 12 grudnia 2026](2026-12-12.json) · [Obliczenia](calculate.py)
 
 ## Z jakich rankingów korzystamy i kto je przygotowuje?
 
@@ -41,6 +45,8 @@ Przy każdej aktualizacji sprawdź liderów ECI i nowe modele. Porównaj dokład
 Stan na 24.12.2026 — [GPT-Ada](https://epoch.ai/models/gpt-ada) 177 ECI, [Claude Opus 5.6 i GPT-6.3 Astra](https://epoch.ai/models/claude-opus-5-6) po 175 ECI, Claude Fable 5.2 172 ECI.
 
 ## Wydanie z 12 grudnia 2026
+
+Poniższe tabele i instrukcja odtworzenia wyniku dotyczą archiwalnego wydania. Bieżące wyniki i daty aktualizacji znajdziesz na stronie.
 
 | Zastosowanie | 1. miejsce | 2. miejsce | 3. miejsce |
 |---|---|---|---|
