@@ -1,6 +1,8 @@
-# BestFood AI
+# bestFood 1.0
 
-Asystent AI z elementami agentowymi do prowadzenia dziennika żywieniowego. Rozpoznaje dania ze zdjęć i opisów, szacuje masę i kaloryczność, obsługuje skróty do powtarzalnych posiłków oraz – po udostępnieniu odpowiedniego narzędzia – zapisuje zatwierdzone wpisy do prywatnego arkusza.
+Dziennik żywieniowy prowadzony na czacie z AI. Gmail nie jest potrzebny. [Zobacz przykładową rozmowę w sekcji projektów](https://bestaiai.github.io/bestAiaI/#projekty).
+
+Asystent rozpoznaje dania ze zdjęć i opisów, szacuje masę i kaloryczność, obsługuje skróty do powtarzalnych posiłków oraz – po udostępnieniu odpowiedniego narzędzia – zapisuje zatwierdzone wpisy do prywatnego arkusza.
 
 ## Funkcje
 - Rozpoznawanie widocznych składników; rozdzielenie faktów ze zdjęcia od przypuszczeń.
@@ -12,7 +14,7 @@ Asystent AI z elementami agentowymi do prowadzenia dziennika żywieniowego. Rozp
 
 ## Uruchomienie
 1. Utwórz prywatny projekt w ChatGPT i dołącz [REGULY.md](REGULY.md) jako instrukcje/źródło reguł.
-2. Uruchom [START.md](START.md). Uzupełnij własne skróty i informacje o sposobie zapisywania wyników. Nie udostępniaj danych prywatnych w publicznym repozytorium.
+2. Wklej na czacie treść [START.md](START.md). Uzupełnij własne skróty i informacje o sposobie zapisywania wyników. Nie udostępniaj danych prywatnych w publicznym repozytorium.
 3. Jeśli chcesz przechowywać historię, utwórz prywatny arkusz zgodnie z [SETUP.md](SETUP.md) i podłącz dostępny konektor. Bez faktycznej integracji asystent nie powinien deklarować, że cokolwiek zapisał.
 4. Przetestuj dodanie potrawy, zmianę daty, korektę gramatury oraz ponowne podsumowanie.
 
