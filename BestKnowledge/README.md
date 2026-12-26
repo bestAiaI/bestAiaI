@@ -22,7 +22,13 @@ W profilu widzisz konkretną czynność, datę oceny i opcjonalny przykład. bes
 
 ## Wybierz tryb nauki
 
-Wybierz dziedzinę i cel nauki. Każda lekcja zawiera przykład i pięć pytań ABCD. W kolejnym wydaniu dostajesz omówienie odpowiedzi i materiał dobrany do Twoich wyników.
+1. W prywatnym projekcie AI podaj temat, cel i obecny poziom wiedzy. Wybierz tryb z tabeli i ustal plan nauki z asystentem.
+2. Podłącz prywatny arkusz do zapisywania wyników. Jeśli chcesz dostawać lekcje pocztą, połącz też Gmail.
+3. Poproś o pierwszą lekcję, odpowiedz na quiz i sprawdź zapis wyniku. Jeśli chcesz uczyć się regularnie, ustal harmonogram.
+
+[Zobacz przykładową lekcję w sekcji projektów](https://bestaiai.github.io/bestAiaI/#projekty)
+
+Każda lekcja zawiera przykład i pięć pytań ABCD. W kolejnym wydaniu dostajesz omówienie odpowiedzi i materiał dobrany do Twoich wyników.
 
 | Tryb | Jak wygląda nauka |
 |---|---|
