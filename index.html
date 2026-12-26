@@ -41,6 +41,14 @@
 #porady .tip a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px;font-weight:650;font-size:.92rem}
 #porady .tip>div{min-width:0;overflow-wrap:anywhere}
 @media(max-width:760px){#porady .tip{grid-template-columns:1fr;grid-template-rows:auto 1fr}}
+#nowosci{scroll-margin-top:16px;margin:32px 0}
+#nowosci h2{font-size:clamp(1.35rem,3vw,1.8rem);margin:0 0 12px}
+#nowosci ul{list-style:none;padding:0;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:16px}
+#nowosci li+li{border-top:1px solid var(--line)}
+#nowosci a{display:grid;grid-template-columns:auto 1fr auto;align-items:baseline;gap:clamp(10px,2vw,24px);padding:13px clamp(12px,2vw,24px);line-height:1.45;color:var(--ink);font-weight:600}
+#nowosci time{color:var(--cyan);font-variant-numeric:tabular-nums;font-size:.92em}
+#nowosci a::after{content:"→";color:var(--cyan)}
+#nowosci a:is(:hover,:focus-visible) span{color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
 </style><style>
 
 #inspiracje{min-width:0}
@@ -119,6 +127,20 @@
     <p>Możesz też napisać na <a style="overflow-wrap:anywhere" href="mailto:bartosz.pawliczak.ai@gmail.com">bartosz.pawliczak.ai@gmail.com</a>.</p>
   </details>
 </section>
+<section id="nowosci" aria-labelledby="nowosci-tytul">
+  <h2 id="nowosci-tytul">Co nowego w bestAiaI?</h2>
+  <ul>
+    <li><a href="#monitor-ai"><time datetime="2026-12-26">26.12.</time><span>bestSecurity · Nowe raporty o Anacronie, NHG Health i KFC w Japonii</span></a></li>
+    <li><a href="#ankieta"><time datetime="2026-12-25">25.12.</time><span>Ankieta · Który moduł bestAiaI warto rozwijać?</span></a></li>
+    <li><a href="#test-ai"><time datetime="2026-12-25">25.12.</time><span>bestSecurity · Sprawdź, czy bezpiecznie korzystasz z AI</span></a></li>
+    <li><a href="#tydzien-ai"><time datetime="2026-12-25">25.12.</time><span>Tydzień AI z Kropkiem · Polskie skróty artykułów</span></a></li>
+  </ul>
+</section>
+<script>
+document.querySelector('#nowosci a[href="#test-ai"]').addEventListener('click',function(){
+  document.getElementById('test-ai').open=true;
+});
+</script>
 <!-- BestModel 1 --><style>
 #rank .bmr{margin:5px 0 0;overflow:hidden;border-radius:20px;box-shadow:0 12px 26px #16263720;background:#fffdf7}
 #rank .bmr+#tryby{margin-top:32px}
