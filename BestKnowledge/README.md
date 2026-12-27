@@ -20,6 +20,10 @@ Dopisz do odpowiedzi **„Samoocena 3/5”** albo wybierz ocenę w arkuszu. Moż
 
 W profilu widzisz konkretną czynność, datę oceny i opcjonalny przykład. bestJob może wykorzystać deklarację do przygotowania rozmowy, np. zaproponować ćwiczenie z funkcji okienkowych przed rekrutacją. Samoocena nie potwierdza doświadczenia zawodowego i nie wyklucza ofert.
 
+## Kursy z certyfikatem
+
+[TOP 3 kursów na kolejny miesiąc](../KURSY.md) to wspólna opcja bestJob i bestKnowledge. W ostatnim dniu miesiąca osobne zadanie przygotowuje prywatny ranking dla każdej osoby. Proponuje jeden cel na podstawie ofert pracy lub planu nauki. Każdy kurs kosztuje do 20 zł łącznie z certyfikatem. Przy korzystaniu z obu projektów włącz zadanie tylko raz.
+
 ## Wybierz tryb nauki
 
 1. W prywatnym projekcie AI podaj temat, cel i obecny poziom wiedzy. Wybierz tryb z tabeli i ustal plan nauki z asystentem.

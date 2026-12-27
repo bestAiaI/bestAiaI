@@ -44,6 +44,10 @@ W bestJob i bestKnowledge możesz pracować w trybie klasycznym albo włączyć 
 - **bestKnowledge 2.1** pozwala prowadzić prywatny profil umiejętności wspólny dla różnych kursów i opcjonalnie dla bestJob. Po quizie możesz ocenić jedną umiejętność spoza kursu w skali 1–5.
 - **bestFood 1.0** jest na etapie testów indywidualnych. Obsługuje własne skróty posiłków i korekty wpisów.
 
+## Kursy z certyfikatem
+
+[TOP 3 kursów na kolejny miesiąc](KURSY.md) to wspólna opcja bestJob i bestKnowledge. W ostatnim dniu miesiąca osobne zadanie przygotowuje prywatny ranking dla każdej osoby. Proponuje jeden cel na podstawie ofert pracy lub planu nauki. Każdy kurs kosztuje do 20 zł łącznie z certyfikatem. Przy korzystaniu z obu projektów włącz zadanie tylko raz.
+
 ## Uruchom własny bestJob
 
 1. Załóż **nowe konto Gmail przeznaczone wyłącznie dla bestJob**. To skrzynka operatora do wysyłania raportów i odbierania odpowiedzi. Uczestnicy używają swoich dotychczasowych adresów. Na nowym koncie utwórz prywatny folder Google Drive na arkusze i dokumenty.
