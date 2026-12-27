@@ -25,9 +25,15 @@ Sprawdź brakujące wysyłki za wskazany przeze mnie dzień i dla wskazanej osob
 Dodaj uczestnika przez procedurę START.md, zachowując dotychczasową konfigurację i historię pozostałych. Ustal zgodę, właściwy adres, własne źródła danych i wolny slot. Wygeneruj profil z jego materiałów. Po zatwierdzeniu dołącz slot do harmonogramów producenta, Sendera i kontroli Monitora (producent 2 h przed Senderem). Na moją wyraźną prośbę przygotuj indywidualne zaproszenie do 2.0 według FORMATY.md.
 ```
 
-## Kursy z certyfikatem
+## Rozwój dwa razy w miesiącu · 2.2
 
-[TOP 3 kursów na kolejny miesiąc](../KURSY.md) to wspólna opcja bestJob i bestKnowledge. W ostatnim dniu miesiąca osobne zadanie przygotowuje prywatny ranking dla każdej osoby. Proponuje jeden cel na podstawie ofert pracy lub planu nauki. Każdy kurs kosztuje do 20 zł łącznie z certyfikatem. Przy korzystaniu z obu projektów włącz zadanie tylko raz.
+**15. dnia miesiąca** sprawdź wydarzenia i meetupy, porównaj ceny i korzyści droższych opcji oraz odpowiedz na krótkie pytania o motywację.
+
+**W ostatnim dniu miesiąca** podsumuj postępy i wybierz jeden z trzech praktycznych kursów na kolejny miesiąc. Limit 20 zł za kurs obejmuje certyfikat i wszystkie obowiązkowe opłaty.
+
+bestJob bierze pod uwagę oferty, Twoje reakcje, aplikacje i odpowiedzi rekruterów. bestKnowledge kieruje się tym, co lubisz i czego chcesz spróbować. Jeśli korzystasz z obu projektów, otrzymasz dwa osobno uzasadnione zestawy. Propozycje mogą się powtarzać.
+
+[Włącz harmonogram i pobierz polecenie](../KURSY.md).
 
 ## Miesięczna ocena skuteczności
 

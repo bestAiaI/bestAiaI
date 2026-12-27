@@ -1,26 +1,46 @@
-# TOP 3 kursów na kolejny miesiąc
+# bestJob i bestKnowledge 2.2 · Rozwój dwa razy w miesiącu
 
-W bestJob i bestKnowledge możesz wybrać jeden kurs na miesiąc spośród trzech dopasowanych propozycji. Każdy projekt działa też samodzielnie.
+15. dnia miesiąca poznajesz wydarzenia i zastanawiasz się, co daje Ci satysfakcję. Na koniec miesiąca podsumowujesz postępy i wybierasz praktyczny kurs do 20 zł z certyfikatem. bestJob korzysta z historii ofert, a bestKnowledge z Twoich zainteresowań. Ten sam warsztat może pomóc Ci w rekrutacji i w rozwijaniu hobby.
 
-## Konfiguracja
+## Jak włączyć
 
-Dodaj ten plik do prywatnego projektu. Wskaż aktywnych uczestników i ich dozwolone źródła danych. Dla bestJob sprawdź aktywność w profilu i planie. W bestKnowledge uwzględnij też osoby uczące się samodzielnie. Łącz dane tylko za zgodą i po obustronnym potwierdzeniu według [zasad bestKnowledge](BestKnowledge/README.md#połączenie-profilu-z-bestjob). Przy braku potwierdzenia nie przenoś danych między projektami. Nie identyfikuj osób po samym imieniu.
+Dodaj ten plik do prywatnego projektu. Wskaż aktywnych uczestników i ich dozwolone źródła. W bestJob sprawdź aktywność w profilu i planie. W bestKnowledge uwzględnij też osoby uczące się samodzielnie. Łącz dane tylko za zgodą i po obustronnym potwierdzeniu według [zasad bestKnowledge](BestKnowledge/README.md#połączenie-profilu-z-bestjob). W przeciwnym razie prowadź projekty niezależnie. Samo imię nie potwierdza tożsamości.
 
-Ustaw jedno osobne zadanie na ostatni dzień każdego miesiąca o 06:00 czasu Europe/Warsaw. Przy obu projektach użyj jednego harmonogramu. Udostępnij mu wyszukiwanie w sieci oraz odczyt prywatnych profili i poprzedniego raportu. Nie uzależniaj od niego codziennych wydań. Samo dodanie pliku nie aktywuje zadania.
+Zaktualizuj wcześniejsze zadanie kursowe lub utwórz jedno nowe. Zapewnij odczyt profili, odpowiedzi, poprzednich raportów i wyszukiwanie w sieci. Ustaw godzinę 06:00 w strefie Europe/Warsaw i regułę `RRULE:FREQ=MONTHLY;BYMONTHDAY=15,-1;BYHOUR=6;BYMINUTE=0;BYSECOND=0`. Sprawdź najbliższy termin. Codzienne wydania działają niezależnie. Sam plik nie uruchamia zadania.
 
-## Polecenie do harmonogramu
+Operator może przekazać każdej osobie jej własne pytania i dopisać odpowiedzi za jej zgodą do prywatnego profilu z datą. Przy kolejnych rekomendacjach wskaż, co zmieniła odpowiedź. Brak odpowiedzi pozostaw jako brak danych.
 
-Przygotuj prywatny ranking TOP 3 kursów na kolejny miesiąc dla każdego aktywnego uczestnika. Jedna osoba otrzymuje jeden zestaw do wyboru. Wskaż jeden kurs jako cel miesiąca.
+## Polecenie dla asystenta
 
-1. Dla każdej osoby osobno sprawdź jej cele, preferencje, język, poziom, ukończone kursy i luki kompetencyjne. W bestJob zestaw je z powtarzającymi się wymaganiami z ostatnich 30 dni w dopasowanych ofertach. Jeśli brakuje ofert, poszukaj aktualnych publicznych ogłoszeń dla roli i regionu. W bestKnowledge uwzględnij mapę nauki i wyniki quizów. Bez profilu zawodowego oprzyj wybór na celu nauki. Nie przesyłaj danych osobowych do wyszukiwarki.
-2. Sprawdź bieżący program, dostępność w kraju uczestnika i warunki na oficjalnych stronach. Wymagaj certyfikatu ukończenia imiennego lub weryfikowalnego. Sama odznaka nie wystarcza. Łączna obowiązkowa cena jednego kursu z podatkiem, egzaminem, certyfikatem, narzędziami i subskrypcją nie może przekroczyć 20 zł. Preferuj 0 zł. Zweryfikuj przeliczenie waluty. Odrzuć niepewne ceny, darmowy podgląd z drogim certyfikatem i oferty zależne od anulowania okresu próbnego.
-3. Wybierz trzy różne kursy. Najwyżej oceń konkretną nową umiejętność przydatną w docelowej pracy, ćwiczenia i efekt do portfolio. Pomiń ukończone kursy, unikaj powtórek z ostatniej edycji. Nie uzupełniaj listy słabszymi pozycjami poza kryteriami. Jeśli pasuje mniej niż trzy, podaj przyczynę i liczbę braków.
-4. Podaj miesiąc, datę weryfikacji, miejsce, tytuł, organizatora, link do kursu i źródło warunków certyfikatu, koszt w zł, czas, język i wymagania wstępne. Uzasadnij wybór konkretnym wymaganiem z oferty (z linkiem) lub celem nauki. Dla numeru 1 zaproponuj minićwiczenie oraz zdanie do CV do użycia dopiero po wykonaniu zadania. Nie deklaruj nabycia kompetencji z góry.
-5. Zwróć zestawy wyłącznie operatorowi w prywatnym raporcie. Nie wysyłaj maili, nie zapisuj nikogo na kurs, nie kupuj, nie zmieniaj CV, EXP ani stanu lekcji. Przy ponowieniu dla tej samej osoby i miesiąca uzupełnij wyłącznie braki w dostępnym wyniku. Zgłoś problemy osobno i kontynuuj dla pozostałych.
+Użyj planowanej daty lokalnej. Zastosuj zasady wspólne i tylko jeden z dwóch trybów poniżej. Poza tymi terminami pomiń zadanie. Przy ponowieniu sprawdź poprzedni wynik dla osoby, projektu, miesiąca i trybu. Uzupełnij tylko braki.
 
-## Kontrola przed uruchomieniem
+Dla każdego aktywnego profilu przygotuj osobną sekcję dla każdego używanego projektu. Dopuszczaj wspólne propozycje, jeśli pasują z różnych powodów. Wyjaśnij oba powody. Nie wymuszaj różnych wyników ani jednego wspólnego rankingu.
 
-- Dla 31 grudnia przygotuj styczeń następnego roku. W lutym uwzględnij lata przestępne.
-- Uczestnika obu projektów uwzględnij raz. Osobę nieaktywną w obu pomiń.
-- Kurs za 0 zł z certyfikatem za 25 zł odrzuć. Kurs za 20 zł z certyfikatem w cenie spełnia warunek kosztu.
-- Przy dwóch potwierdzonych kursach pokaż dwa oraz powód braku trzeciego.
+- bestJob 2.2. Przejrzyj oferty pokazane tej osobie w bieżącym miesiącu i reakcje na nie. Największą wagę przypisz konkretnej informacji od rekrutera, zaproszeniom na rozmowy i testom, dalej potwierdzonym aplikacjom i uzasadnionym odpowiedziom uczestnika. Wykorzystaj także powtarzające się wymagania pasujących ról. Uszanuj powody odmowy. Powiąż każdą propozycję z sygnałem z oferty lub odpowiedzi. Samo TAK oznacza zainteresowanie. Nie zakładaj, że odrzucenie lub cisza oznacza brak umiejętności. Przy małej próbie uzupełnij analizę aktualnymi ogłoszeniami i oznacz hipotezy.
+- bestKnowledge 2.2. Zacznij od tematów, które osoba lubi, jej ciekawości, motywacji, projektów hobbystycznych i preferowanego sposobu nauki. Uwzględnij poziom, quizy i mapę postępów. Daj miejsce zainteresowaniom niezwiązanym z pracą. Nie utożsamiaj słabszego wyniku z zainteresowaniem. Przy braku odpowiedzi oprzyj wybór na aktualnym celu nauki i zaznacz niepewność.
+- Użyj dostępnych wcześniejszych odpowiedzi tej osoby na pytania rozwojowe. Uwzględnij czas, język, lokalizację, dostępność online i budżet. Nie ujawniaj prywatnych danych w wyszukiwaniu. Weryfikuj każdą propozycję u organizatora, dodaj bezpośredni link i datę sprawdzenia. Oddziel fakty od przypuszczeń. Jeśli źródło jest niedostępne, wskaż brak i kontynuuj dla innych osób.
+- Zwróć prywatny raport operatorowi, oddzielając osoby. Nie wysyłaj wiadomości, nie kupuj, nie rejestruj uczestników, nie zmieniaj CV, EXP, arkuszy ani stanu lekcji.
+
+### 15. dzień miesiąca · wydarzenia i motywacja
+
+Przygotuj przegląd na połowę miesiąca. W każdej sekcji wybierz do trzech nadchodzących wydarzeń na najbliższe 30 dni, w tym meetupy, warsztaty lub webinary. Sprawdź aktualność zapisów, datę, godzinę i strefę, miejsce lub tryb online, język, poziom i korzyść. Pomiń odwołane, przeszłe i wyprzedane pozycje.
+Możesz też uwzględnić droższy kurs lub wydarzenie. Każdą opcję powyżej 20 zł porównaj w tabeli z tańszą lub bezpłatną alternatywą o podobnym celu. Pokaż pełne ceny w PLN, różnicę, czas, materiały, ćwiczenia, dostęp do nagrań, mentoring, certyfikat i dla kogo dopłata ma sens. Oznacz braki informacji. Jeśli nie potwierdzisz ceny lub nie znajdziesz porównania, pomiń drogą opcję.
+Zakończ 2–3 krótkimi, otwartymi pytaniami na osobę, gotowymi do przekazania. Zapytaj np. „Co ostatnio sprawiło Ci największą frajdę i dlaczego?”, „Jakiej zmiany oczekujesz po nauce?”, „Co pomaga Ci znaleźć czas na rozwój?”. Dopasuj je do profilu i rotuj, omijając kwestie już wyjaśnione. Odpowiedzi są dobrowolne, bez punktów i kar.
+
+### Ostatni dzień miesiąca · podsumowanie i kursy
+
+Podsumuj bieżący miesiąc do chwili uruchomienia i zaproponuj kursy na następny miesiąc. Dla bestJob pokaż liczbę unikalnych ofert, reakcje osoby, potwierdzone aplikacje, merytoryczne odpowiedzi pracodawców, rozmowy i testy oraz najważniejsze wymagania. Oddziel autopotwierdzenia, odmowy, oczekujące i brak danych. Nie licz ponownie tej samej rekrutacji. Dla bestKnowledge opisz poznane tematy, postępy, co zainteresowało uczestnika i następny krok. Sprawdź realizację poprzedniego celu, jeśli jest znana.
+W każdej sekcji osobno przygotuj TOP 3. Wskaż jeden priorytet w każdym rankingu. Gdy osoba ma dwa zestawy, pomóż jej wybrać jeden realny cel na miesiąc, zachowując obie listy. Wyłącznie praktyczne i tanie kursy. Bez droższych dodatków i płatnych alternatyw.
+
+1. Sprawdź bieżący program, dostępność w kraju uczestnika i warunki na oficjalnych stronach. Wymagaj certyfikatu ukończenia imiennego lub weryfikowalnego. Sama odznaka nie wystarcza. Łączna obowiązkowa cena jednego kursu z podatkiem, egzaminem, certyfikatem, narzędziami i subskrypcją nie może przekroczyć 20 zł. Preferuj 0 zł. Zweryfikuj przeliczenie waluty. Odrzuć niepewne ceny, darmowy podgląd z drogim certyfikatem i oferty zależne od anulowania okresu próbnego.
+2. Wybierz trzy różne kursy. Najwyżej oceń konkretną nową umiejętność przydatną w docelowej pracy, ćwiczenia i efekt do portfolio. Pomiń ukończone kursy, unikaj powtórek z ostatniej edycji. Nie uzupełniaj listy słabszymi pozycjami poza kryteriami. Jeśli pasuje mniej niż trzy, podaj przyczynę i liczbę braków.
+3. Podaj miesiąc, datę weryfikacji, miejsce, tytuł, organizatora, link do kursu i źródło warunków certyfikatu, koszt w zł, czas, język i wymagania wstępne. Uzasadnij wybór konkretnym wymaganiem z oferty (z linkiem) lub celem nauki. Dla numeru 1 zaproponuj minićwiczenie oraz w bestJob zdanie do CV do użycia dopiero po wykonaniu zadania. Nie deklaruj nabycia kompetencji z góry.
+
+W bestJob zastosuj też [zasady miesięcznej oceny skuteczności](BestJob/OBSLUGA.md#miesięczna-ocena-skuteczności).
+
+## Przykłady kontroli
+
+- 15 lutego porównaj warsztat za 120 zł z webinarem za 0 zł. Wyjaśnij, czy indywidualna ocena ćwiczeń uzasadnia dopłatę 120 zł.
+- 28 lutego zwykłego roku lub 29 lutego roku przestępnego przygotuj kursy na marzec. 31 grudnia wybieraj na styczeń kolejnego roku.
+- Darmowy kurs z certyfikatem za 25 zł odrzuć na koniec miesiąca. Kurs za 20 zł z certyfikatem w cenie spełnia warunek kosztu.
+- Jeśli oba projekty wskazują SQL, w bestJob uzasadnij wybór np. zadaniem rekrutacyjnym, a w bestKnowledge chęcią analizy własnych wyników sportowych.

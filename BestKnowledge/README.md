@@ -1,6 +1,6 @@
-# bestKnowledge 2.1
+# bestKnowledge 2.2
 
-## Co nowego w 2.1?
+## Prywatny profil umiejętności
 
 **Jeden prywatny profil umiejętności na wszystkie kursy.** Możesz prowadzić go w samym bestKnowledge. Jeśli korzystasz też z bestJob, połącz oba projekty z tym samym arkuszem. Każdy uczestnik ma własny profil.
 
@@ -20,9 +20,15 @@ Dopisz do odpowiedzi **„Samoocena 3/5”** albo wybierz ocenę w arkuszu. Moż
 
 W profilu widzisz konkretną czynność, datę oceny i opcjonalny przykład. bestJob może wykorzystać deklarację do przygotowania rozmowy, np. zaproponować ćwiczenie z funkcji okienkowych przed rekrutacją. Samoocena nie potwierdza doświadczenia zawodowego i nie wyklucza ofert.
 
-## Kursy z certyfikatem
+## Rozwój dwa razy w miesiącu · 2.2
 
-[TOP 3 kursów na kolejny miesiąc](../KURSY.md) to wspólna opcja bestJob i bestKnowledge. W ostatnim dniu miesiąca osobne zadanie przygotowuje prywatny ranking dla każdej osoby. Proponuje jeden cel na podstawie ofert pracy lub planu nauki. Każdy kurs kosztuje do 20 zł łącznie z certyfikatem. Przy korzystaniu z obu projektów włącz zadanie tylko raz.
+**15. dnia miesiąca** sprawdź wydarzenia i meetupy, porównaj ceny i korzyści droższych opcji oraz odpowiedz na krótkie pytania o motywację.
+
+**W ostatnim dniu miesiąca** podsumuj postępy i wybierz jeden z trzech praktycznych kursów na kolejny miesiąc. Limit 20 zł za kurs obejmuje certyfikat i wszystkie obowiązkowe opłaty.
+
+bestJob bierze pod uwagę oferty, Twoje reakcje, aplikacje i odpowiedzi rekruterów. bestKnowledge kieruje się tym, co lubisz i czego chcesz spróbować. Jeśli korzystasz z obu projektów, otrzymasz dwa osobno uzasadnione zestawy. Propozycje mogą się powtarzać.
+
+[Włącz harmonogram i pobierz polecenie](../KURSY.md).
 
 ## Wybierz tryb nauki
 
@@ -39,7 +45,7 @@ Każda lekcja zawiera przykład i pięć pytań ABCD. W kolejnym wydaniu dostaje
 | **1.0 – klasyczny** | Lekcje, quizy, wyjaśnienia i powtórki bez fabuły. |
 | **2.0 – RPG** | Wszystko z wersji klasycznej oraz własna postać, misje praktyczne i mapa całej drogi do celu. |
 
-Oba tryby są dostępne w aktualnej wersji 2.1. Na podstawie uwag będziemy dopasowywać pytania i sposób korzystania z profilu.
+Oba tryby są dostępne w aktualnej wersji 2.2. Na podstawie uwag będziemy dopasowywać pytania i sposób korzystania z profilu.
 
 ## Jak rozpocząć wyprawę w trybie RPG?
 
@@ -72,6 +78,8 @@ Każdy temat ma stały identyfikator, moduł, kolejność, zadanie i status akty
 W prywatnym arkuszu „BK — Samoocena” przechowuj kategorię, czynność, ocenę, datę, przykład, opcjonalny identyfikator umiejętności i klucz wydania. Po zgodzie uczestnika powiąż jego identyfikator z jednym skoroszytem bestKnowledge w „BJ — profile wiedzy”. Potwierdź zgodność obu stron w „BK — zasady”. Przy braku zgodności pomiń połączenie. Nie publikuj arkuszy ani danych uczestników.
 
 ## Historia zmian
+
+- 27.12.2026 – wersja 2.2 dodaje wydarzenia, pytania o motywację, podsumowania i kursy dopasowane do zainteresowań.
 
 - 16.12.2026 – wersja 2.1 dodaje samoocenę spoza kursu i wspólny profil z bestJob.
 
