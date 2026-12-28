@@ -16,10 +16,20 @@ Użyj planowanej daty lokalnej. Zastosuj zasady wspólne i tylko jeden z dwóch 
 
 Dla każdego aktywnego profilu przygotuj osobną sekcję dla każdego używanego projektu. Dopuszczaj wspólne propozycje, jeśli pasują z różnych powodów. Wyjaśnij oba powody. Nie wymuszaj różnych wyników ani jednego wspólnego rankingu.
 
-- bestJob 2.2. Przejrzyj oferty pokazane tej osobie w bieżącym miesiącu i reakcje na nie. Największą wagę przypisz konkretnej informacji od rekrutera, zaproszeniom na rozmowy i testom, dalej potwierdzonym aplikacjom i uzasadnionym odpowiedziom uczestnika. Wykorzystaj także powtarzające się wymagania pasujących ról. Uszanuj powody odmowy. Powiąż każdą propozycję z sygnałem z oferty lub odpowiedzi. Samo TAK oznacza zainteresowanie. Nie zakładaj, że odrzucenie lub cisza oznacza brak umiejętności. Przy małej próbie uzupełnij analizę aktualnymi ogłoszeniami i oznacz hipotezy.
+- bestJob 2.2. Przejrzyj oferty pokazane tej osobie w bieżącym miesiącu i reakcje na nie. Największą wagę przypisz konkretnej informacji od rekrutera, zaproszeniom na rozmowy i testom, dalej potwierdzonym aplikacjom i uzasadnionym odpowiedziom uczestnika. Wykorzystaj także powtarzające się wymagania pasujących ról. Uszanuj powody odmowy. Uzasadnij każdą propozycję zgodnie z poniższymi uwagami dla bestJob. Samo TAK oznacza zainteresowanie. Nie zakładaj, że odrzucenie lub cisza oznacza brak umiejętności. Przy małej próbie uzupełnij analizę aktualnymi ogłoszeniami i oznacz hipotezy.
 - bestKnowledge 2.2. Zacznij od tematów, które osoba lubi, jej ciekawości, motywacji, projektów hobbystycznych i preferowanego sposobu nauki. Uwzględnij poziom, quizy i mapę postępów. Daj miejsce zainteresowaniom niezwiązanym z pracą. Nie utożsamiaj słabszego wyniku z zainteresowaniem. Przy braku odpowiedzi oprzyj wybór na aktualnym celu nauki i zaznacz niepewność.
 - Użyj dostępnych wcześniejszych odpowiedzi tej osoby na pytania rozwojowe. Uwzględnij czas, język, lokalizację, dostępność online i budżet. Nie ujawniaj prywatnych danych w wyszukiwaniu. Weryfikuj każdą propozycję u organizatora, dodaj bezpośredni link i datę sprawdzenia. Oddziel fakty od przypuszczeń. Jeśli źródło jest niedostępne, wskaż brak i kontynuuj dla innych osób.
 - Zwróć prywatny raport operatorowi, oddzielając osoby. Nie wysyłaj wiadomości, nie kupuj, nie rejestruj uczestników, nie zmieniaj CV, EXP, arkuszy ani stanu lekcji.
+
+### Uwagi dla bestJob · dobór szkoleń i wydarzeń
+
+Dla każdej osoby dobieraj szkolenia i wydarzenia osobno. Przejdź do kolejnego poziomu tylko wtedy, gdy na poprzednim nie ma żadnej propozycji spełniającej warunki danego wydania. Nie uzupełniaj listy na siłę.
+
+1. **Bezpośrednie dopasowanie do ofert pracy.** Wybierz zajęcia, których program odpowiada konkretnym wymaganiom lub zadaniom z ofert dopasowanych do kandydata. Wskaż ofertę i wymaganie.
+2. **Pokrewne stanowiska lub rozwój kompetencji.** Wybierz zajęcia przydatne w powiązanej roli albo wzmacniające konkretną umiejętność kandydata. Wyjaśnij, w jakim zadaniu zawodowym się przyda.
+3. **AI bliskie praktyce kandydata.** Wybierz temat możliwie najbliższy narzędziom używanym przez kandydata lub jego dziedzinie. Wskaż konkretne zastosowanie AI w jego pracy.
+
+Jeśli kandydat może uczestniczyć w wydarzeniach we Wrocławiu, sprawdzaj również spotkania **WAIT** i **Claude Community**. Oceniaj temat każdego spotkania według tej samej kolejności.
 
 ### 15. dzień miesiąca · wydarzenia i motywacja
 
