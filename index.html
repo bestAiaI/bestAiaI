@@ -137,7 +137,7 @@ header .intro-nav{display:flex;align-items:center;gap:20px;font-size:15px;font-w
 header .intro-nav a{display:flex;align-items:center;min-height:44px;line-height:1.35;color:#fff}
 header .intro-nav a:hover{color:#65eadb}
 .module-nav details:last-child>div{left:auto;right:0}
-header nav{gap:8px 24px;justify-content:flex-start;padding-block:14px}
+header nav{gap:8px 18px;justify-content:flex-start;padding-block:14px}
 .module-nav{display:flex;gap:10px}
 .module-nav details{position:relative}
 .module-nav summary{display:flex;align-items:center;gap:16px;justify-content:space-between;cursor:pointer;list-style:none;padding:10px 15px;min-height:44px;background:#20384e;border:1px solid #48657b;border-radius:12px;color:#fff;font-size:15px;font-weight:650}
@@ -149,9 +149,9 @@ header nav{gap:8px 24px;justify-content:flex-start;padding-block:14px}
 .module-nav a{display:block;color:white;padding:10px 13px;border-radius:9px;font-size:16px;font-weight:700}
 .module-nav a span{display:block;color:#cad8e5;font-size:14px;font-weight:400}
 .module-nav a:hover,.module-nav a:focus-visible{background:#203e54;color:#65eadb}
-header .navlinks{width:100%;gap:0 22px;align-items:center}
-header .navlinks a{padding:7px 0;color:#e0eaf4}
-header .navlinks a:hover{color:#65eadb}
+.module-nav .poll-link{display:flex;align-items:center;justify-content:center;min-height:44px;background:#65eadb;color:#082234;border-radius:12px;padding:10px 15px;font-size:15px}
+.module-nav .poll-link:is(:hover,:focus-visible){background:#a2fff5;color:#082234}
+.module-nav .more-nav a{min-height:44px;font-size:15px;font-weight:600}
 header nav :focus-visible{outline:2px solid #65eadb;outline-offset:2px}
 #projekty article[id]{scroll-margin-top:16px}
 #projekty article[id]:target{outline:3px solid #087386;outline-offset:3px}
@@ -159,10 +159,12 @@ header nav :focus-visible{outline:2px solid #65eadb;outline-offset:2px}
  header nav{gap:6px}
  header .intro-nav{width:100%;gap:14px;font-size:14px}
  header .intro-nav a{max-width:calc(50% - 7px);text-wrap:balance}
- .module-nav{width:100%;display:grid;gap:8px}
+ .module-nav{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .module-nav details{grid-column:1/-1}
+ .module-nav .poll-link{grid-area:3/1;align-self:start;z-index:1;min-height:46px}
+ .module-nav .more-nav{grid-row:3}
+ .module-nav .more-nav summary{width:calc(50% - 4px);margin-left:auto;gap:6px}
  .module-nav details>div{position:static;width:100%;margin-top:5px;box-shadow:none}
- header .navlinks{column-gap:16px}
- header .navlinks a{padding-block:9px}
 }
 </style></head><body><header><nav aria-label="Menu główne"><a class="brand" href="#start">best<span class="gradient">AiaI</span></a><div class="intro-nav"><a href="#jak">Jak działa bestAiaI?</a><a href="#nowosci">Co nowego na stronie?</a></div>
 <div class="module-nav">
@@ -176,7 +178,15 @@ header nav :focus-visible{outline:2px solid #65eadb;outline-offset:2px}
 <a href="#bezpieczenstwo">bestSecurity<span>Bezpieczeństwo</span></a>
 <a href="#tydzien-ai">Tydzień AI z Kropkiem<span>Aktualności AI</span></a>
 </div></details>
-</div><div class="navlinks"><a href="#inspiracje">Galeria inspiracji</a><a href="#porady">Praktyczne wskazówki</a><a href="#spolecznosc">Społeczność</a><a href="#ankieta">Ankieta</a><a href="ROADMAP.md">Roadmapa</a><a href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a></div></nav><script>
+<a class="poll-link" href="#ankieta">Ankieta</a>
+<details name="modules" class="more-nav"><summary>Więcej</summary><div>
+<a href="#inspiracje">Galeria inspiracji</a>
+<a href="#porady">Praktyczne wskazówki</a>
+<a href="#spolecznosc">Społeczność</a>
+<a href="ROADMAP.md">Roadmapa</a>
+<a href="https://github.com/bestAiaI/bestAiaI">GitHub ↗</a>
+</div></details>
+</div></nav><script>
 (()=>{
  const nav=document.querySelector('header nav');
  const groups=[...nav.querySelectorAll('.module-nav details')];
