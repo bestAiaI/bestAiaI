@@ -5,7 +5,7 @@ Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. 
 W menu, na stronie, w ankiecie, w dokumentacji i we wspólnych opisach zachowujemy tę samą kolejność projektów. Gdy wymieniamy tylko część z nich, utrzymujemy ich wzajemną kolejność.
 
 1. **Uruchom u siebie** — bestKnowledge → bestJob → bestFood.
-2. **Korzystaj od razu** — bestModel → Tydzień z Kropkiem → bestTip → bestSecurity.
+2. **Analizy i wskazówki** — bestModel → Tydzień z Kropkiem → bestTip → bestSecurity.
 
 Kolejność prezentacji nie zmienia harmonogramów ani kolejności wykonywania zadań.
 

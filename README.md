@@ -22,7 +22,7 @@ bestAiaI to zestaw projektów do uruchomienia w Twoim narzędziu AI. Dopasowujes
 
 Reguły projektów są bezpłatne. Dostęp do integracji i harmonogramów zależy od narzędzia AI i planu. Samo dodanie plików nie uruchamia wysyłki.
 
-## Korzystaj od razu na stronie
+## Analizy i wskazówki
 
 Analizy i materiały, które przygotowaliśmy z Kropkiem, możesz przeglądać bez zakładania konta, podłączania poczty czy konfigurowania arkusza.
 

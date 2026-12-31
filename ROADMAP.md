@@ -6,7 +6,7 @@
 
 [bestKnowledge 2.1](BestKnowledge/README.md) dodaje do trybu klasycznego i RPG prywatny profil umiejętności z opcjonalną samooceną 1–5. Możesz go połączyć z bestJob.
 
-## Dostępne na stronie
+## Analizy i wskazówki
 
 Bez konfiguracji możesz porównać [modele AI w bestModel](https://bestaiai.github.io/bestAiaI/#rank) i [pakiety TOP 3 w Polsce](https://bestaiai.github.io/bestAiaI/#pakiety), przeczytać [Tydzień z Kropkiem](https://bestaiai.github.io/bestAiaI/#tydzien-ai), wypróbować porady z [bestTip](https://bestaiai.github.io/bestAiaI/#besttip) oraz sprawdzić swoje nawyki w [bestSecurity](https://bestaiai.github.io/bestAiaI/#bezpieczenstwo). W [ankiecie](https://bestaiai.github.io/bestAiaI/#ankieta) wskaż, który moduł warto rozwijać.
 
