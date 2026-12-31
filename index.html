@@ -232,6 +232,16 @@ body{overflow-wrap:anywhere} .backbar{max-width:1220px;margin:auto;padding:16px 
 @media(max-width:850px){.mini{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.mini{grid-template-columns:minmax(0,1fr)}.mini a{padding:10px 14px}.backbar{font-size:.94rem}.backbar a:first-child{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style><style>
+#rank .mini a{padding:14px;min-width:0}#rank .mini ol{list-style:none;padding:0;margin:9px 0 0}
+#rank .mini li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:8px;align-items:center;padding:8px 0;border-top:1px solid #e6decb;line-height:1.35}
+#rank .mini li span{background:#e5e9ec;color:#334653;text-align:center;border-radius:50%;font-weight:750;font-size:.86rem;line-height:24px}
+#rank .mini li:first-child span{background:#ffe3a2;color:#593700}
+#rank .mini li:last-child span{background:#f0d7c3;color:#633b25}
+#rank .mini b{font-size:.94rem;font-weight:550;min-width:0}
+#rank .mini li:first-child b{font-weight:750}
+#rank .mini small{font-variant-numeric:tabular-nums;white-space:nowrap}
+@media(min-width:851px) and (max-width:1020px){#rank .mini{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style></head><body><header><nav aria-label="Menu główne"><a class="brand" href="#start">best<span class="gradient">AiaI</span></a><div class="intro-nav"><a href="#jak">Jak działa bestAiaI?</a><a href="#nowosci">Co nowego na stronie?</a></div>
 <div class="module-nav">
 <details name="modules"><summary>🛠 Uruchom u siebie</summary><div>
@@ -372,17 +382,17 @@ document.querySelector('#nowosci').addEventListener('click',function(event){
 </section>
 <section id="rank" aria-labelledby="short-bm">
 <h2 id="short-bm">bestModel · Które AI wybrać?</h2>
-<p id="narzedzia">TOP 3 narzędzi według bestModel · <strong>1. Claude　2. Gemini　3. ChatGPT</strong></p>
+<p id="narzedzia">TOP 3 w każdej kategorii. Wybierz zestawienie, żeby zobaczyć pełny ranking.</p>
 <div class="mini">
-<a href="bestmodel.html#rank-creation">Tworzenie aplikacji ↗<b>Claude Opus 5.6</b><small>89,7 pkt</small></a>
-<a href="bestmodel.html#rank-engineering">Rozwój istniejącego kodu ↗<b>Claude Opus 5.6</b><small>95,8 pkt</small></a>
-<a href="bestmodel.html#rank-agents">Automatyzacja ↗<b>Claude Fable 5.2</b><small>86,6 pkt</small></a>
-<a href="bestmodel.html#rank-value">Oszczędność ↗<b>Gemini Helium</b><small>100 pkt · 0,135 USD za 40 tys. + 10 tys. tokenów</small></a>
-<a href="bestmodel.html#rank-popularity">Popularność w OpenRouter ↗<b>DeepSeek V4.1 Flash 1214</b><small>285 bln tokenów w 30 dni</small></a>
-<a href="bestmodel.html#pakiety">Pakiety w Polsce ↗<b>Claude, Gemini i ChatGPT</b><small>Porównaj ceny abonamentów</small></a>
+<a href="bestmodel.html#narzedzia"><strong>Narzędzia AI ↗</strong><ol><li><span>1</span><b>Claude</b><small>364,8 pkt</small></li><li><span>2</span><b>Gemini</b><small>301,9 pkt</small></li><li><span>3</span><b>ChatGPT</b><small>283,1 pkt</small></li></ol></a>
+<a href="bestmodel.html#rank-creation"><strong>Tworzenie aplikacji ↗</strong><ol><li><span>1</span><b>Claude Opus 5.6</b><small>89,7 pkt</small></li><li><span>2</span><b>Claude Fable 5.2</b><small>89,6 pkt</small></li><li><span>3</span><b>GPT-6.3 Astra</b><small>81,8 pkt</small></li></ol></a>
+<a href="bestmodel.html#rank-engineering"><strong>Rozwój istniejącego kodu ↗</strong><ol><li><span>1</span><b>Claude Opus 5.6</b><small>95,8 pkt</small></li><li><span>2</span><b>GPT-6.3 Astra</b><small>83,8 pkt</small></li><li><span>3</span><b>Claude Fable 5.2</b><small>81,9 pkt</small></li></ol></a>
+<a href="bestmodel.html#rank-agents"><strong>Automatyzacja ↗</strong><ol><li><span>1</span><b>Claude Fable 5.2</b><small>86,6 pkt</small></li><li><span>2</span><b>Claude Opus 5.6</b><small>84,5 pkt</small></li><li><span>3</span><b>GPT-6.3 Astra</b><small>81,5 pkt</small></li></ol></a>
+<a href="bestmodel.html#rank-value"><strong>Oszczędność · jakość / cena ↗</strong><ol><li><span>1</span><b>Gemini Helium</b><small>100,0 pkt</small></li><li><span>2</span><b>Claude Sonnet 5.6</b><small>92,7 pkt</small></li><li><span>3</span><b>Gemini 4 Neon</b><small>87,6 pkt</small></li></ol></a>
+<a href="bestmodel.html#rank-popularity"><strong>Popularność · tokeny w 30 dni ↗</strong><ol><li><span>1</span><b>DeepSeek V4.1 Flash 1214</b><small>285 bln</small></li><li><span>2</span><b>DeepSeek V4.1 Flash 1017</b><small>244 bln</small></li><li><span>3</span><b>DeepSeek V4.1 Flash</b><small>49,6 bln</small></li></ol></a>
 </div>
 <p class="note">Przegląd 31.12.2026 · Aktualizacja częściowa. Pomiary jakości z 24.12, szacunki z 30.12. Daty i braki znajdziesz przy rankingach.</p>
-<div class="actions"><a class="btn primary" href="bestmodel.html">Wszystkie rankingi →</a><a class="btn" href="bestmodel.html#metodyka">Jak liczymy wyniki?</a></div>
+<div class="actions"><a class="btn primary" href="bestmodel.html">Wszystkie rankingi →</a><a class="btn" href="bestmodel.html#pakiety">Pakiety w Polsce</a><a class="btn" href="bestmodel.html#metodyka">Jak liczymy wyniki?</a></div>
 </section>
 <section id="jak" aria-labelledby="jak-title">
 <h2 id="jak-title">Jak działa bestAiaI?</h2>
