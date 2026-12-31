@@ -1,10 +1,14 @@
 # bestModel
 
-[Aktualne rankingi](https://bestaiai.github.io/bestAiaI/#rank) · [Ceny i pakiety TOP 3 dla osób indywidualnych w Polsce](https://bestaiai.github.io/bestAiaI/#pakiety) · [Metodyka na stronie](https://bestaiai.github.io/bestAiaI/#metodyka)
+[Aktualne rankingi](https://bestaiai.github.io/bestAiaI/bestmodel.html#rank) · [Ceny i pakiety TOP 3 dla osób indywidualnych w Polsce](https://bestaiai.github.io/bestAiaI/bestmodel.html#pakiety) · [Metodyka na stronie](https://bestaiai.github.io/bestAiaI/bestmodel.html#metodyka)
 
-O medalach narzędzi decydują cztery zestawienia — tworzenie aplikacji, inżynieria oprogramowania, automatyzacja i oszczędność. Piąte zestawienie, [Opinie i popularność](https://bestaiai.github.io/bestAiaI/#rank-popularity), pokazuje użycie modeli w OpenRouter i doświadczenia opisane na Reddicie. Nie wpływa na medale. Koszt API w rankingu oszczędności i cena miesięcznego abonamentu to osobne miary.
+O medalach narzędzi decydują cztery zestawienia — tworzenie aplikacji, inżynieria oprogramowania, automatyzacja i oszczędność. Piąte zestawienie, [Opinie i popularność](https://bestaiai.github.io/bestAiaI/bestmodel.html#rank-popularity), pokazuje użycie modeli w OpenRouter i doświadczenia opisane na Reddicie. Nie wpływa na medale. Koszt API w rankingu oszczędności i cena miesięcznego abonamentu to osobne miary.
 
 Archiwum obliczeń — [Dane z 12 grudnia 2026](2026-12-12.json) · [Obliczenia](calculate.py)
+
+Na [stronie głównej](https://bestaiai.github.io/bestAiaI/#rank) znajdziesz TOP 3 narzędzi i pięciu kategorii. Kliknij kartę, żeby przejść do pełnej tabeli na podstronie bestModel.
+
+**Jak czytać daty?** Data przeglądu mówi, kiedy sprawdziliśmy źródła. Przy aktualizacji częściowej poszczególne tabele mogą zawierać pomiary z różnych dni. Sprawdź datę przy wybranej kategorii oraz oznaczenia brakujących danych i szacunków. W [Oszczędności](https://bestaiai.github.io/bestAiaI/bestmodel.html#rank-value) pokazujemy również modele spoza pierwszej dziesiątki automatyzacji, jeśli mamy pomiar i cenę API.
 
 ## Z jakich rankingów korzystamy i kto je przygotowuje?
 
@@ -34,7 +38,7 @@ W każdej z trzech kategorii jakości 75% punktów pochodzi z testów, a 25% z g
 
 ### Porównania poza punktacją
 
-[Epoch AI · ECI](https://epoch.ai/eci?tab=leaderboard) łączy wyniki wielu testów ogólnych możliwości. [OpenRouter](https://openrouter.ai/rankings?view=model) pokazuje zużycie tokenów w ciągu 30 dni. Na [Reddicie](https://bestaiai.github.io/bestAiaI/#rank-popularity) zespół bestAiaI zbiera opisy konkretnych prób użytkowników z ostatnich 120 dni. Te trzy źródła nie zmieniają punktów ani medali.
+[Epoch AI · ECI](https://epoch.ai/eci?tab=leaderboard) łączy wyniki wielu testów ogólnych możliwości. [OpenRouter](https://openrouter.ai/rankings?view=model) pokazuje zużycie tokenów w ciągu 30 dni. Na [Reddicie](https://bestaiai.github.io/bestAiaI/bestmodel.html#rank-popularity) zespół bestAiaI zbiera opisy konkretnych prób użytkowników z ostatnich 120 dni. Te trzy źródła nie zmieniają punktów ani medali.
 
 ## Dodatkowe źródło od 24 grudnia 2026
 
@@ -44,7 +48,9 @@ Przy każdej aktualizacji sprawdź liderów ECI i nowe modele. Porównaj dokład
 
 Stan na 24.12.2026 — [GPT-Ada](https://epoch.ai/models/gpt-ada) 177 ECI, [Claude Opus 5.6 i GPT-6.3 Astra](https://epoch.ai/models/claude-opus-5-6) po 175 ECI, Claude Fable 5.2 172 ECI.
 
-## Wydanie z 12 grudnia 2026
+## Archiwum · wydanie z 12 grudnia 2026
+
+Poniższe tabele, ceny, przykłady i skrypt dotyczą próby z 12 grudnia. [Sprawdź bieżące wyniki](https://bestaiai.github.io/bestAiaI/bestmodel.html).
 
 Poniższe tabele i instrukcja odtworzenia wyniku dotyczą archiwalnego wydania. Bieżące wyniki i daty aktualizacji znajdziesz na stronie.
 
