@@ -1,6 +1,13 @@
 # Zarządzanie bestAiaI
 
-Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. Agenci mogą aktualizować własną dokumentację. TechLead jest niezależny. Głównym publicznym źródłem dokumentacji jest GitHub. Dokumentację prowadzimy po polsku. W ramach bestAiaI rozwijamy projekty bestJob, bestKnowledge, bestFood i bestModel.
+Projekt nadrzędny zatwierdza strategię, nowych agentów i wspólne standardy. Agenci mogą aktualizować własną dokumentację. TechLead jest niezależny. Głównym publicznym źródłem dokumentacji jest GitHub. Dokumentację prowadzimy po polsku.
+
+W menu, na stronie, w ankiecie, w dokumentacji i we wspólnych opisach zachowujemy tę samą kolejność projektów. Gdy wymieniamy tylko część z nich, utrzymujemy ich wzajemną kolejność.
+
+1. **Uruchom u siebie** — bestKnowledge → bestJob → bestFood.
+2. **Korzystaj od razu** — bestModel → Tydzień z Kropkiem → bestTip → bestSecurity.
+
+Kolejność prezentacji nie zmienia harmonogramów ani kolejności wykonywania zadań.
 
 Wersje agentów są niezależne. Przed pilotażem sprawdzamy luki logiczne, przypadki brzegowe, prywatność, bezpieczeństwo i kompletność instrukcji. W bestKnowledge 1.0 wprowadza tryb klasyczny, a 2.0 dodaje RPG. Wersja 2.1 rozwija oba tryby o profil umiejętności. Połączenie z bestJob jest dobrowolne i dotyczy jednej osoby. Status testów podajemy osobno.
 

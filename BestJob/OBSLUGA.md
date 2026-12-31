@@ -31,7 +31,7 @@ Dodaj uczestnika przez procedurę START.md, zachowując dotychczasową konfigura
 
 **W ostatnim dniu miesiąca** podsumuj postępy i wybierz jeden z trzech praktycznych kursów na kolejny miesiąc. Limit 20 zł za kurs obejmuje certyfikat i wszystkie obowiązkowe opłaty.
 
-bestJob bierze pod uwagę oferty, Twoje reakcje, aplikacje i odpowiedzi rekruterów. bestKnowledge kieruje się tym, co lubisz i czego chcesz spróbować. Jeśli korzystasz z obu projektów, otrzymasz dwa osobno uzasadnione zestawy. Propozycje mogą się powtarzać.
+bestKnowledge kieruje się tym, co lubisz i czego chcesz spróbować. bestJob bierze pod uwagę oferty, Twoje reakcje, aplikacje i odpowiedzi rekruterów. Jeśli korzystasz z obu projektów, otrzymasz dwa osobno uzasadnione zestawy. Propozycje mogą się powtarzać.
 
 [Włącz harmonogram i pobierz polecenie](../KURSY.md).
 

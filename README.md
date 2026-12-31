@@ -16,8 +16,8 @@ bestAiaI to zestaw projektów do uruchomienia w Twoim narzędziu AI. Dopasowujes
 
 | Projekt i instrukcja | Co możesz zrobić | Co podłączyć |
 |---|---|---|
-| [bestJob](#uruchom-własny-bestjob) | Rozwijaj kompetencje zawodowe, ćwicz pytania rekrutacyjne, porównuj oferty i dopasuj CV. | Osobne konto Gmail operatora, Dysk i Arkusze Google. Do regularnej wysyłki ustaw harmonogram. |
 | [bestKnowledge](BestKnowledge/README.md#wybierz-tryb-nauki) | Wybierz temat, przerabiaj lekcje i sprawdzaj wiedzę w quizach. | Prywatny arkusz do zapisu wyników. Gmail, jeśli chcesz otrzymywać lekcje pocztą. |
+| [bestJob](#uruchom-własny-bestjob) | Rozwijaj kompetencje zawodowe, ćwicz pytania rekrutacyjne, porównuj oferty i dopasuj CV. | Osobne konto Gmail operatora, Dysk i Arkusze Google. Do regularnej wysyłki ustaw harmonogram. |
 | [bestFood](BestFood/README.md#uruchomienie) | Opisz posiłek lub wyślij zdjęcie, popraw porcje i sprawdź szacunkową kaloryczność. | Wystarczy czat. Arkusz do prowadzenia historii jest opcjonalny. |
 
 Reguły projektów są bezpłatne. Dostęp do integracji i harmonogramów zależy od narzędzia AI i planu. Samo dodanie plików nie uruchamia wysyłki.
@@ -27,21 +27,22 @@ Reguły projektów są bezpłatne. Dostęp do integracji i harmonogramów zależ
 Analizy i materiały, które przygotowaliśmy z Kropkiem, możesz przeglądać bez zakładania konta, podłączania poczty czy konfigurowania arkusza.
 
 - [bestModel](https://bestaiai.github.io/bestAiaI/#rank) — porównaj modele AI oraz [ceny i pakiety TOP 3 w Polsce](https://bestaiai.github.io/bestAiaI/#pakiety). Zobacz [metodykę i obliczenia](BestModel/README.md).
-- [Tydzień AI z Kropkiem](https://bestaiai.github.io/bestAiaI/#tydzien-ai) — przeczytaj przegląd wydarzeń i zajrzyj do źródeł.
+- [Tydzień z Kropkiem](https://bestaiai.github.io/bestAiaI/#tydzien-ai) — przeczytaj przegląd wydarzeń i zajrzyj do źródeł.
+- [bestTip](https://bestaiai.github.io/bestAiaI/#besttip) — zobacz [galerię inspiracji](https://bestaiai.github.io/bestAiaI/#inspiracje) i wypróbuj [praktyczne wskazówki](https://bestaiai.github.io/bestAiaI/#porady).
 - [bestSecurity](https://bestaiai.github.io/bestAiaI/#bezpieczenstwo) — sprawdź swoje nawyki i przeanalizuj przykłady zagrożeń.
 
-[Galeria inspiracji](https://bestaiai.github.io/bestAiaI/#inspiracje) · [Praktyczne wskazówki](https://bestaiai.github.io/bestAiaI/#porady) · [Społeczność](https://bestaiai.github.io/bestAiaI/#spolecznosc) · **[Ankieta — który moduł rozwijać?](https://bestaiai.github.io/bestAiaI/#ankieta)**
+[Społeczność](https://bestaiai.github.io/bestAiaI/#spolecznosc) · **[Ankieta — który moduł rozwijać?](https://bestaiai.github.io/bestAiaI/#ankieta)**
 
 ## Jak działa bestAiaI?
 
-W bestJob i bestKnowledge możesz pracować w trybie klasycznym albo włączyć RPG z postacią i punktami doświadczenia. W bestKnowledge masz też mapę nauki. bestFood działa bez RPG.
+W bestKnowledge i bestJob możesz pracować w trybie klasycznym albo włączyć RPG z postacią i punktami doświadczenia. W bestKnowledge masz też mapę nauki. bestFood działa bez RPG.
 
 [Manifest](MANIFESTO.md) · [Zasady zarządzania](GOVERNANCE.md) · [Roadmapa](ROADMAP.md) · [Grupa na Facebooku](https://www.facebook.com/share/g/1EMBjhTcqC/)
 
 ## Wersje projektów
 
-- **bestJob 2.2** dopasowuje wydarzenia i kursy do przebiegu rekrutacji. W pilotażu korzystamy też z [bestPonów 1.0](BestJob/skills/bestponow1v0/SKILL.md) do sprawdzania zaległych wysyłek. Nadal testujemy stabilność i wydajność obsługi wielu uczestników na jednym koncie operatora oraz rozdzielenie ich danych.
 - **bestKnowledge 2.2** dobiera propozycje do zainteresowań i pozwala prowadzić prywatny profil umiejętności wspólny dla różnych kursów i opcjonalnie dla bestJob. Po quizie możesz ocenić jedną umiejętność spoza kursu w skali 1–5.
+- **bestJob 2.2** dopasowuje wydarzenia i kursy do przebiegu rekrutacji. W pilotażu korzystamy też z [bestPonów 1.0](BestJob/skills/bestponow1v0/SKILL.md) do sprawdzania zaległych wysyłek. Nadal testujemy stabilność i wydajność obsługi wielu uczestników na jednym koncie operatora oraz rozdzielenie ich danych.
 - **bestFood 1.0** jest na etapie testów indywidualnych. Obsługuje własne skróty posiłków i korekty wpisów.
 
 ## Rozwój dwa razy w miesiącu · 2.2
@@ -50,9 +51,13 @@ W bestJob i bestKnowledge możesz pracować w trybie klasycznym albo włączyć 
 
 **W ostatnim dniu miesiąca** podsumuj postępy i wybierz jeden z trzech praktycznych kursów na kolejny miesiąc. Limit 20 zł za kurs obejmuje certyfikat i wszystkie obowiązkowe opłaty.
 
-bestJob bierze pod uwagę oferty, Twoje reakcje, aplikacje i odpowiedzi rekruterów. bestKnowledge kieruje się tym, co lubisz i czego chcesz spróbować. Jeśli korzystasz z obu projektów, otrzymasz dwa osobno uzasadnione zestawy. Propozycje mogą się powtarzać.
+bestKnowledge kieruje się tym, co lubisz i czego chcesz spróbować. bestJob bierze pod uwagę oferty, Twoje reakcje, aplikacje i odpowiedzi rekruterów. Jeśli korzystasz z obu projektów, otrzymasz dwa osobno uzasadnione zestawy. Propozycje mogą się powtarzać.
 
 [Włącz harmonogram i pobierz polecenie](KURSY.md).
+
+## Uruchom własny bestKnowledge
+
+[Wybierz tryb nauki](BestKnowledge/README.md#wybierz-tryb-nauki), określ temat i ustal z Kropkiem, jak często chcesz dostawać lekcje i quizy.
 
 ## Uruchom własny bestJob
 
