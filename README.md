@@ -26,10 +26,10 @@ Reguły projektów są bezpłatne. Dostęp do integracji i harmonogramów zależ
 
 Analizy i materiały, które przygotowaliśmy z Kropkiem, możesz przeglądać bez zakładania konta, podłączania poczty czy konfigurowania arkusza.
 
-- [bestModel](https://bestaiai.github.io/bestAiaI/#rank) — porównaj modele AI oraz [ceny i pakiety TOP 3 w Polsce](https://bestaiai.github.io/bestAiaI/#pakiety). Zobacz [metodykę i obliczenia](BestModel/README.md).
+- [bestModel](https://bestaiai.github.io/bestAiaI/bestmodel.html) — zobacz [TOP 3 w każdej kategorii](https://bestaiai.github.io/bestAiaI/#rank), pełne rankingi oraz [ceny i pakiety TOP 3 w Polsce](https://bestaiai.github.io/bestAiaI/bestmodel.html#pakiety). Sprawdź [metodykę](https://bestaiai.github.io/bestAiaI/bestmodel.html#metodyka) i [przykładowe obliczenia](BestModel/README.md).
 - [Tydzień z Kropkiem](https://bestaiai.github.io/bestAiaI/#tydzien-ai) — przeczytaj przegląd wydarzeń i zajrzyj do źródeł.
 - [bestTip](https://bestaiai.github.io/bestAiaI/#besttip) — zobacz [galerię inspiracji](https://bestaiai.github.io/bestAiaI/#inspiracje) i wypróbuj [praktyczne wskazówki](https://bestaiai.github.io/bestAiaI/#porady).
-- [bestSecurity](https://bestaiai.github.io/bestAiaI/#bezpieczenstwo) — sprawdź swoje nawyki i przeanalizuj przykłady zagrożeń.
+- [bestSecurity](https://bestaiai.github.io/bestAiaI/bestsecurity.html) — przeszukaj archiwum incydentów, sprawdź [wiadomości o dostawcach AI](https://bestaiai.github.io/bestAiaI/bestsecurity.html#monitor-ai) i zobacz, [jak rozpoznać zagrożenia](https://bestaiai.github.io/bestAiaI/bestsecurity.html#bs-zagrozenia).
 
 [Społeczność](https://bestaiai.github.io/bestAiaI/#spolecznosc) · **[Ankieta — który moduł rozwijać?](https://bestaiai.github.io/bestAiaI/#ankieta)**
 
