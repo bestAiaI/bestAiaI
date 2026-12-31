@@ -823,7 +823,7 @@ document.querySelector('#nowosci').addEventListener('click',function(event){
 </div></section>
 </section>
 <section class="bsbox" id="bezpieczenstwo" aria-labelledby="bs-title">
-<div class="tag">bestSecurity · 1.2</div>
+<div class="tag">bestSecurity · 1.3</div>
 <h2 id="bs-title">Bezpieczeństwo AI</h2>
 <p>Co trafiło poza urządzenie, kto miał dostęp do danych i jak zareagować? Sprawdzamy trzy głośne sprawy z grudnia 2026 r.</p>
 <div class="bs-focus"><article><div class="tag">OpenAI · 31.12 · Błąd aplikacji</div><h3>ChatGPT i Codex</h3><strong>Co wysłał Codex po zwykłym „Hi”?</strong><p>Do OpenAI trafiły lokalne zmiany w kodzie mimo wyłączonej analityki. W teście znalazły się wśród nich fikcyjne klucze z pliku .env.local.</p><p>Pracujesz z lokalnym repozytorium? Sprawdź, jakie sekrety mogły trafić do zmian.</p><a href="#bs-codex-diff">Sprawdź zakres i reakcję OpenAI →</a></article>
@@ -831,66 +831,15 @@ document.querySelector('#nowosci').addEventListener('click',function(event){
 <article><div class="tag">Google · 29.12 · Włamanie</div><h3>Gemini</h3><strong>Czy intruz miał dostęp do rozmów?</strong><p>Z testowego środowiska Google skopiowano kod Gemini 4 Hydrogen i Carbon. Firma nie znalazła śladów dostępu do danych użytkowników ani ingerencji w modele.</p><p>Uważaj na wiadomości z linkiem do „obowiązkowej weryfikacji” konta.</p><a href="#bs-gemini-test">Przeczytaj ustalenia Google →</a></article></div>
 <h3>Inne sprawy, którym warto się przyjrzeć</h3>
 <div class="bs-stories"><a href="#bs-anthropic-dec-attempt"><b>Anthropic</b> Osobna sprawa · próby włamania do firmy</a><a href="#bs-mistral-vibe"><b>Mistral Vibe</b> Kiedy wymienić klucze używane przez agenta?</a><a href="#bs-grok-build"><b>Grok Build</b> Kto może otworzyć aplikację z linku?</a><a href="#bs-tauron-2026"><b>TAURON</b> Jak zweryfikować telefon o zaległej fakturze?</a><a href="#bs-mckinsey-lilli"><b>McKinsey</b> Co oznacza dostęp do 46,5 mln wiadomości?</a><a href="#bs-fake-it-support"><b>Fałszywa pomoc IT</b> Co zrobić po oddaniu kontroli nad pulpitem?</a></div>
-<p><a href="#bs-providers">Wszyscy dostawcy AI</a> · <a href="#bs-polska">Polska</a> · <a href="#bs-swiat">Świat</a> · <a href="#test-ai">Sprawdź swoje nawyki</a></p>
+<p><a href="#bs-providers">Wszyscy dostawcy AI</a> · <a href="#bs-polska">Polska</a> · <a href="#bs-swiat">Świat</a></p>
 <h3>Bezpieczeństwo w praktyce</h3>
+<div class="bs-stories"><a id="test-ai" href="bestsecurity-test.html"><b>Test nawyków →</b>10 pytań i indywidualne zalecenia</a><a id="bs-zagrozenia" href="bestsecurity-zagrozenia.html"><b>Poradnik →</b>8 zagrożeń i sposoby ochrony</a><a id="bs-lekcje" href="bestsecurity-scenariusze.html"><b>Jak zareagujesz? →</b>3 sytuacje z życia i odpowiedzi</a></div>
 <div class="stats"><div><b>13% → 21%</b>Odsetek badanych organizacji zgłaszających incydent z udziałem modelu lub aplikacji AI w raportach IBM z 2025 i 2026 roku.</div><div><b>+8 p.p.</b>Zmiana między edycjami badania. IBM badał organizacje, które doświadczyły naruszenia danych.</div><div><b>92%</b>Wśród badanych z naruszeniem związanym z AI w raporcie z 2026 roku taki odsetek miał niewystarczającą kontrolę dostępu do AI.</div></div>
 <p><a href="https://www.ibm.com/think/insights/every-ai-agent-followed-rules-data-still-leaked">IBM · Cost of a Data Breach 2026</a> · Dane z badania międzynarodowego. Poniższe przykłady nie są próbą reprezentatywną.</p>
-<details id="test-ai"><summary>Czy jesteś bezpieczny? · Sprawdź swoje nawyki</summary>
-<p>Oceń, jak zwykle korzystasz z AI w ostatnich 30 dniach. Jeśli dana sytuacja się nie zdarzyła, oceń ustawienia lub ustaloną procedurę. Jeśli ich nie znasz, zaznacz „Nie wiem”.</p>
-<details><summary>Jak liczymy wynik?</summary>
-<p>To autorska samoocena dziesięciu praktyk. Wynik pokazuje, jaką część zaleceń według własnych odpowiedzi stosujesz. Nie określa prawdopodobieństwa ataku ani skuteczności ochrony. Test nie przeszedł walidacji statystycznej.</p>
-<p>„Tak” oznacza stałe stosowanie praktyki (1), „Częściowo” oznacza niektóre konta lub sytuacje (0,5). „Nie” i „Nie wiem” dają 0. Opcja „Nie dotyczy” wyłącza pytanie z obliczeń. Wszystkie pozostałe pytania mają równą wagę. Sumę dzielimy przez liczbę uwzględnionych pytań, mnożymy przez 100 i zaokrąglamy do pełnego procentu.</p>
-<p>Priorytet nadajemy brakom dotyczącym logowania, sekretów, przelewów i uprawnień do wrażliwych działań. Nawet przy wysokim wyniku sprawdź te zalecenia. Porównuj wyniki tylko przy tym samym zakresie pytań.</p>
-<p>Podstawą doboru tematów są <a href="https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf">NIST</a>, <a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/">OWASP</a>, <a href="https://www.cisa.gov/secure-our-world">CISA</a> i <a href="https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes">FTC</a>. Zasady punktacji opracował bestAiaI.</p></details>
-<p>Odpowiedzi i wynik pozostają w tej karcie. Nie trafiają do ankiety o modułach.</p>
-<noscript>Włącz JavaScript, aby obliczyć wynik.</noscript>
-<div id="bs-check" hidden></div></details>
-<script>
-(()=>{
-const questions=[["Konto","Czy logowanie do konta AI chroni klucz dostępu lub drugi składnik (MFA)?","Włącz klucz dostępu lub MFA na koncie, którym logujesz się do AI.",1],["Konto","Czy każde konto używane do logowania do AI ma unikalne hasło albo działa bez hasła?","Zastąp powtarzane hasła unikalnymi z menedżera haseł lub użyj klucza dostępu."],["Dane","Czy przed przesłaniem tekstu lub pliku usuwasz zbędne dane osobowe i poufne informacje?","Przygotuj kopię bez danych identyfikujących. Sprawdź też ukryte arkusze i komentarze."],["Dane","Czy trzymasz hasła, klucze API i kody logowania poza rozmowami z AI?","Usuń sekrety z materiałów. Jeżeli klucz trafił do czatu, unieważnij go i wygeneruj nowy.",1],["Dane","Czy do pracy z danymi firmy używasz tylko narzędzi dopuszczonych dla danego rodzaju informacji?","Sprawdź u administratora, jakie dane wolno przesyłać do konkretnej usługi.",0,"Jeśli nie przetwarzasz danych firmy, wybierz „Nie dotyczy”."],["Oszustwa","Czy pilną prośbę o przelew lub zmianę konta potwierdzasz niezależnie, nawet gdy rozpoznajesz głos rozmówcy?","Oddzwoń na wcześniej zapisany numer. W firmie wymagaj drugiej akceptacji zmiany rachunku.",1],["Oszustwa","Czy przed logowaniem z wiadomości lub odpowiedzi AI samodzielnie sprawdzasz adres serwisu?","Otwieraj serwis z zaufanej zakładki lub oficjalnej aplikacji."],["Agenci","Czy ograniczasz dostęp asystenta do potrzebnych plików i skrzynek pocztowych?","Przejrzyj połączenia, odłącz zbędne usługi i wybierz odczyt, jeśli edycja jest zbędna.",0,"Pomiń, jeśli asystent nie ma połączeń z innymi usługami."],["Agenci","Czy agent wymaga Twojej zgody przed wysłaniem poufnych danych lub trwałym usunięciem plików?","Ustaw wymóg akceptacji w narzędziu lub odbierz agentowi uprawnienia do takich działań.",1,"Pomiń, jeśli agent nie może wykonywać takich działań."],["Reakcja","Czy wiesz, gdzie zgłosić podejrzaną wiadomość lub ujawnienie danych?","Zapisz kontakt do zespołu bezpieczeństwa. Podejrzane strony zgłaszaj do CERT Polska, a SMS-y z podejrzanym linkiem przekazuj na 8080."]];
-const box=document.getElementById('bs-check');
-function score(values){
- const active=values.filter(x=>x!=='skip');
- return Math.round(100*active.reduce((a,x)=>a+(x==='yes'?1:x==='part'?0.5:0),0)/active.length);
-}
-const answers=[['yes','Tak'],['part','Częściowo'],['no','Nie'],['unknown','Nie wiem'],['skip','Nie dotyczy']];
-box.innerHTML=questions.map(([group,title,,,hint],i)=>'<fieldset><legend><small>'+group+' · '+(i+1)+'/10</small>'+title+(hint?'<small>'+hint+'</small>':'')+'</legend><div class="opts">'+answers.slice(0,hint?5:4).map(([v,t])=>'<label><input autocomplete="off" type="radio" name="bsq'+i+'" value="'+v+'">'+t+'</label>').join('')+'</div></fieldset>').join('')+'<button type="button">Pokaż wynik</button><button type="button" class="alt">Wyczyść</button><div role="status" tabindex="-1" class="result" hidden></div>';
-box.hidden=false;
-const out=box.querySelector('.result'),groups=[...box.querySelectorAll('fieldset')],buttons=box.querySelectorAll('button');
-box.onchange=()=>{out.hidden=true;out.textContent=''};
-buttons[1].onclick=()=>{box.querySelectorAll('input').forEach(x=>x.checked=false);box.onchange();box.querySelector('input').focus()};
-buttons[0].onclick=()=>{
- const v=groups.map(g=>g.querySelector('input:checked')?.value);
- const missing=v.indexOf(undefined);
- out.hidden=false;
- if(missing>=0){out.textContent='Uzupełnij pytanie '+(missing+1)+'.';groups[missing].querySelector('input').focus();return}
- const tips=questions.map((q,i)=>({tip:q[2],important:q[3],v:v[i]})).filter(x=>!['yes','skip'].includes(x.v)).sort((a,b)=>(b.important||0)-(a.important||0));
- out.innerHTML='<b style="font-size:2rem">'+score(v)+'%</b>'+(tips.length?'<details><summary>Zalecenia'+(tips.some(x=>x.important)?' · są pilne sprawy do sprawdzenia':'')+'</summary><ul>'+tips.map(x=>'<li>'+(x.important?'<strong>Priorytet. </strong>':'')+(x.v==='unknown'?'Sprawdź, czy stosujesz tę praktykę. ':'')+x.tip+'</li>').join('')+'</ul></details>':'');
- out.focus()
-};
-})();
-</script>
-<details><summary>Rodzaje zagrożeń i sposoby ochrony</summary><details><summary>Deepfake i klonowanie głosu</summary><p>Oszuści imitują głos lub obraz przełożonego. Presja czasu sprzyja pominięciu kontroli przelewu.</p><p><b>Jak się chronić?</b> Oddzwoń na znany numer. Dla dużych płatności wyznacz dwie osoby zatwierdzające i zastępców.</p></details>
-<details><summary>Phishing wspomagany przez AI</summary><p>Wiadomość może naśladować styl współpracownika i prowadzić do fałszywego logowania. Poprawny język nie potwierdza tożsamości nadawcy.</p><p><b>Jak się chronić?</b> Otwórz usługę z własnej zakładki. Włącz klucz dostępu lub uwierzytelnianie wieloskładnikowe.</p></details>
-<details><summary>Ukryte polecenia w dokumentach (prompt injection)</summary><p>Asystent czytający stronę, plik lub e-mail może potraktować obcy tekst jak polecenie użytkownika. Ryzyko rośnie, gdy ma dostęp do poczty i danych firmy.</p><p><b>Jak się chronić?</b> Oddziel analizę dokumentu od wykonania działań. Wymuś w aplikacji kontrolę odbiorcy i zgodę przed wysyłką.</p></details>
-<details><summary>Ujawnienie danych przez czat</summary><p>Dane osobowe, poufne pliki lub hasła trafiają do usługi, gdy ktoś wkleja pełny raport albo udostępnia rozmowę z załącznikami.</p><p><b>Jak się chronić?</b> Użyj przykładowych danych, sprawdź załączniki oraz osoby z dostępem do rozmowy. Ujawnione klucze unieważnij.</p></details>
-<details><summary>Nadmierne uprawnienia agenta</summary><p>Błędna interpretacja zadania może skończyć się zmianą wielu plików, jeśli asystent ma zapis na całym dysku.</p><p><b>Jak się chronić?</b> Udostępnij tylko wybrany folder. Zacznij od odczytu, włącz historię wersji i zatwierdzaj usuwanie.</p></details>
-<details><summary>Zatrucie danych</summary><p>Fałszywe materiały dodane do zbioru wiedzy mogą wpływać na kolejne odpowiedzi. Problem dotyczy m.in. baz aktualizowanych automatycznie.</p><p><b>Jak się chronić?</b> Rejestruj źródła i wersje dokumentów. Weryfikuj nowe materiały i porównuj odpowiedzi z zatwierdzonymi przykładami.</p></details>
-<details><summary>Niebezpieczne rozszerzenia</summary><p>Dodatek do przeglądarki może widzieć treść rozmów i otwieranych stron, jeśli przyznasz mu szeroki dostęp.</p><p><b>Jak się chronić?</b> Sprawdź wydawcę i wymagane uprawnienia. Ogranicz dostęp do konkretnych stron i usuń nieużywane dodatki.</p></details>
-<details><summary>AI poza kontrolą firmy (shadow AI)</summary><p>Pracownik wysyła dokumenty na prywatne konto AI. Firma może wtedy stracić możliwość sprawdzenia, gdzie pozostały kopie i kto je widzi.</p><p><b>Jak się chronić?</b> Ustal, jakich narzędzi wolno używać do poszczególnych danych. Zapewnij prostą ścieżkę zgłaszania pomyłek.</p></details>
-<p><a href="https://genai.owasp.org/llm2026/llm012026-prompt-injection/">OWASP · bezpieczeństwo modeli AI</a> · <a href="https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes">FTC · klonowanie głosu</a></p></details>
 <!-- bestSecurity-monitor:start -->
 <div id="monitor-ai" style="scroll-margin-top:16px">
 <div class="tag">Monitoring bezpieczeństwa · <time datetime="2026-12-31">31.12.2026</time> · przegląd częściowy (brak dostępu do ransomware.live)</div>
 <p>Śledzimy ujawnienia rozmów, plików, kodu i kluczy API oraz dostęp agentów do połączonych usług. Daty dotyczą zdarzeń lub publikacji zgodnie z opisem. Brak publicznego potwierdzenia nie wyklucza incydentu.</p>
-<section id="bs-lekcje" aria-labelledby="bs-lekcje-title" style="scroll-margin-top:24px;margin:22px 0">
-<div class="tag">bestKnowledge × bestSecurity</div><h3 id="bs-lekcje-title" style="color:#fff;margin:6px 0">Jak zareagujesz?</h3>
-<p>Wybierz sytuację, zdecyduj, co zrobisz, i rozwiń odpowiedź.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(255px,100%),1fr));gap:12px;align-items:start">
-<article style="padding:16px;background:#071525;border-radius:14px;border:1px solid var(--b)"><div class="tag">01 · Rachunek</div><h4 style="color:#fff;font-size:1.04rem;line-height:1.45;margin:10px 0 16px">SMS zawiera Twój adres i kwotę dopłaty. Czy to wystarczy, żeby zapłacić?</h4><details><summary>Sprawdź odpowiedź</summary><p>Nie. Prawdziwe dane mogą uwiarygodnić fałszywą wiadomość. Presja czasu i link do płatności to sygnały ostrzegawcze. Otwórz samodzielnie aplikację dostawcy i sprawdź saldo.</p><p>To przykładowy scenariusz po naruszeniu danych, a nie potwierdzony przebieg ataku na TAURON.</p><a href="#bs-tauron-2026">Zobacz opis · TAURON ↓</a></details></article>
-<article style="padding:16px;background:#071525;border-radius:14px;border:1px solid var(--b)"><div class="tag">02 · Rozmowa z AI</div><h4 style="color:#fff;font-size:1.04rem;line-height:1.45;margin:10px 0 16px">Wysyłasz link do czatu jednej osobie. Kto jeszcze może go przeczytać?</h4><details><summary>Sprawdź odpowiedź</summary><p>To zależy od uprawnień. Jeśli dostęp ma każdy z linkiem, odbiorca może przekazać rozmowę dalej. Zanim udostępnisz czat, sprawdź zakres dostępu i usuń dane klientów.</p><p>W przypadku Groka część udostępnionych rozmów pojawiła się w wyszukiwarkach.</p><a href="#bs-grok-shares">Zobacz opis · Grok ↓</a></details></article>
-<article style="padding:16px;background:#071525;border-radius:14px;border:1px solid var(--b)"><div class="tag">03 · Kod i API</div><h4 style="color:#fff;font-size:1.04rem;line-height:1.45;margin:10px 0 16px">Ktoś proponuje zmianę w kodzie. Czy klucz API jest bezpieczny do chwili jej zatwierdzenia?</h4><details><summary>Sprawdź odpowiedź</summary><p>Nie zawsze. Testy mogą ruszyć wcześniej. Jeśli uruchamiają obcy kod i mają dostęp do klucza, samo odrzucenie zmiany może być spóźnione. Oddziel testy zewnętrznych zmian od zadań z dostępem do kluczy.</p><p>W Gemini CLI zawiodła konfiguracja testów projektu. Zwykły użytkownik nie musiał niczego kliknąć.</p><a href="#bs-gemini-cli-ci">Zobacz opis · Gemini CLI ↓</a></details></article>
-</div></section>
 <details id="bs-coverage"><summary>Jak sprawdzamy pokrycie incydentów w Polsce?<small>Minimum 80% · cel 95% · pomiar co tydzień</small></summary>
 <p>Co poniedziałek sprawdzamy, ile zdarzeń z poprzedniego tygodnia w <a href="https://www.zabezpieczsie.pl/cyberataki/">rejestrze ZabezpieczSie.pl</a> opisano także w innych źródłach. Każdą organizację liczymy raz na zdarzenie. Pomijamy kopie rejestru i relacje tego samego autora.</p>
 <p>Korzystamy z komunikatów firm, <a href="https://cert.pl/">CERT Polska</a> i <a href="https://uodo.gov.pl/">UODO</a> oraz publikacji <a href="https://sekurak.pl/">Sekuraka</a>, <a href="https://niebezpiecznik.pl/">Niebezpiecznika</a>, <a href="https://cyberdefence24.pl/">CyberDefence24</a> i <a href="https://www.bleepingcomputer.com/">BleepingComputer</a>. Zgłoszenia z ransomware.live traktujemy jako sygnały do weryfikacji.</p>
@@ -1044,6 +993,8 @@ window.addEventListener('pageshow',e=>{if(e.persisted&&id&&!btn.hidden)request()
 </main><footer><span>bestAiaI — Okiełznaj AI.</span><a href="https://github.com/bestAiaI/bestAiaI">Projekt na GitHubie ↗</a><span>Twórca: Bartosz Pawliczak · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE">Licencja dokumentacji: CC BY 4.0</a> · <a href="https://github.com/bestAiaI/bestAiaI/blob/main/LICENSE-CODE">Kod: MIT</a></span></footer><script>
 (()=>{
 function showCase(){
+ const legacy=document.querySelector('.bs-stories a[id]:target');
+ if(legacy){location.replace(legacy.href);return}
  const target=document.getElementById(location.hash.slice(1));
  if(!target?.matches('#bezpieczenstwo details'))return;
  for(let el=target;el;el=el.parentElement)if(el.tagName==='DETAILS')el.open=true;
