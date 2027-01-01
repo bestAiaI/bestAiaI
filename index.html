@@ -599,18 +599,64 @@ document.querySelectorAll('#jak details button').forEach(button=>{
 <article class="card" id="wyzwanie-bestjob" aria-labelledby="wyzwanie-bestjob-title">
 <span class="tag">bestJob · Test w toku · <time datetime="2027-01-01">1 stycznia 2027</time></span>
 <h3 id="wyzwanie-bestjob-title">Zadanie „ukończone”, a gdzie jest mail?</h3>
-<p>W bestJob sprawdziliśmy 53 uruchomienia zadań w ChatGPT z 27–31 grudnia 2026 r. Aż 47 zakończyło się w ciągu 15 sekund. W części raportów ChatGPT wskazał, co zrobi dalej, po czym zakończył pracę. Dlatego sprawdzamy, czy po każdym etapie został konkretny ślad.</p>
-<p><strong>Co możesz zrobić u siebie?</strong> Po zapisie odczytaj zmienioną komórkę. Po wysyłce sprawdź adresata, temat i identyfikator wiadomości w folderze „Wysłane”. Jeśli brakuje potwierdzenia, sprawdź historię przed ponowną próbą, żeby uniknąć duplikatu.</p>
+<p>W bestJob ChatGPT wyszukuje oferty pracy, rozlicza odpowiedzi na quizy, przygotowuje spersonalizowane wydania i wysyła je przez Gmail. Regularnie obserwujemy sytuację, w której zaplanowane zadanie kończy się, choć nie wykonało deklarowanych czynności. Ręczne nadrobienie często działa. Nie chcemy jednak bez końca wyręczać automatu – szukamy przyczyny.</p>
+<p><strong>Co wiemy na pewno?</strong> Z 53 uruchomień z 27–31 grudnia 2026 r. aż 47 (89%) trwało najwyżej 15 sekund. Z 20 planowanych wydań 18 wysłaliśmy ręcznie, a żadnej wysyłki automatycznej nie udało się potwierdzić. Przez część okresu dwa zadania były wstrzymane, więc nie wszystkie brakujące wydania oznaczają nieudaną próbę wysłania.</p>
+<p><strong>Co możesz zrobić u siebie?</strong> Weryfikuj konkretne skutki, nie tylko status zadania. Po zapisie odczytaj zmienioną komórkę. Po wysyłce sprawdź adresata, temat i identyfikator wiadomości w folderze „Wysłane”. Nie ponawiaj niepewnej wysyłki bez sprawdzenia historii.</p>
 <details style="width:100%;border-top:1px solid var(--line);margin-top:12px">
-<summary style="cursor:pointer;font-weight:700;padding:14px 0">Jak sprawdzamy, gdzie zadanie się zatrzymuje?</summary>
-<p>Jedno wydanie przechodzi przez cztery etapy. W badanym okresie z 20 planowanych wydań 18 wysłaliśmy ręcznie. Nie potwierdziliśmy żadnej automatycznej wysyłki. Przez część tego czasu dwa zadania były wstrzymane. Sam czas wykonania nie wyjaśnia przyczyny.</p>
+<summary style="cursor:pointer;font-weight:700;padding:14px 0">1. Gdzie dokładnie zatrzymuje się automat?</summary>
+<p>W badanym okresie sprawdziliśmy 20 uruchomień E1 (5–15 s), 4 E2 (6–9 s), 20 E3 (6–33 s) i 9 E4 (8–19 s). W raportach znaleźliśmy cztery typowe miejsca przerwania:</p>
 <ol>
-<li><strong>Sprawdzamy dostęp.</strong> Czy zadanie potwierdziło konto Gmail i odczytało właściwy wiersz arkusza? W części prób zatrzymało się już tutaj.</li>
-<li><strong>Oddzielamy etapy.</strong> Po skróceniu instrukcji sprawdzamy osiem kolejnych wydań. Osobno liczymy rozliczone odpowiedzi, gotowe quizy, przygotowane wiadomości i potwierdzone wysyłki.</li>
-<li><strong>Porównujemy dwa uruchomienia.</strong> 1 stycznia ten sam prosty test Arkuszy Google udał się ręcznie i z harmonogramu. W obu próbach ChatGPT odczytał wartość, zapisał ją w pustym polu i potwierdził zapis. Automatyczna próba odbyła się w nowej rozmowie, bez Gmaila. To dopiero jedna para prób. Nadal sprawdzamy, dlaczego pełne wydanie czasem się zatrzymuje.</li>
+<li>Przed pierwszym wywołaniem zewnętrznego narzędzia. Samo rozpoznanie jego dostępności nie dowodzi wykonania operacji.</li>
+<li>Po pomyślnym potwierdzeniu konta Gmail, ale przed odczytem arkusza Google.</li>
+<li>Po prawidłowym odczycie profilu, przed zapisem rozpoczęcia próby w rejestrze.</li>
+<li>Przed wykonaniem logiki quizu, przygotowaniem treści lub wysyłką. Raport potrafił zapowiedzieć dalsze działania, których nie potwierdziły dane.</li>
 </ol>
-<p>Jeśli testujesz własne zadanie, zajrzyj też do harmonogramu i sprawdź, czy czeka na zgodę lub wznowienie. Podobne obserwacje innych użytkowników nie potwierdzają wspólnej przyczyny.</p>
-<p><a href="https://help.openai.com/pl-pl/articles/10291617-scheduled-tasks-in-chatgpt">OpenAI · Zaplanowane zadania</a> · <a href="https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt">OpenAI · Problemy z połączeniami (EN)</a> · <a href="https://www.reddit.com/r/ChatGPT/comments/1y8518m/anyone_having_issues_with_scheduled_tasks_lately/">Relacje użytkowników (EN)</a></p>
+<p>Przykład z 1 stycznia: próba o 05:30 potwierdziła dwa odczyty (Gmail i profil w arkuszu), ale zero zapisów. Próba o 06:00 nie potwierdziła nawet tożsamości konta Gmail. Nie odnotowano wtedy jawnego błędu API. To nie jest dowód na timeout, limit tokenów ani konkretny problem z autoryzacją. Brakuje nam wglądu w wewnętrzne logi mechanizmu wykonawczego.</p>
+</details>
+<details style="width:100%;border-top:1px solid var(--line);margin-top:12px">
+<summary style="cursor:pointer;font-weight:700;padding:14px 0">2. Co już sprawdzaliśmy – podejścia i rezultaty</summary>
+<p>W prywatnym rejestrze mamy 76 oznaczonych pomysłów diagnostycznych (w tym zakończone próby, obserwacje i testy oczekujące). Nie wszystkie były wykonane. Poniżej najistotniejsze próby, które rzeczywiście sprawdziliśmy:</p>
+<ul>
+<li><strong>T01–T04: kontrola ręczna i historia wykonania.</strong> Ten sam profil dało się odczytać ręcznie, podczas gdy automat przerywał po sprawdzeniu Gmaila lub po 1–2 operacjach. Brak wiadomości w Gmailu potwierdzał brak wysyłki, nie wyjaśniał przyczyny. Samo przygotowanie danych wcześniejszego etapu nie wystarczało.</li>
+<li><strong>T05 i T13: wczesny start harmonogramu.</strong> Zbadaliśmy, czy automat kończy jeszcze przed wyznaczoną godziną. W czterech próbach E4 z 20 grudnia zakończenie wypadało odpowiednio 217 s przed, 245 s po, 129 s przed i 12 s po terminie. W żadnej z nich nie było wysyłki. 29 grudnia także nie było quizu niezależnie od wczesnego lub późnego startu (0/3 i 0/1). To nie tłumaczy wszystkich przypadków.</li>
+<li><strong>T06–T07: jawne nazwy narzędzi i odczyt jednego wiersza.</strong> Wskazaliśmy bezpośrednio funkcję odczytu arkusza, następnie rozdzieliliśmy grupowy odczyt na mniejsze kroki. Nadal brakowało potwierdzenia zapisu rozpoczęcia próby i wysyłki.</li>
+<li><strong>T15 i T19: oddzielenie dostępności od wyniku.</strong> Zaczęliśmy wymagać rzeczywistej odpowiedzi z narzędzia i zapisu kontrolnego. 22 grudnia po odczycie profilu nie było potwierdzonego wywołania zapisu; 23 grudnia w niektórych próbach rozpoznano narzędzia, lecz nie potwierdzono konta. To lepsza diagnostyka, nie naprawa.</li>
+<li><strong>T38: zgrupowana sekwencja operacji.</strong> Próbowaliśmy wykonać konto → profil → kontrolę stanu → zapis rozpoczęcia i jego odczyt jako jedną zależną sekwencję. Nie uzyskaliśmy trwałej poprawy.</li>
+<li><strong>T39 i T45: kolejność i uproszczenie instrukcji.</strong> Przenieśliśmy historyczny wstęp na koniec, usunęliśmy wygasły wyjątek testowy i sprawdziliśmy następne uruchomienia. Nadal brakowało oczekiwanych efektów. Kosmetyczne skracanie nie wystarczało.</li>
+<li><strong>T46: gotowe oferty przed kolejnym etapem.</strong> Dwa ręcznie przygotowane wyniki wyszukiwania 28 grudnia nie dały żadnej automatycznie gotowej wiadomości. Wąskie gardło nie ogranicza się więc do wyszukiwania ofert.</li>
+<li><strong>Nadrabianie i dodatkowe kontrole.</strong> Ponawianie zadań i automaty sprawdzające zaległości nie zapewniły niezawodnej wysyłki. Ręczne nadrabianie pozwala dostarczać wydania, ale nie jest naprawą harmonogramu.</li>
+</ul>
+<p>Wniosek: większość dotychczasowych wskazówek pomaga precyzyjnie opisać moment zatrzymania, ale nie usuwa usterki. Nie przedstawiamy obserwacji korelacyjnych jako dowodu przyczyny.</p>
+</details>
+<details style="width:100%;border-top:1px solid var(--line);margin-top:12px">
+<summary style="cursor:pointer;font-weight:700;padding:14px 0">3. Aktualne eksperymenty i kryterium sukcesu</summary>
+<p><strong>T75 – nowe rozdzielenie pracy.</strong> Skróciliśmy łącznie instrukcje o ok. 78% (z 23 954 do 5 154 znaków), jednorazowe akcje usunęliśmy, szczegóły pozostawiliśmy w arkuszu zasad. Kolejność: E3 – rozliczenie odpowiedzi i EXP (1198 znaków); E2 – oferty (1085); E1 – quiz i treść (1288); E4 – kontrola i wysyłka (1583). Od 1 stycznia 08:30 do 3 stycznia 07:00 zaplanowano pomiar ośmiu wydań. Ręczne i automatyczne efekty liczymy osobno. Sprawdzimy liczbę ukończonych rozliczeń, quizów, gotowych treści i rzeczywistych wysyłek. Test trwa.</p>
+<p><strong>T76 – minimalny test samych Arkuszy Google.</strong> Zadanie odczytuje testową wartość, zapisuje wyłącznie określone pole kontrolne w osobnej zakładce i ponownie odczytuje wynik. Bez Gmaila, ofert i danych uczestników. 1 stycznia próba ręczna: 1/1; zaplanowana w nowej rozmowie: 1/1 (32 sekundy). Oba zapisy zweryfikowano. To jedna para udanych prób w różnych rozmowach, nie dowód, że pełna automatyzacja działa niezawodnie.</p>
+<p>Proponowany następny test: ta sama minimalna instrukcja, lecz Gmail + Arkusze, bez wysyłania maila, z porównaniem rozmowy zwykłej i zaplanowanej. Dalsze warianty to nowa rozmowa przy każdym uruchomieniu, kontrola ustawień modelu oraz pomiar wielu powtórzeń. Nie zmieniamy kilku parametrów pojedynczej próby bez odnotowania tego faktu.</p>
+<p>Za stabilność produkcyjną uznamy dopiero pełny tydzień potwierdzonych działań zgodnych z harmonogramem, bez duplikatów, błędów punktacji i konieczności ręcznego nadrabiania.</p>
+</details>
+<details style="width:100%;border-top:1px solid var(--line);margin-top:12px">
+<summary style="cursor:pointer;font-weight:700;padding:14px 0">4. Czy inni użytkownicy widzą podobny problem? Zgłoszenia i źródła</summary>
+<p>Tak. W publicznych dyskusjach znaleźliśmy kilka podobnych, ale nie identycznych objawów. Są to relacje użytkowników, a nie potwierdzona wspólna przyczyna techniczna.</p>
+<ul>
+<li><a href="https://community.openai.com/t/scheduled-task-does-not-call-the-gmail-plugin/1388904">OpenAI Community – zadanie nie uruchamia Gmaila (EN)</a>: ręczne wykonanie tej samej instrukcji działa, automatyczne nie potwierdza dostępu do poczty. W odpowiedziach zalecono m.in. porównanie przebiegów, sprawdzenie uprawnień i zgłoszenie sprawy do pomocy.</li>
+<li><a href="https://community.openai.com/t/regression-scheduled-tasks-safety-checks-block-authorized-gmail-sends-and-google-sheets-writes/1403242">OpenAI Community – blokady zapisów w Gmailu i Arkuszach, 4.10.2026 (EN)</a>: opisana blokada bezpieczeństwa pojawiała się przy zapisie mimo wcześniejszych poprawnych odczytów i zgody. Różnica względem bestJob: często nie dochodzimy nawet do wywołania zapisu i nie mamy takiego komunikatu.</li>
+<li><a href="https://community.openai.com/t/critical-scheduled-tasks-silently-fail-require-user-action-and-disable-themselves-november-2026/1417394">OpenAI Community – ciche niepowodzenia i wstrzymywanie zadań, 17.11.2026 (EN)</a>: autor porównał puste wyniki oznaczone jako zakończone z udaną wysyłką interaktywną. Dodatkowe automaty sprawdzające również nie zapewniły trwałej poprawy. To przypomina nasz problem kontroli zaległości.</li>
+<li><a href="https://community.openai.com/t/chatgpt-plus-scheduled-tasks-repeatedly-fail-to-perform-web-searches-while-potentially-consuming-paid-usage-quota/1420585">OpenAI Community – pomijanie wyszukiwania w zadaniach, 25.11.2026 (EN)</a>: użytkownicy opisali również brak operacji wyszukiwania, obliczeń i wywołań innych usług. Samo wzmacnianie instrukcji nie pomogło; kolejni uczestnicy dyskusji porównywali minimalne testy.</li>
+<li><a href="https://www.reddit.com/r/ChatGPT/comments/1y8518m/anyone_having_issues_with_scheduled_tasks_lately/">Reddit – problemy z zaplanowanymi zadaniami (EN)</a> oraz <a href="https://www.reddit.com/r/ChatGPT/comments/1y5q2u2/anyone_else_having_problems_with_web_search_in/">Reddit – brak wyszukiwania i wywołań narzędzi (EN)</a>: użytkownicy zgłaszają puste lub niepełne wyniki z oznaczeniem zakończenia, podczas gdy ręczne wykonania podobnych instrukcji dają wynik.</li>
+</ul>
+<p>Wspólny motyw to różnica między przetwarzaniem zaplanowanym a ręcznym oraz rozbieżność między statusem zakończenia a faktycznym skutkiem. Nie wszyscy zgłaszają ten sam błąd; nie można na tej podstawie wywnioskować, że konkretna blokada bezpieczeństwa, model lub limit jest winny w bestJob.</p>
+</details>
+<details style="width:100%;border-top:1px solid var(--line);margin-top:12px">
+<summary style="cursor:pointer;font-weight:700;padding:14px 0">5. Zalecenia OpenAI i sposób zgłaszania</summary>
+<ul>
+<li>W zakładce Scheduled sprawdź aktywność zadania i ewentualne oczekujące zgody. Dostęp do aplikacji w zwykłej rozmowie nie gwarantuje każdej operacji w zadaniu zaplanowanym.</li>
+<li>Zweryfikuj właściwe konto, stan połączenia, zakres uprawnień i obsługę konkretnej operacji. Nie odłączaj i nie podłączaj w kółko aplikacji bez dowodu problemu z połączeniem.</li>
+<li>Porównaj tę samą, nieszkodliwą operację wykonaną ręcznie i automatycznie. Sprawdź dowód odczytu, zapisu i skutek po stronie usługi.</li>
+<li>Przy zgłoszeniu do pomocy technicznej dołącz godziny ze strefą czasową, identyfikatory zadań i uruchomień, oczekiwany wynik oraz rzeczywisty wynik. Dane odbiorców i prywatną treść pomiń.</li>
+</ul>
+<p>Przygotowaliśmy materiał diagnostyczny dla pomocy OpenAI z dwoma przykładami niepełnego wykonania i kontrolą T76. Na razie nie mamy potwierdzenia przyczyny ani rozwiązania od producenta.</p>
+<p><a href="https://help.openai.com/pl-pl/articles/10291617-scheduled-tasks-in-chatgpt">OpenAI · Zaplanowane zadania</a> · <a href="https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt">OpenAI · Problemy z połączeniami (EN)</a> · <a href="https://help.openai.com/en/articles/6614161-how-can-i-contact-support">OpenAI · Kontakt z pomocą (EN)</a> · <a href="https://status.openai.com/history">Historia incydentów OpenAI</a></p>
 </details>
 </article>
 </section>
